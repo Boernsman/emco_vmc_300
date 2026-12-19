@@ -1,1 +1,10 @@
-T1 P1 Z0 D10 ;example: pocket 1, D10 end mill
+T1 P1 Z0 D10 ;pocket 1 – example: end mill D10
+T2 P2 Z0 D6 ;pocket 2
+T3 P3 Z0 D8 ;pocket 3 – drill
+T4 P4 Z0 D10 ;pocket 4
+T5 P5 Z0 D50 ;pocket 5 – face mill
+T6 P6 Z0 D0 ;pocket 6
+T7 P7 Z0 D0 ;pocket 7
+T8 P8 Z0 D0 ;pocket 8
+T9 P9 Z0 D0 ;pocket 9
+T10 P10 Z0 D3 ;pocket 10 – probe / spare

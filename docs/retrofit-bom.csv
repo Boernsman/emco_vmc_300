@@ -1,0 +1,29 @@
+pos;group;qty;item;example part;purpose;status;notes
+1;Motion/IO;1;Mesa 7i92T Ethernet FPGA card;Mesa 7I92T;Ethernet link to LinuxCNC, hosts the 7i77;required;firmware: stock 7i92T bitfile for one 7i77 (config/vmc300/firmware)
+2;Motion/IO;1;Mesa 7i77 servo interface;Mesa 7I77;6x ±10 V + enables (X,Y,Z,TANI,spindle), 6 encoders (X,Y,Z,TANI,spindle,MPG), 32 in / 16 out;required;replaces the 810M measuring boards and the I/O boards A50/A52
+3;Motion/IO;1;Mesa 7i84 I/O card;Mesa 7I84U;32 in / 16 out on the 7i77 expansion port (panel E4–E7, machine-on to safety relay);required;smart-serial channel 2 assumed
+4;Motion/IO;1;Cable 7i92T ↔ 7i77;per Mesa manual (DB25 / IDC26);connects the 7i77 to the 7i92T;required;check connector type in the 7i92T/7i77 manuals before ordering
+5;Motion/IO;1;Cable 7i77 ↔ 7i84;CAT5e patch cable, shielded, 0.5 m;smart-serial link;required;
+6;PC;1;Mini PC with Intel NIC;x86, Intel i210/i225 NIC for the Mesa + second NIC for the network;runs LinuxCNC 2.9 (Debian 12 PREEMPT_RT);required;run latency-histogram > 1 h before committing
+7;PC;1;Touch monitor 1280x800;10–15" capacitive touch, HDMI + USB;bitcrush_mill screen is laid out for 1280x800;required;
+8;PC;1;Ethernet patch cable PC ↔ 7i92T;CAT6 S/FTP 1–2 m;Mesa link (10.10.10.x);required;
+9;Power;1;24 V DC power supply, regulated, ≥5 A;Mean Well SDR-120-24 (DIN rail);field I/O of 7i77/7i84, sensors, safety relay;required;today's 24 V is an unregulated rectifier on the 18 V transformer (=1FA0.M1-V1)
+10;Power;1;5 V DC power supply ≥3 A;Mean Well HDR-30-5 (DIN rail);7i92T/7i77 logic and +5 V for 5 encoders + MPG;required;check total encoder current
+11;Power;1;Fuse terminals / MCB for the new supplies;Phoenix UK5-HESI or 1-pole MCB C2;primary protection of the new PSUs;required;
+12;Safety;1;Safety relay E-stop + door, 2-channel, 24 V DC;Pilz PNOZ X2.8P 24VACDC (or PNOZ s3);replaces the 810M NC-ON relay; drops drive contactor =1FA1.C1-K1 and the RFG enables;required;feedback contact -> 7i77 input-00, machine-on 7i84 output-00 in series
+13;Safety;0-1;Door interlock / safety switch upgrade;depends on existing =1FP1.M1-S1/S2;door circuit into the safety relay;optional;existing door switches may be reusable [TBD-M]
+14;Interfaces;6;Interposing relay 24 V DC, 1 changeover, DIN socket;Finder 38.51.7.024.0050;RFG drive enables (X,Y,Z,TANI,spindle) as dry contacts + spare;conditional;only if the 7i77 ENA outputs cannot switch the drives' RFG inputs directly [TBD-M]
+15;Interfaces;5;Sub-D 15 breakout terminal board, DIN;D-SUB 15 to screw terminals (gender to match machine cable);encoder cables X131.1 (X), X111.1 (Y), X121.1 (Z), X111.2 (TANI), X131.2 (spindle) -> 7i77;required;check plug gender on the machine cables [TBD-M]
+16;Interfaces;2;Sub-D 25 breakout terminal board, DIN;D-SUB 25 to screw terminals;setpoint/RFG cables X141.1, X141.2 (-> +1FL1-X11) -> 7i77 analog;required;alternatively wire +1FL1-X11 directly
+17;Interfaces;3;IDC 34-pin breakout terminal board, DIN;IDC34 to screw terminals;ribbons X02404 (E0–E3), X02405 (E4–E7), X02402 (A0–A3) from the EMCO converters X530/X502 -> 7i77/7i84;conditional;lets the EMCO I/O converters and field wiring stay untouched; confirm 24 V levels on the ribbon side [TBD-M]
+18;Interfaces;1;Breakout for handwheel -A10 / XMPG1;screw terminal adapter;Siemens 6FC9320-5DA handwheel -> 7i77 encoder 5;optional;check handwheel signal level (single-ended 5 V?)
+19;Cabinet;1;DIN rail + mounting plate section;35 mm DIN rail, plate for Mesa stack;mount Mesa boards, PSUs, safety relay, breakouts;required;space frees up where the 810M rack was
+20;Cabinet;1;Standoffs / DIN carrier for Mesa boards;Mesa DIN rail mounts or 3D-printed carrier;mount 7i92T/7i77/7i84;required;
+21;Cabinet;40;Feed-through terminals 2.5 mm²;Phoenix UT 2.5 / WAGO 2002;new 24 V / 0 V distribution, signal marshalling;required;plus end plates, jumpers, markers
+22;Cabinet;1;Shielded control cable, twisted pairs;LiYCY-TP 4x2x0.25 mm², ~20 m;analog setpoints and encoder runs inside the cabinet;required;shield to ground at one end
+23;Cabinet;1;Control wire 0.5–0.75 mm² + ferrules + markers;H05V-K 0.75 mm² blue/dark blue, ferrule assortment, wire markers;I/O wiring;required;
+24;Cabinet;1;Shield clamps / EMC bus bar;Phoenix SK8 / Icotek;shield termination;required;
+25;Optional;1;Touch probe (24 V NPN/PNP);e.g. 3D touch probe 24 V;work-piece probing on a free 7i77 input;optional;
+26;Optional;1;Tool length setter;e.g. 24 V tool setter;automatic tool length measurement;optional;
+27;Optional;1;MPG pendant;100 PPR pendant, 5 V differential;only if the original Siemens handwheel cannot be used;optional;
+28;Spares;1;Spare fuses 5x20 mm (2.5 A / 4 A / 6.3 A);Wickmann / Littelfuse;as listed in the Gerätestückliste (=1FA0.*-F*);optional;

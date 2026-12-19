@@ -1,5 +1,4 @@
-# EMCO VMC 300 – original operating panel (+1FP1, -A7) on the 7i84 (original E4.0–E5.7, LEDs A0.x)
-# 7i84 sits on the 7i77 expansion port -> sserial channel 2 (verify with: halcmd show pin 7i84)
+# EMCO VMC 300 – original operating panel (+1FP1, -A7): keys, override switch S21, LEDs (signals only)
 
 loadrt weighted_sum wsum_sizes=5
 loadrt conv_s32_u32 names=conv.ovr1
@@ -11,40 +10,28 @@ addf g2b.ovr       servo-thread
 addf conv.ovr2     servo-thread
 
 # ---------------------------------------------------------------- keys
-net key-aux-off      <= [HMOT](CARD0).7i84.0.2.input-06 => halui.machine.off     # E4.6 Taste AUX-OFF
-net key-aux-on       <= [HMOT](CARD0).7i84.0.2.input-07 => halui.machine.on      # E4.7 Taste AUX-ON
-net key-switch       <= [HMOT](CARD0).7i84.0.2.input-05                          # E4.5 Schlüsselschalter (setup mode, TBD)
-net key-cycle-start  <= [HMOT](CARD0).7i84.0.2.input-09 => halui.program.run     # E5.1 Cycle-Start
-net key-cycle-start2 <= [HMOT](CARD0).7i84.0.2.input-10                          # E5.2 Cycle-Start / Türautomatik
-# E4.0–E4.3, E5.0: panel keys without function text in the I/O list – identify on the panel (=1FA0.M1 Bl. 7/8)
-net panel-e40 <= [HMOT](CARD0).7i84.0.2.input-00
-net panel-e41 <= [HMOT](CARD0).7i84.0.2.input-01
-net panel-e42 <= [HMOT](CARD0).7i84.0.2.input-02
-net panel-e43 <= [HMOT](CARD0).7i84.0.2.input-03
-net panel-e50 <= [HMOT](CARD0).7i84.0.2.input-08
+net key-aux-off      => halui.machine.off       # E4.6 AUX OFF
+net key-aux-on       => halui.machine.on        # E4.7 AUX ON
+net key-cycle-start  => halui.program.run       # E5.1 cycle start
+# E4.0–E4.3, E5.0 (no function text in the I/O list), E4.4 load start (free), E4.5 key switch and
+# E5.2 (cycle start / automatic door option) are available as signals panel-e40.., key-* for later use.
 
-# ---------------------------------------------------------------- feed override switch S21 (5-bit Gray code A..E)
+# ---------------------------------------------------------------- feed override S21 (5-bit Gray code A..E)
 setp wsum.0.bit.0.weight 1
 setp wsum.0.bit.1.weight 2
 setp wsum.0.bit.2.weight 4
 setp wsum.0.bit.3.weight 8
 setp wsum.0.bit.4.weight 16
-net ovr-a <= [HMOT](CARD0).7i84.0.2.input-11 => wsum.0.bit.0.in   # E5.3
-net ovr-b <= [HMOT](CARD0).7i84.0.2.input-12 => wsum.0.bit.1.in   # E5.4
-net ovr-c <= [HMOT](CARD0).7i84.0.2.input-13 => wsum.0.bit.2.in   # E5.5
-net ovr-d <= [HMOT](CARD0).7i84.0.2.input-14 => wsum.0.bit.3.in   # E5.6
-net ovr-e <= [HMOT](CARD0).7i84.0.2.input-15 => wsum.0.bit.4.in   # E5.7
-net ovr-gray  <= wsum.0.sum   => conv.ovr1.in
+net ovr-a => wsum.0.bit.0.in
+net ovr-b => wsum.0.bit.1.in
+net ovr-c => wsum.0.bit.2.in
+net ovr-d => wsum.0.bit.3.in
+net ovr-e => wsum.0.bit.4.in
+net ovr-gray  <= wsum.0.sum    => conv.ovr1.in
 net ovr-grayu <= conv.ovr1.out => g2b.ovr.in
-net ovr-binu  <= g2b.ovr.out  => conv.ovr2.in
+net ovr-binu  <= g2b.ovr.out   => conv.ovr2.in
 net ovr-count <= conv.ovr2.out => halui.feed-override.counts
-# position -> percent: 4 %/step gives 0…124 % – replace with the dial's real table  [TBD-M]
+# switch position -> percent: [PANEL]OVERRIDE_STEP per position (dial table [TBD-M])
 setp halui.feed-override.count-enable true
 setp halui.feed-override.direct-value true
-setp halui.feed-override.scale 0.04
-
-# ---------------------------------------------------------------- LEDs (A0.x via 7i77 outputs 08..15)
-net coolant-flood => [HMOT](CARD0).7i77.0.0.output-10                 # A0.2 LED Kühlmittel
-
-# ---------------------------------------------------------------- LinuxCNC enable into the safety relay
-net machine-is-on <= halui.machine.is-on => [HMOT](CARD0).7i84.0.2.output-00   # new: in series with safety relay
+setp halui.feed-override.scale [PANEL]OVERRIDE_STEP

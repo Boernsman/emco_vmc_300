@@ -1,0 +1,98 @@
+# EMCO VMC 300 – SIMULATION: replaces hal/hw/mesa.hal (sim.ini). No Mesa board needed.
+# Provides the same signals as the hardware file, so hal/logic.hal, spindle.hal, atc.hal, panel.hal,
+# lube.hal and the screen run unchanged. Machine inputs are fixed to "all OK"; change them with
+#   halcmd sets <signal> 0|1      (e.g. halcmd sets door-closed 0)
+
+loadrt sim_spindle      names=sim.spindle
+loadrt scale            names=scale.srpm,scale.srps
+loadrt sim_home_switch  names=home.x,home.y,home.z
+loadrt vmc300_carousel_sim names=carousel
+loadrt wcomp            names=wc.ztop
+loadrt not              names=not.simztop
+
+addf motion-command-handler servo-thread
+addf motion-controller      servo-thread
+addf scale.srps        servo-thread
+addf sim.spindle       servo-thread
+addf scale.srpm        servo-thread
+addf home.x            servo-thread
+addf home.y            servo-thread
+addf home.z            servo-thread
+addf carousel          servo-thread
+addf wc.ztop           servo-thread
+addf not.simztop       servo-thread
+
+# ---------------------------------------------------------------- axes: ideal servo (command = feedback)
+net x-pos-cmd  <= joint.0.motor-pos-cmd => joint.0.motor-pos-fb home.x.cur-pos
+net y-pos-cmd  <= joint.1.motor-pos-cmd => joint.1.motor-pos-fb home.y.cur-pos
+net z-pos-cmd  <= joint.2.motor-pos-cmd => joint.2.motor-pos-fb home.z.cur-pos wc.ztop.in
+setp home.x.home-pos 0
+setp home.y.home-pos 0
+setp home.z.home-pos 0
+setp home.x.hysteresis 0.5
+setp home.y.hysteresis 0.5
+setp home.z.hysteresis 0.5
+net x-home-sw  <= home.x.home-sw
+net y-home-sw  <= home.y.home-sw
+net z-home-sw  <= home.z.home-sw
+sets mpg-counts 0                  # no handwheel in the simulation
+
+# ---------------------------------------------------------------- spindle (rpm command -> revs)
+setp scale.srps.gain 0.016666667
+net spindle-analog       => scale.srps.in carousel.speed
+net spindle-vel-fb-rps   <= scale.srps.out => sim.spindle.velocity-cmd scale.srpm.in   # ideal drive: speed = command
+net spindle-revs         <= sim.spindle.position-fb
+net spindle-index-enable <=> sim.spindle.index-enable
+setp scale.srpm.gain 60
+net spindle-vel-fb-rpm   <= scale.srpm.out
+sets spindle-ready      1
+sets spindle-zero-speed 1
+
+# ---------------------------------------------------------------- tool changer
+# head at the change height = Z above [ATC]CHANGE_Z_SENSE (S1 actuated); E0.3 is high while NOT at the top
+setp wc.ztop.min [ATC]CHANGE_Z_SENSE
+setp wc.ztop.max 9999
+net sim-ztop   <= wc.ztop.out => carousel.engaged not.simztop.in
+net atc-zpos   <= not.simztop.out
+setp carousel.pockets [ATC]POCKETS
+net atc-strobe     <= carousel.strobe
+net atc-pos1       <= carousel.pos1
+net atc-precontrol <= carousel.precontrol
+
+# ---------------------------------------------------------------- machine inputs: everything OK
+sets safety-ok          1
+sets drv-supply-fault   0
+sets x-ready            1
+sets y-ready            1
+sets z-ready            1
+sets door-closed        1
+sets lube-level-ok      1
+sets lube-pressure      1
+sets therm-spindle      0
+sets therm-fan          0
+sets therm-coolant      0
+sets therm-lube         0
+sets clamp-press-coll   1
+sets clamp-press-chuck  1
+sets clamp-foot-1       0
+sets clamp-foot-2       0
+sets tani-ref           0
+sets tani-clamped       0
+sets tani-ready         0
+sets key-aux-off        0
+sets key-aux-on         0
+sets key-cycle-start    0
+sets key-cycle-start2   0
+sets key-switch         0
+sets key-load-start     0
+sets panel-e40 0
+sets panel-e41 0
+sets panel-e42 0
+sets panel-e43 0
+sets panel-e50 0
+# override switch at position 25 -> 100 %  (Gray code of 25 = 10101)
+sets ovr-a 1
+sets ovr-b 0
+sets ovr-c 1
+sets ovr-d 0
+sets ovr-e 1

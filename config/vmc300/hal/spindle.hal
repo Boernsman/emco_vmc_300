@@ -1,72 +1,57 @@
-# EMCO VMC 300 – spindle: Baumüller BUH 2-60/60 (±10 V, direction by sign) + Heidenhain ROD 426E
-# 7i77 analog channel 5 = spindle channel (spinena = ENA5 -> RFG Hauptantrieb, X141.2 1/14)
-# Encoder 04 = X131.2
+# EMCO VMC 300 – spindle logic (Baumüller BUH 2-60/60, ±10 V = ±rpm, direction by sign)
+# Signals from hal/hw/mesa.hal (or hal/sim/sim.hal): spindle-revs, spindle-vel-fb-rps, spindle-vel-fb-rpm,
+# spindle-index-enable; to the hardware: spindle-analog (rpm), spindle-enable.
 #
-# The analog command has three sources (mux4):
-#   sel1 sel0
-#    0    0   normal speed (spindle.0.speed-out, signed rpm)
-#    0    1   orient position loop (M19, needed before every tool change)
-#    1    x   tool carousel drive (vmc300_atc, spindle turns the carousel via the bevel gear)
+# Command sources (mux4):  sel1 sel0
+#                           0    0   normal speed (spindle.0.speed-out)
+#                           0    1   orient position loop (M19, before every tool change)
+#                           1    x   carousel drive (vmc300_atc: the spindle turns the carousel)
 
+loadrt pid    names=pid.s
 loadrt near   names=near.spindle
 loadrt orient names=orient.s
 loadrt mux4   names=mux.scmd
 loadrt or2    names=or.sena1,or.sena2
-addf near.spindle   servo-thread
 addf orient.s       servo-thread
+addf pid.s.do-pid-calcs servo-thread
 addf mux.scmd       servo-thread
 addf or.sena1       servo-thread
 addf or.sena2       servo-thread
-
-setp [HMOT](CARD0).7i77.0.1.analogout5-scalemax [SPINDLE_0]OUTPUT_SCALE
-setp [HMOT](CARD0).7i77.0.1.analogout5-minlim   [SPINDLE_0]OUTPUT_MIN_LIMIT
-setp [HMOT](CARD0).7i77.0.1.analogout5-maxlim   [SPINDLE_0]OUTPUT_MAX_LIMIT
-
-setp [HMOT](CARD0).encoder.04.counter-mode 0
-setp [HMOT](CARD0).encoder.04.filter 1
-setp [HMOT](CARD0).encoder.04.scale  [SPINDLE_0]ENCODER_SCALE
+addf near.spindle   servo-thread
 
 # ---------------------------------------------------------------- feedback
-net spindle-revs         <= [HMOT](CARD0).encoder.04.position  => spindle.0.revs orient.s.position pid.s.feedback
-net spindle-vel-fb-rps   <= [HMOT](CARD0).encoder.04.velocity  => spindle.0.speed-in
-net spindle-index-enable <=> [HMOT](CARD0).encoder.04.index-enable spindle.0.index-enable
+net spindle-revs         => spindle.0.revs orient.s.position pid.s.feedback
+net spindle-vel-fb-rps   => spindle.0.speed-in
+net spindle-index-enable => spindle.0.index-enable
 
-# ---------------------------------------------------------------- normal speed command
+# ---------------------------------------------------------------- normal speed
 net spindle-vel-cmd-rpm  <= spindle.0.speed-out => mux.scmd.in0 near.spindle.in1
 
-# ---------------------------------------------------------------- orient (M19)
-# Angle = INI [ATC]ORIENT_ANGLE + M19 R; position loop pid.s (revs in, rpm out)  [tune on the machine]
-setp pid.s.Pgain    [SPINDLE_0]ORIENT_P
-setp pid.s.Igain    0
-setp pid.s.Dgain    0
+# ---------------------------------------------------------------- orient (M19) – tune on the machine
+setp pid.s.Pgain     [SPINDLE_0]ORIENT_P
+setp pid.s.Igain     0
+setp pid.s.Dgain     0
 setp pid.s.maxoutput [SPINDLE_0]ORIENT_MAX_RPM
 setp orient.s.tolerance [SPINDLE_0]ORIENT_TOLERANCE
-net spindle-orient       <= spindle.0.orient          => orient.s.enable pid.s.enable mux.scmd.sel0
-net spindle-orient-mode  <= spindle.0.orient-mode     => orient.s.mode
-net spindle-orient-angle <= spindle.0.orient-angle    => orient.s.angle
-net spindle-orient-cmd   <= orient.s.command          => pid.s.command
-net spindle-orient-out   <= pid.s.output              => mux.scmd.in1
-net spindle-is-oriented  <= orient.s.is-oriented      => spindle.0.is-oriented
+net spindle-orient       <= spindle.0.orient       => orient.s.enable pid.s.enable mux.scmd.sel0 or.sena1.in1
+net spindle-orient-mode  <= spindle.0.orient-mode  => orient.s.mode
+net spindle-orient-angle <= spindle.0.orient-angle => orient.s.angle
+net spindle-orient-cmd   <= orient.s.command       => pid.s.command
+net spindle-orient-out   <= pid.s.output           => mux.scmd.in1
+net spindle-is-oriented  <= orient.s.is-oriented   => spindle.0.is-oriented
 
-# ---------------------------------------------------------------- carousel drive (from atc.hal)
-net atc-active    => mux.scmd.sel1
-net atc-speed     => mux.scmd.in2 mux.scmd.in3
+# ---------------------------------------------------------------- carousel drive (hal/atc.hal)
+net atc-active           => mux.scmd.sel1 or.sena2.in1
+net atc-speed            => mux.scmd.in2 mux.scmd.in3
 
-# ---------------------------------------------------------------- output + enable
-net spindle-analog       <= mux.scmd.out => [HMOT](CARD0).7i77.0.1.analogout5
+# ---------------------------------------------------------------- output + enable (spinena -> RFG main drive)
+net spindle-analog       <= mux.scmd.out
 net spindle-on           <= spindle.0.on => or.sena1.in0
-net spindle-orient       => or.sena1.in1
 net spindle-en1          <= or.sena1.out => or.sena2.in0
-net atc-active           => or.sena2.in1
-net spindle-enable       <= or.sena2.out => [HMOT](CARD0).7i77.0.1.spinena
-net spindle-on           => [HMOT](CARD0).7i77.0.0.output-08                    # A0.0 LED "Hauptantrieb EIN"
+net spindle-enable       <= or.sena2.out
 
-# ---------------------------------------------------------------- at-speed
+# ---------------------------------------------------------------- at-speed (within 5 % / 30 rpm)
 setp near.spindle.scale      1.05
 setp near.spindle.difference 30
-net spindle-vel-fb-rpm   <= [HMOT](CARD0).encoder.04.velocity-rpm => near.spindle.in2
+net spindle-vel-fb-rpm   => near.spindle.in2
 net spindle-at-speed     <= near.spindle.out => spindle.0.at-speed
-
-# ---------------------------------------------------------------- drive status
-net spindle-ready        <= [HMOT](CARD0).7i77.0.0.input-23          # E2.7 Hauptantrieb Ready Bb
-net spindle-zero-speed   <= [HMOT](CARD0).7i77.0.0.input-24          # E3.0 Hauptantrieb n = 0

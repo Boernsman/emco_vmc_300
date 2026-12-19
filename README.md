@@ -11,7 +11,8 @@ drives. This repository holds a redrawn electrical documentation and a retrofit 
 | `qet/REVIEW.md` | readings that were uncertain in the scans – check against the paper originals |
 | `qet/*.csv` | BOM, terminal plan, components list |
 | `docs/io-map.csv` | every 810M interface signal (I/O, setpoints, enables, encoders) mapped to a Mesa channel / HAL pin |
-| `config/vmc300/` | LinuxCNC config: HAL/INI, spindle orient, spindle-driven carousel tool changer (component + M6 remap), `bitcrush_mill` QtVCP screen, Mesa flashing notes |
+| `config/vmc300/` | LinuxCNC config: HAL/INI, safety/fault logic, spindle orient, spindle-driven carousel tool changer (component + M6 remap), `bitcrush_mill` QtVCP screen, **simulation** (`sim.ini`), **`setup.sh`** for the LinuxCNC PC, Mesa flashing notes – see its [README](config/vmc300/README.md) |
+| `docs/retrofit-bom.csv` | parts to buy for the retrofit |
 | `PLAN.md` | retrofit plan, findings from the documentation, hardware decision |
 
 ![bitcrush_mill screen](docs/images/bitcrush_mill_preview.png)

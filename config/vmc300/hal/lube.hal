@@ -15,10 +15,8 @@ addf or.lube         servo-thread
 addf msg.lubelevel   servo-thread
 
 # 1/900 Hz -> one pulse every 15 min
-setp sg.lube.frequency 0.001111
 setp sg.lube.amplitude 1
 setp edge.lube.both 0
-setp os.lube.width 10
 setp os.lube.retriggerable 0
 
 net lube-clock  <= sg.lube.clock     => edge.lube.in
@@ -27,7 +25,12 @@ net lube-manual                      => or.lube.in1   # screen button, sourced i
 net lube-trigger <= or.lube.out      => os.lube.in
 net lube-pulse  <= os.lube.out       => and.lube.in0
 net machine-is-enabled               => and.lube.in1
-net lube-pump   <= and.lube.out      => [HMOT](CARD0).7i77.0.0.output-02   # A2.2 Leistung Schmiermittelpumpe
+net lube-pump   <= and.lube.out                     # -> A2.2 lube pump
 
-net lube-level-low <= [HMOT](CARD0).7i77.0.0.input-27-not => msg.lubelevel.trigger   # E3.3 Schwimmerschalter [POL]
-net lube-pressure  <= [HMOT](CARD0).7i77.0.0.input-28                                 # E3.4 Druckschalter Zentralschmierung
+loadrt not names=not.lube
+addf not.lube servo-thread
+net lube-level-ok  => not.lube.in                                   # E3.3 float switch
+net lube-level-low <= not.lube.out => msg.lubelevel.trigger
+# lube-pressure (E3.4) is shown on the screen; a pressure check after each pulse could be added here
+setp sg.lube.frequency [LUBE]FREQUENCY
+setp os.lube.width     [LUBE]ON_TIME

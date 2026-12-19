@@ -1,0 +1,26 @@
+# EMCO VMC 300 - LinuxCNC with the QtVCP screen as a systemd USER service.
+# Started by emco-vmc300-desktop.target, which the autostart entry emco-vmc300-desktop.desktop starts
+# after the desktop login (it hands DISPLAY etc. to systemd first).
+#   systemctl --user enable|disable emco-vmc300-linuxcnc   start at login or not
+#   journalctl --user -u emco-vmc300-linuxcnc              LinuxCNC terminal output
+# INI file: ~/.config/emco-vmc300/linuxcnc.env (LINUXCNC_INI=..., sim.ini for the simulation)
+#
+# No automatic restart: if LinuxCNC exits or crashes the Mesa watchdog drops the outputs and the
+# machine stays stopped until somebody starts LinuxCNC again (it always comes up in E-STOP).
+[Unit]
+Description=EMCO VMC 300 LinuxCNC (bitcrush_mill screen)
+PartOf=emco-vmc300-desktop.target
+After=emco-vmc300-desktop.target
+
+[Service]
+Type=simple
+Environment=LINUXCNC_INI=%h/linuxcnc/configs/vmc300/vmc300.ini
+EnvironmentFile=-%h/.config/emco-vmc300/linuxcnc.env
+WorkingDirectory=%h/linuxcnc/configs/vmc300
+ExecStart=/usr/bin/linuxcnc ${LINUXCNC_INI}
+Restart=no
+KillMode=mixed
+TimeoutStopSec=30
+
+[Install]
+WantedBy=emco-vmc300-desktop.target

@@ -1,0 +1,15 @@
+; TANI 125 indexing: o<tani_move> call [angle]  – unclamp, move A, clamp (needs hal/hw/tani.hal)
+o<tani_move> sub
+  M65 P1                 ; release clamp (A2.5 off)  [check: does A2.5 clamp or unclamp?]
+  M66 P1 L4 Q5           ; wait until "clamped" (E2.1) goes low
+  o10 if [#5399 EQ -1]
+    (abort, TANI: clamp did not release)
+  o10 endif
+  G0 A#1
+  M64 P1                 ; clamp
+  M66 P1 L3 Q5           ; wait for "clamped"
+  o20 if [#5399 EQ -1]
+    (abort, TANI: clamp not confirmed)
+  o20 endif
+o<tani_move> endsub
+M2

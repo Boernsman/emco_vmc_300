@@ -1,0 +1,37 @@
+# EMCO VMC 300 – 4th axis Walter TANI 125 (optional): joint 3, encoder 03 (X111.2), analog 3 (X141.2 18/5)
+# Enable: [KINS] JOINTS = 4, KINEMATICS = trivkins coordinates=XYZA, [TRAJ] COORDINATES = XYZA,
+#         HALFILE = hal/hw/tani.hal (after hal/hw/mesa.hal).
+# The TANI has a hydraulic/mechanical clamp: A2.5 (M64 P1) clamps, E2.1 (M66 P1) confirms. Unclamp
+# before moving A and clamp after positioning (subroutines/tani_move.ngc).
+
+loadrt pid names=pid.a
+addf pid.a.do-pid-calcs servo-thread
+
+setp pid.a.Pgain     [JOINT_3]P
+setp pid.a.Igain     [JOINT_3]I
+setp pid.a.Dgain     [JOINT_3]D
+setp pid.a.bias      [JOINT_3]BIAS
+setp pid.a.FF0       [JOINT_3]FF0
+setp pid.a.FF1       [JOINT_3]FF1
+setp pid.a.FF2       [JOINT_3]FF2
+setp pid.a.deadband  [JOINT_3]DEADBAND
+setp pid.a.maxoutput [JOINT_3]MAX_OUTPUT
+setp pid.a.error-previous-target true
+
+setp [HMOT](CARD0).encoder.03.counter-mode 0
+setp [HMOT](CARD0).encoder.03.filter 1
+setp [HMOT](CARD0).encoder.03.scale  [JOINT_3]ENCODER_SCALE
+setp [HMOT](CARD0).7i77.0.1.analogout3-scalemax [JOINT_3]OUTPUT_SCALE
+setp [HMOT](CARD0).7i77.0.1.analogout3-minlim   [JOINT_3]OUTPUT_MIN_LIMIT
+setp [HMOT](CARD0).7i77.0.1.analogout3-maxlim   [JOINT_3]OUTPUT_MAX_LIMIT
+
+net a-pos-fb     <= [HMOT](CARD0).encoder.03.position
+net a-vel-fb     <= [HMOT](CARD0).encoder.03.velocity
+net a-pos-fb     => joint.3.motor-pos-fb pid.a.feedback
+net a-vel-fb     => pid.a.feedback-deriv
+net a-index-en   <=> [HMOT](CARD0).encoder.03.index-enable joint.3.index-enable pid.a.index-enable
+net a-enable     <= joint.3.amp-enable-out => pid.a.enable
+net a-pos-cmd    <= joint.3.motor-pos-cmd  => pid.a.command
+net a-vel-cmd    <= joint.3.vel-cmd        => pid.a.command-deriv
+net a-output     <= pid.a.output           => [HMOT](CARD0).7i77.0.1.analogout3
+net tani-ref     => joint.3.home-sw-in

@@ -1,0 +1,4 @@
+# Reached when the graphical desktop of the LinuxCNC user is up (started by emco-vmc300-desktop.desktop).
+# XFCE (LinuxCNC ISO) does not activate graphical-session.target, so this target replaces it.
+[Unit]
+Description=EMCO VMC 300 desktop session is up

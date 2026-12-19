@@ -1,0 +1,38 @@
+component vmc300_carousel_sim "Simulated VMC 300 tool carousel sensors (sim.ini only)";
+description """
+Integrates the spindle command while the carousel drive is engaged (bevel gear, head at the top) and
+produces the sensor signals of the real carousel: B1 strobe at each pocket, B3 pre-control shortly before
+each pocket, B2 at pocket 1.
+""";
+license "GPL";
+author "EMCO VMC300 retrofit";
+
+pin in  float speed       "spindle command in rpm";
+pin in  bit   engaged     "1 while the head is at the change height (bevel gear engaged)";
+pin out bit   strobe;
+pin out bit   pos1;
+pin out bit   precontrol;
+pin out s32   pocket      "pocket at the change position (1..pockets)";
+pin out float angle       "carousel position in revolutions";
+
+param rw s32   pockets = 10;
+param rw float ratio = 0.1   "carousel revolutions per spindle revolution [sim value]";
+param rw float window = 0.03 "strobe width as a fraction of the pocket pitch";
+
+function _;
+;;
+#include <rtapi_math.h>
+
+FUNCTION(_) {
+    double ph, pos;
+    int idx;
+    if (engaged) angle += speed / 60.0 * ratio * fperiod;
+    pos = angle - floor(angle);              /* 0..1 per carousel revolution */
+    ph = pos * pockets;
+    idx = (int)floor(ph + 0.5) % pockets;    /* nearest pocket, 0-based */
+    ph = ph - floor(ph);                     /* 0..1 between two pockets */
+    strobe = (ph < window || ph > 1.0 - window);
+    precontrol = (ph > 0.75 && ph <= 1.0 - window);
+    pos1 = strobe && idx == 0;
+    pocket = idx + 1;
+}

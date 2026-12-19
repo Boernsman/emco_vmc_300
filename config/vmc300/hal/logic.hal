@@ -1,0 +1,144 @@
+# EMCO VMC 300 – machine logic (signals only; hardware mapping: hal/hw/mesa.hal, simulation: hal/sim/sim.hal)
+# Fault inputs are taken as "1 = fault", switches as "1 = OK/closed". Every input marked [POL] in
+# hal/hw/mesa.hal must be checked with halshow; if one is inverted, swap it there (use input-NN-not).
+
+loadrt and2      names=and.estop1,and.estop2,and.drvflt,and.spflt,and.xamp,and.yamp,and.zamp,and.clampinh,and.mpgx,and.mpgy,and.mpgz
+loadrt or2       names=or.flt1,or.flt2,or.flt3,or.inhibit,or.clampok
+loadrt not       names=not.drvok,not.flt,not.xrdy,not.yrdy,not.zrdy,not.sprdy,not.door,not.clampok
+loadrt timedelay names=td.power,td.amp,td.spindle
+loadrt message   names=msg.drvsupply,msg.spready,msg.thermspindle,msg.thermfan,msg.thermcool,msg.thermlube,msg.clamp messages="Drive power supply fault (E2.3) - machine stopped,Spindle drive not ready (E2.7) - machine stopped,Spindle drive over-temperature (E1.2) - machine stopped,Spindle fan over-temperature (E1.1) - machine stopped,Coolant pump over-temperature (E1.3),Lube pump over-temperature (E1.4),Workpiece not clamped (E1.5/E1.6) - feed and spindle inhibited"
+
+addf td.power      servo-thread
+addf td.amp        servo-thread
+addf td.spindle    servo-thread
+addf and.drvflt    servo-thread
+addf not.drvok     servo-thread
+addf not.sprdy     servo-thread
+addf and.spflt     servo-thread
+addf or.flt1       servo-thread
+addf or.flt2       servo-thread
+addf or.flt3       servo-thread
+addf not.flt       servo-thread
+addf and.estop1    servo-thread
+addf and.estop2    servo-thread
+addf not.xrdy      servo-thread
+addf not.yrdy      servo-thread
+addf not.zrdy      servo-thread
+addf and.xamp      servo-thread
+addf and.yamp      servo-thread
+addf and.zamp      servo-thread
+addf not.door      servo-thread
+addf or.clampok    servo-thread
+addf not.clampok   servo-thread
+addf and.clampinh  servo-thread
+addf or.inhibit    servo-thread
+addf and.mpgx      servo-thread
+addf and.mpgy      servo-thread
+addf and.mpgz      servo-thread
+addf msg.drvsupply    servo-thread
+addf msg.spready      servo-thread
+addf msg.thermspindle servo-thread
+addf msg.thermfan     servo-thread
+addf msg.thermcool    servo-thread
+addf msg.thermlube    servo-thread
+addf msg.clamp        servo-thread
+
+# ================================================================ E-stop chain
+# Hardwired: E-stop +1FP1-S1 and door -> safety relay -> drive contactor =1FA1.C1-K1 + RFG enables.
+# LinuxCNC follows the relay ("safety-ok", E0.0) and adds its own enable (machine-is-on -> 7i84 out-00).
+#
+# Machine faults below drop the machine to E-stop. Faults that only exist while the drives are
+# powered (drive supply, spindle ready) are evaluated only after drive power has been on for a
+# while – otherwise the machine could never be switched on (the old deadlock).
+net drive-power-on     <= iocontrol.0.user-enable-out => td.power.in and.estop2.in1
+setp td.power.on-delay 2.0
+net power-settled      <= td.power.out => and.drvflt.in0
+net drv-supply-fault   => and.drvflt.in1 msg.drvsupply.trigger not.drvok.in
+net drv-supply-ok      <= not.drvok.out                      # shown on the screen
+net drv-fault-active   <= and.drvflt.out => or.flt1.in0
+
+# spindle drive must report "ready" 1 s after its enable
+setp td.spindle.on-delay 1.0
+net spindle-enable     => td.spindle.in
+net spindle-ready      => not.sprdy.in
+net spindle-notready   <= not.sprdy.out => and.spflt.in1
+net spindle-en-settled <= td.spindle.out => and.spflt.in0
+net spindle-fault      <= and.spflt.out => or.flt1.in1 msg.spready.trigger
+
+net therm-spindle      => or.flt2.in0 msg.thermspindle.trigger
+net therm-fan          => or.flt2.in1 msg.thermfan.trigger
+net flt-a              <= or.flt1.out => or.flt3.in0
+net flt-b              <= or.flt2.out => or.flt3.in1
+net machine-fault      <= or.flt3.out => not.flt.in
+net machine-no-fault   <= not.flt.out => and.estop1.in1
+
+net safety-ok          => and.estop1.in0
+net estop-chain        <= and.estop1.out => and.estop2.in0
+net estop-ok           <= and.estop2.out => iocontrol.0.emc-enable-in
+
+# non-stopping warnings
+net therm-coolant      => msg.thermcool.trigger
+net therm-lube         => msg.thermlube.trigger
+
+# ================================================================ axis drives: "Ready Bb" -> amp fault
+setp td.amp.on-delay 1.0
+net machine-is-enabled => td.amp.in
+net amp-check          <= td.amp.out => and.xamp.in0 and.yamp.in0 and.zamp.in0
+net x-ready            => not.xrdy.in
+net y-ready            => not.yrdy.in
+net z-ready            => not.zrdy.in
+net x-notready         <= not.xrdy.out => and.xamp.in1
+net y-notready         <= not.yrdy.out => and.yamp.in1
+net z-notready         <= not.zrdy.out => and.zamp.in1
+net x-amp-fault        <= and.xamp.out => joint.0.amp-fault-in
+net y-amp-fault        <= and.yamp.out => joint.1.amp-fault-in
+net z-amp-fault        <= and.zamp.out => joint.2.amp-fault-in
+
+# ================================================================ homing
+net x-home-sw          => joint.0.home-sw-in
+net y-home-sw          => joint.1.home-sw-in
+net z-home-sw          => joint.2.home-sw-in
+# No hard-limit inputs exist in the original I/O list – soft limits only (PLAN.md §14 q10).
+
+# ================================================================ door + workholding interlock -> feed/spindle inhibit
+net door-closed        => not.door.in
+net door-open          <= not.door.out => or.inhibit.in0
+# Automatic chuck/collet (=1FR1): with [WORKHOLDING]INTERLOCK = 1 the spindle and feed are inhibited
+# unless one of the clamping pressure switches reports pressure.
+net clamp-press-coll   => or.clampok.in0
+net clamp-press-chuck  => or.clampok.in1
+net clamp-ok           <= or.clampok.out => not.clampok.in
+net clamp-missing      <= not.clampok.out => and.clampinh.in0
+sets clamp-interlock-en [WORKHOLDING]INTERLOCK
+net clamp-interlock-en => and.clampinh.in1
+net clamp-inhibit      <= and.clampinh.out => or.inhibit.in1 msg.clamp.trigger
+net motion-inhibit     <= or.inhibit.out => motion.feed-inhibit spindle.0.inhibit
+# Foot switches E0.6/E0.7 operate the clamping valves directly (no PLC output exists) – shown only.
+
+# ================================================================ machine outputs
+net coolant-flood      <= iocontrol.0.coolant-flood        # M8  -> A2.1 coolant pump 1 (+ LED A0.2)
+net coolant-mist       <= iocontrol.0.coolant-mist         # M7  -> A2.3 coolant pump 2
+net atc-cleaning       <= motion.digital-out-00            # M64/M65 P0 -> A2.4 turret cleaning
+net tani-clamp         <= motion.digital-out-01            # M64/M65 P1 -> A2.5 TANI clamp / TARM start
+net beacon             <= motion.digital-out-02            # M64/M65 P2 -> A2.6 warning beacon
+net tani-ref           => motion.digital-in-00             # M66 P0
+net tani-clamped       => motion.digital-in-01             # M66 P1
+net tani-ready         => motion.digital-in-02             # M66 P2
+net machine-is-on      <= halui.machine.is-on
+
+# ================================================================ handwheel (encoder 5) -> axis selected on the screen
+# Jogs the axis selected in the GUI, only in manual mode. 0.01 mm per detent.  [check halui pin names on 2.9]
+net mpg-counts         => axis.x.jog-counts axis.y.jog-counts axis.z.jog-counts
+setp axis.x.jog-scale 0.01
+setp axis.y.jog-scale 0.01
+setp axis.z.jog-scale 0.01
+setp axis.x.jog-vel-mode 0
+setp axis.y.jog-vel-mode 0
+setp axis.z.jog-vel-mode 0
+net manual-mode        <= halui.mode.is-manual => and.mpgx.in0 and.mpgy.in0 and.mpgz.in0
+net mpg-sel-x          <= halui.axis.x.is-selected => and.mpgx.in1
+net mpg-sel-y          <= halui.axis.y.is-selected => and.mpgy.in1
+net mpg-sel-z          <= halui.axis.z.is-selected => and.mpgz.in1
+net mpg-en-x           <= and.mpgx.out => axis.x.jog-enable
+net mpg-en-y           <= and.mpgy.out => axis.y.jog-enable
+net mpg-en-z           <= and.mpgz.out => axis.z.jog-enable

@@ -1,0 +1,203 @@
+# EMCO VMC 300 – HARDWARE: Mesa board, servo loops X/Y/Z and every Mesa pin -> named signal.
+# Machine logic lives in hal/*.hal and only uses the signal names; hal/sim/sim.hal provides the
+# same signals without hardware (sim.ini).
+# Mesa 7i92T (Ethernet) + 7i77 (sserial ch0 = field I/O, ch1 = analog) + 7i84 (sserial ch2)
+# Channel assignment: docs/io-map.csv
+
+loadrt hostmot2
+loadrt hm2_eth board_ip=[HMOT]BOARD_IP config="num_encoders=6 num_pwmgens=0 num_stepgens=0"
+setp   [HMOT](CARD0).watchdog.timeout_ns 5000000
+
+loadrt pid names=pid.x,pid.y,pid.z
+
+addf [HMOT](CARD0).read          servo-thread
+addf motion-command-handler      servo-thread
+addf motion-controller           servo-thread
+addf pid.x.do-pid-calcs          servo-thread
+addf pid.y.do-pid-calcs          servo-thread
+addf pid.z.do-pid-calcs          servo-thread
+
+# ---------------------------------------------------------------- enables
+# Machine on (from LinuxCNC) -> analog enables of all axis drives (RFG X/Y/Z/TANI, 7i77 ENA0..4)
+net machine-is-enabled  => [HMOT](CARD0).7i77.0.1.analogena
+
+# ---------------------------------------------------------------- X  (enc 0 = X131.1, analog 0 = X141.1 4/17)
+setp   pid.x.Pgain     [JOINT_0]P
+setp   pid.x.Igain     [JOINT_0]I
+setp   pid.x.Dgain     [JOINT_0]D
+setp   pid.x.bias      [JOINT_0]BIAS
+setp   pid.x.FF0       [JOINT_0]FF0
+setp   pid.x.FF1       [JOINT_0]FF1
+setp   pid.x.FF2       [JOINT_0]FF2
+setp   pid.x.deadband  [JOINT_0]DEADBAND
+setp   pid.x.maxoutput [JOINT_0]MAX_OUTPUT
+setp   pid.x.error-previous-target true
+
+setp   [HMOT](CARD0).encoder.00.counter-mode 0
+setp   [HMOT](CARD0).encoder.00.filter 1
+setp   [HMOT](CARD0).encoder.00.index-invert 0
+setp   [HMOT](CARD0).encoder.00.index-mask 0
+setp   [HMOT](CARD0).encoder.00.scale  [JOINT_0]ENCODER_SCALE
+
+setp   [HMOT](CARD0).7i77.0.1.analogout0-scalemax [JOINT_0]OUTPUT_SCALE
+setp   [HMOT](CARD0).7i77.0.1.analogout0-minlim   [JOINT_0]OUTPUT_MIN_LIMIT
+setp   [HMOT](CARD0).7i77.0.1.analogout0-maxlim   [JOINT_0]OUTPUT_MAX_LIMIT
+
+net x-pos-fb     <= [HMOT](CARD0).encoder.00.position
+net x-vel-fb     <= [HMOT](CARD0).encoder.00.velocity
+net x-pos-fb     => joint.0.motor-pos-fb pid.x.feedback
+net x-vel-fb     => pid.x.feedback-deriv
+net x-index-en   <=> [HMOT](CARD0).encoder.00.index-enable joint.0.index-enable pid.x.index-enable
+net x-enable     <= joint.0.amp-enable-out => pid.x.enable
+net x-pos-cmd    <= joint.0.motor-pos-cmd  => pid.x.command
+net x-vel-cmd    <= joint.0.vel-cmd        => pid.x.command-deriv
+net x-output     <= pid.x.output           => [HMOT](CARD0).7i77.0.1.analogout0
+net x-home-sw    => joint.0.home-sw-in
+net x-amp-fault  => joint.0.amp-fault-in
+
+# ---------------------------------------------------------------- Y  (enc 1 = X111.1, analog 1 = X141.1 18/5)
+setp   pid.y.Pgain     [JOINT_1]P
+setp   pid.y.Igain     [JOINT_1]I
+setp   pid.y.Dgain     [JOINT_1]D
+setp   pid.y.bias      [JOINT_1]BIAS
+setp   pid.y.FF0       [JOINT_1]FF0
+setp   pid.y.FF1       [JOINT_1]FF1
+setp   pid.y.FF2       [JOINT_1]FF2
+setp   pid.y.deadband  [JOINT_1]DEADBAND
+setp   pid.y.maxoutput [JOINT_1]MAX_OUTPUT
+setp   pid.y.error-previous-target true
+
+setp   [HMOT](CARD0).encoder.01.counter-mode 0
+setp   [HMOT](CARD0).encoder.01.filter 1
+setp   [HMOT](CARD0).encoder.01.scale  [JOINT_1]ENCODER_SCALE
+
+setp   [HMOT](CARD0).7i77.0.1.analogout1-scalemax [JOINT_1]OUTPUT_SCALE
+setp   [HMOT](CARD0).7i77.0.1.analogout1-minlim   [JOINT_1]OUTPUT_MIN_LIMIT
+setp   [HMOT](CARD0).7i77.0.1.analogout1-maxlim   [JOINT_1]OUTPUT_MAX_LIMIT
+
+net y-pos-fb     <= [HMOT](CARD0).encoder.01.position
+net y-vel-fb     <= [HMOT](CARD0).encoder.01.velocity
+net y-pos-fb     => joint.1.motor-pos-fb pid.y.feedback
+net y-vel-fb     => pid.y.feedback-deriv
+net y-index-en   <=> [HMOT](CARD0).encoder.01.index-enable joint.1.index-enable pid.y.index-enable
+net y-enable     <= joint.1.amp-enable-out => pid.y.enable
+net y-pos-cmd    <= joint.1.motor-pos-cmd  => pid.y.command
+net y-vel-cmd    <= joint.1.vel-cmd        => pid.y.command-deriv
+net y-output     <= pid.y.output           => [HMOT](CARD0).7i77.0.1.analogout1
+net y-home-sw    => joint.1.home-sw-in
+net y-amp-fault  => joint.1.amp-fault-in
+
+# ---------------------------------------------------------------- Z  (enc 2 = X121.1, analog 2 = X141.1 12/25)
+setp   pid.z.Pgain     [JOINT_2]P
+setp   pid.z.Igain     [JOINT_2]I
+setp   pid.z.Dgain     [JOINT_2]D
+setp   pid.z.bias      [JOINT_2]BIAS
+setp   pid.z.FF0       [JOINT_2]FF0
+setp   pid.z.FF1       [JOINT_2]FF1
+setp   pid.z.FF2       [JOINT_2]FF2
+setp   pid.z.deadband  [JOINT_2]DEADBAND
+setp   pid.z.maxoutput [JOINT_2]MAX_OUTPUT
+setp   pid.z.error-previous-target true
+
+setp   [HMOT](CARD0).encoder.02.counter-mode 0
+setp   [HMOT](CARD0).encoder.02.filter 1
+setp   [HMOT](CARD0).encoder.02.scale  [JOINT_2]ENCODER_SCALE
+
+setp   [HMOT](CARD0).7i77.0.1.analogout2-scalemax [JOINT_2]OUTPUT_SCALE
+setp   [HMOT](CARD0).7i77.0.1.analogout2-minlim   [JOINT_2]OUTPUT_MIN_LIMIT
+setp   [HMOT](CARD0).7i77.0.1.analogout2-maxlim   [JOINT_2]OUTPUT_MAX_LIMIT
+
+net z-pos-fb     <= [HMOT](CARD0).encoder.02.position
+net z-vel-fb     <= [HMOT](CARD0).encoder.02.velocity
+net z-pos-fb     => joint.2.motor-pos-fb pid.z.feedback
+net z-vel-fb     => pid.z.feedback-deriv
+net z-index-en   <=> [HMOT](CARD0).encoder.02.index-enable joint.2.index-enable pid.z.index-enable
+net z-enable     <= joint.2.amp-enable-out => pid.z.enable
+net z-pos-cmd    <= joint.2.motor-pos-cmd  => pid.z.command
+net z-vel-cmd    <= joint.2.vel-cmd        => pid.z.command-deriv
+net z-output     <= pid.z.output           => [HMOT](CARD0).7i77.0.1.analogout2
+net z-home-sw    => joint.2.home-sw-in
+net z-amp-fault  => joint.2.amp-fault-in
+
+# ---------------------------------------------------------------- handwheel (enc 5, Siemens 6FC9320-5DA via -A10)
+# Single-ended 5 V signals may need the 7i77 encoder input set to TTL/single-ended  [TBD-M]
+setp   [HMOT](CARD0).encoder.05.counter-mode 0
+setp   [HMOT](CARD0).encoder.05.filter 1
+net mpg-counts   <= [HMOT](CARD0).encoder.05.count
+
+# ================================================================ spindle (7i77 analog 5, encoder 04)
+setp [HMOT](CARD0).7i77.0.1.analogout5-scalemax [SPINDLE_0]OUTPUT_SCALE
+setp [HMOT](CARD0).7i77.0.1.analogout5-minlim   [SPINDLE_0]OUTPUT_MIN_LIMIT
+setp [HMOT](CARD0).7i77.0.1.analogout5-maxlim   [SPINDLE_0]OUTPUT_MAX_LIMIT
+setp [HMOT](CARD0).encoder.04.counter-mode 0
+setp [HMOT](CARD0).encoder.04.filter 1
+setp [HMOT](CARD0).encoder.04.scale  [SPINDLE_0]ENCODER_SCALE
+net spindle-revs         <= [HMOT](CARD0).encoder.04.position
+net spindle-vel-fb-rps   <= [HMOT](CARD0).encoder.04.velocity
+net spindle-vel-fb-rpm   <= [HMOT](CARD0).encoder.04.velocity-rpm
+net spindle-index-enable <=> [HMOT](CARD0).encoder.04.index-enable
+net spindle-analog       => [HMOT](CARD0).7i77.0.1.analogout5
+net spindle-enable       => [HMOT](CARD0).7i77.0.1.spinena
+
+# ================================================================ digital inputs -> signals
+# 7i77 field inputs = original E0.0–E3.7 (docs/io-map.csv). Raw levels; [POL] = polarity unverified.
+net safety-ok          <= [HMOT](CARD0).7i77.0.0.input-00   # E0.0 safety relay "chain OK"
+net atc-strobe         <= [HMOT](CARD0).7i77.0.0.input-01   # E0.1 B1 carousel strobe
+net atc-pos1           <= [HMOT](CARD0).7i77.0.0.input-02   # E0.2 B2 carousel pocket 1
+net atc-zpos           <= [HMOT](CARD0).7i77.0.0.input-03   # E0.3 S1/K1 state (1 = head NOT at change height) [POL]
+net atc-precontrol     <= [HMOT](CARD0).7i77.0.0.input-04   # E0.4 B3 pre-control / slow-down
+net clamp-foot-1       <= [HMOT](CARD0).7i77.0.0.input-06   # E0.6 foot switch clamping
+net clamp-foot-2       <= [HMOT](CARD0).7i77.0.0.input-07   # E0.7 foot switch clamping
+net therm-fan          <= [HMOT](CARD0).7i77.0.0.input-09   # E1.1 1 = fault [POL]
+net therm-spindle      <= [HMOT](CARD0).7i77.0.0.input-10   # E1.2 1 = fault [POL]
+net therm-coolant      <= [HMOT](CARD0).7i77.0.0.input-11   # E1.3 1 = fault [POL]
+net therm-lube         <= [HMOT](CARD0).7i77.0.0.input-12   # E1.4 1 = fault [POL]
+net clamp-press-coll   <= [HMOT](CARD0).7i77.0.0.input-13   # E1.5 pressure switch collet
+net clamp-press-chuck  <= [HMOT](CARD0).7i77.0.0.input-14   # E1.6 pressure switch chuck
+net tani-ref           <= [HMOT](CARD0).7i77.0.0.input-16   # E2.0 TANI ref / TARM done
+net tani-clamped       <= [HMOT](CARD0).7i77.0.0.input-17   # E2.1 TANI clamped
+net tani-ready         <= [HMOT](CARD0).7i77.0.0.input-18   # E2.2 TANI ready Bb
+net drv-supply-fault   <= [HMOT](CARD0).7i77.0.0.input-19   # E2.3 1 = fault [POL]
+net x-ready            <= [HMOT](CARD0).7i77.0.0.input-20   # E2.4 Ready Bb X
+net y-ready            <= [HMOT](CARD0).7i77.0.0.input-21   # E2.5 Ready Bb Y
+net z-ready            <= [HMOT](CARD0).7i77.0.0.input-22   # E2.6 Ready Bb Z
+net spindle-ready      <= [HMOT](CARD0).7i77.0.0.input-23   # E2.7 main drive Ready Bb
+net spindle-zero-speed <= [HMOT](CARD0).7i77.0.0.input-24   # E3.0 main drive n = 0
+net door-closed        <= [HMOT](CARD0).7i77.0.0.input-26   # E3.2 door safety circuit [POL]
+net lube-level-ok      <= [HMOT](CARD0).7i77.0.0.input-27   # E3.3 float switch [POL]
+net lube-pressure      <= [HMOT](CARD0).7i77.0.0.input-28   # E3.4 pressure switch central lube
+net x-home-sw          <= [HMOT](CARD0).7i77.0.0.input-29   # E3.5 reference switch X [POL]
+net y-home-sw          <= [HMOT](CARD0).7i77.0.0.input-30   # E3.6 reference switch Y
+net z-home-sw          <= [HMOT](CARD0).7i77.0.0.input-31   # E3.7 reference switch Z
+
+# 7i84 inputs = original E4.0–E5.7, EMCO operating panel (+1FP1 -A7)
+net panel-e40          <= [HMOT](CARD0).7i84.0.2.input-00   # E4.0 panel key (function unknown)
+net panel-e41          <= [HMOT](CARD0).7i84.0.2.input-01   # E4.1
+net panel-e42          <= [HMOT](CARD0).7i84.0.2.input-02   # E4.2
+net panel-e43          <= [HMOT](CARD0).7i84.0.2.input-03   # E4.3
+net key-load-start     <= [HMOT](CARD0).7i84.0.2.input-04   # E4.4 Belade-Start (free)
+net key-switch         <= [HMOT](CARD0).7i84.0.2.input-05   # E4.5 key switch
+net key-aux-off        <= [HMOT](CARD0).7i84.0.2.input-06   # E4.6 AUX OFF
+net key-aux-on         <= [HMOT](CARD0).7i84.0.2.input-07   # E4.7 AUX ON
+net panel-e50          <= [HMOT](CARD0).7i84.0.2.input-08   # E5.0
+net key-cycle-start    <= [HMOT](CARD0).7i84.0.2.input-09   # E5.1 cycle start
+net key-cycle-start2   <= [HMOT](CARD0).7i84.0.2.input-10   # E5.2 cycle start / automatic door
+net ovr-a              <= [HMOT](CARD0).7i84.0.2.input-11   # E5.3 override switch S21 bit A
+net ovr-b              <= [HMOT](CARD0).7i84.0.2.input-12   # E5.4
+net ovr-c              <= [HMOT](CARD0).7i84.0.2.input-13   # E5.5
+net ovr-d              <= [HMOT](CARD0).7i84.0.2.input-14   # E5.6
+net ovr-e              <= [HMOT](CARD0).7i84.0.2.input-15   # E5.7
+
+# ================================================================ signals -> digital outputs
+net drive-power-on     => [HMOT](CARD0).7i77.0.0.output-00  # A2.0 drive supply contactor =1FA1.C1-K1
+net coolant-flood      => [HMOT](CARD0).7i77.0.0.output-01  # A2.1 coolant pump 1 (M8)
+net lube-pump          => [HMOT](CARD0).7i77.0.0.output-02  # A2.2 lube pump
+net coolant-mist       => [HMOT](CARD0).7i77.0.0.output-03  # A2.3 coolant pump 2 (M7)
+net atc-cleaning       => [HMOT](CARD0).7i77.0.0.output-04  # A2.4 turret cleaning valve Y1
+net tani-clamp         => [HMOT](CARD0).7i77.0.0.output-05  # A2.5 TANI clamp / TARM start
+net beacon             => [HMOT](CARD0).7i77.0.0.output-06  # A2.6 warning beacon
+net spindle-on         => [HMOT](CARD0).7i77.0.0.output-08  # A0.0 LED main drive on
+net coolant-flood      => [HMOT](CARD0).7i77.0.0.output-10  # A0.2 LED coolant
+net machine-is-on      => [HMOT](CARD0).7i84.0.2.output-00  # new: LinuxCNC enable in series with the safety relay
+
+addf [HMOT](CARD0).write         servo-thread

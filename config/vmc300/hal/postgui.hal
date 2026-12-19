@@ -1,6 +1,6 @@
 # EMCO VMC 300 – post-GUI HAL for the QtVCP screen bitcrush_mill (qtvcp/screens/bitcrush_mill).
 # The pins bitcrush_mill.* are created by the screen handler; every other signal comes from
-# io.hal / spindle.hal / lube.hal / main.hal. Polarity of the [POL] inputs is still unverified.
+# hal/hw/mesa.hal (or hal/sim/sim.hal) and hal/logic.hal, spindle.hal, lube.hal, atc.hal.
 
 # ---------------------------------------------------------------- machine status grid (Settings page)
 net estop-ok           => bitcrush_mill.estop-ok
@@ -15,8 +15,7 @@ net spindle-zero-speed => bitcrush_mill.spindle-zero-speed
 net x-home-sw          => bitcrush_mill.x-home
 net y-home-sw          => bitcrush_mill.y-home
 net z-home-sw          => bitcrush_mill.z-home
-# lube.hal only nets the inverted float switch (lube-level-low); the screen wants "level ok"
-net lube-level-ok      <= [HMOT](CARD0).7i77.0.0.input-27 => bitcrush_mill.lube-level-ok   # E3.3 [POL]
+net lube-level-ok      => bitcrush_mill.lube-level-ok
 net lube-pressure      => bitcrush_mill.lube-pressure
 net therm-spindle      => bitcrush_mill.therm-spindle
 net therm-fan          => bitcrush_mill.therm-fan

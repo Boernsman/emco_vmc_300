@@ -145,17 +145,7 @@ Hard overtravel limits ─────────► Drive enable chain (hardwa
 - [ ] Use halshow and halscope on the bench to check encoder counting and analog out (with a multimeter)
 - [ ] Mock the I/O with switches/LEDs and test E-stop/watchdog behavior
 
-Repo layout (proposed):
-```
-config/vmc300/
-  vmc300.ini
-  hal/main.hal  hal/io.hal  hal/spindle.hal  hal/atc.hal  hal/postgui.hal
-  python/remap.py  python/toplevel.py
-  components/atc.comp (or atc.py)
-  tool.tbl
-docs/  survey/  io-map.csv  safety.md  wiring/
-schematics/   (original + new)
-```
+Bench test without the machine: `sim.ini` (generated from `vmc300.ini` by `config/vmc300/tools/make_sim_ini.py`) runs the same logic, screen and M6 sequence with a simulated carousel – see `config/vmc300/README.md`.
 
 ---
 
@@ -243,22 +233,9 @@ Then:
 
 ---
 
-## 13. Bill of materials (preliminary, Scenario A)
+## 13. Bill of materials
 
-| Qty | Item | Notes |
-|---|---|---|
-| 1 | Mesa **7i92T** | Ethernet FPGA card |
-| 1 | Mesa **7i77** | 6 analog + enables, 6 encoders, 32 in / 16 out (X, Y, Z, TANI, spindle, MPG) |
-| 1 | Mesa **7i84** | 32 in / 16 out on the 7i77 expansion port (panel inputs E4–E7, new safety outputs) |
-| 1 | 5 V DC PSU (≥ 2 A) | Mesa logic + encoder supply |
-| 1 | Sub-D breakout boards / adapter cables | mate with the machine-side 810M plugs X111.x/X121.x/X131.x (encoders) and X141.x (setpoints/RFG) so the existing cables are reused |
-| 0–6 | Interposing relays (24 V coil, dry contact) | only if the 7i77 ENA outputs can't replace the RFG relay contacts **[TBD-M]** |
-| 1 | PC (Intel NIC) + touch monitor | |
-| 1 | 24 V DC PSU (≥ 5 A), regulated | today's 24 V is an unregulated rectifier on the 18 V transformer (`=1FA0.M1-V1`) |
-| 1 | Safety relay (E-stop + door), e.g. Pilz PNOZ | replaces the 810M NC-ON relay |
-| n | Interposing relays / SSRs, terminal blocks, shielded cable, ferrules | |
-| 0–1 | MPG pendant | only if the original Siemens handwheel (6FC9320-5DA) can't be used |
-| 1 | Touch probe + tool setter | Optional for v1 |
+Full purchase list with example parts: **[`docs/retrofit-bom.csv`](docs/retrofit-bom.csv)** (28 positions: required / conditional / optional). Core: Mesa 7i92T + 7i77 + 7i84, mini PC with Intel NIC + 1280×800 touch monitor, regulated 24 V and 5 V DIN supplies, 2-channel safety relay (E-stop + door), Sub-D 15/25 and IDC34 breakouts so the existing machine cables and EMCO I/O converters stay untouched. Interposing relays for the drive enables only if the 7i77 ENA outputs can't switch the RFG inputs directly. Everything kept: Baumüller drives, motors, encoders, transformers, contactors, operating panel, handwheel.
 
 ---
 
@@ -282,7 +259,7 @@ Then:
 Done: schematic redrawn (`qet/`), `docs/io-map.csv` filled, Mesa selection fixed (7i92T + 7i77 + 7i84).
 
 ➡ Next:
-1. Machine survey for the remaining **[TBD-M]** items (encoder levels, RFG/enable wiring, limits, tool-changer mechanics, Z drop test) and check the doubtful readings in `qet/REVIEW.md` against the paper originals
-2. Order the Mesa set, PSUs and safety relay (§13)
-3. Write the HAL/INI skeleton under `config/vmc300/` from `docs/io-map.csv`
+1. Machine survey for the remaining **[TBD-M]** / **[POL]** items (scaling, travels, encoder levels, RFG/enable wiring, input polarities, tool-changer heights and pocket count, Z drop test)
+2. Order the parts (`docs/retrofit-bom.csv`), flash the 7i92T, run `setup.sh`
+3. Bench test with `sim.ini`, then the real Mesa set without the machine (I/O with switches, analog with a meter)
 4. Draft the new safety and wiring diagram as new folios in the QElectroTech project
