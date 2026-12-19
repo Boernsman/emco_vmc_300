@@ -1202,10 +1202,11 @@
  ],
  "uncertain": [
   "-X7 Sh pin number read as 9 (smeared, could be 8 which is already U0)",
-  "-X112.2 pin for second +15V read as 12 (printed looks like 18); second 0V read as 10",
+  "-X112.2 pin for second +15V read as 12 (new scan still blurred: 12 or 18); second 0V 10, Sh 9",
   "dashed mechanical couplings motor M1 - B1 - B2 and M1 - Teilapparat A1 not represented",
   "cable shields (dashed loops) represented as outlines + 'shield' refs; X50-side shield end apparently unconnected",
   "U0 (X7:8) bridged to X50:6, X50:8, X50:11 (BSn3/BSn1/BSn2) via two dots - read from drawing",
-  "motor housing earth: PE wire of X100 drawn to motor housing, modelled as pe element"
+  "motor housing earth: PE wire of X100 drawn to motor housing, modelled as pe element",
+  "verified against scan 000672 (no value changes; new scan not sharper on X7/X112.2 pin digits)"
  ]
 }

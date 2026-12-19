@@ -555,7 +555,8 @@
  ],
  "uncertain": [
   "sheet is a table only (CNC inputs E4.0-E7.7 of +1FP1-A51 on X02405 pins 3-34); no wiring, transcribed as texts; table grid approximated by one outline",
-  "bold Blatt/Strompfad digits 6/8 ambiguous: E4.6 read 7.6, E5.6/E5.7 read 8.6",
-  "E6.0-E7.7 have no function entries; column 8 legend empty"
+  "bold Blatt/Strompfad digits 6/8: E4.6 still ambiguous on new scan, read 7.6 (sequence 7.5/7.7); E5.6/E5.7 read 8.6",
+  "E6.0-E7.7 have no function entries; column 8 legend empty",
+  "verified against scan 000672"
  ]
 }

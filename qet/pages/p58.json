@@ -1252,10 +1252,11 @@
   }
  ],
  "uncertain": [
-  "X122.2 pin of SH printed like '8' (same as 3rd pin); read as 9? by analogy with sheet =1FC2.G1",
-  "X7 signal names above pins 3 and 2 printed as l and m here (m and l on the Y-axis sheet) - transcribed as printed",
+  "verified against scan 000672",
+  "X122.2 SH pin is clearly printed '8' in new scan (duplicate of Ua2 pin 8) - likely a drawing error; kept as 9? by analogy with =1FC2.G1",
+  "X7 signal names above pins 3 and 2 confirmed printed as l and m (swapped vs Y-axis sheet) - transcribed as printed",
   "B1 pin 2 name read as 'Ukla' (tiny print); A1 label printed 'A1' without dash, written -A1",
-  "revision text '1 Signalquerv. ZW ab neu' partly guessed",
+  "revision text '1 Signalquerv. ZW ab neu' confirmed in new scan (meaning unclear); PE2 ref =1FG0.D1 small print",
   "cable shields (dashed loops) drawn as outlines; dashed mechanical coupling M1-B1-B2 not drawn"
  ]
 }

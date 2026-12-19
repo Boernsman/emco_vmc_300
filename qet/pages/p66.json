@@ -32,7 +32,7 @@
    "text": "",
    "pins": [
     {
-     "name": "A2.8",
+     "name": "A2.6",
      "side": "s",
      "x": 402,
      "y": 318
@@ -91,7 +91,7 @@
  "nets": [
   {
    "nodes": [
-    "a52:A2.8",
+    "a52:A2.6",
     "s25:1"
    ]
   },
@@ -147,9 +147,8 @@
   }
  ],
  "uncertain": [
-  "-A52 output read as A2.8 (could be A2.6)",
-  "-X502 output pin read as X0:20 (partly illegible)",
+  "-A52 output changed A2.8 -> A2.6: glyph ambiguous (6/8), but X02402:20/21/22 = A2.1/2/3 and :28 = A3.1 imply :25 = A2.6",
   "-X502 internals simplified (amplifier, LED, +24V, GND)",
-  "date 05.04.90 low resolution"
+  "verified against scan 000672"
  ]
 }

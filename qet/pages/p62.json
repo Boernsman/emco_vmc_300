@@ -1,77 +1,417 @@
 {
   "pdf_page": 62,
   "sheet": {
-    "plant": "=1FG0.M1", "location": "+1FL1", "blatt": "1", "of": "1",
-    "title_de": "KÜHLMITTELPUMPE 1+2 STEUERUNG", "title_en": "control coolant pump 1+2",
-    "kind": "Stromlaufplan / circuit diagram", "date": "05.04.90", "drawn_by": "Nelwek",
+    "plant": "=1FG0.M1",
+    "location": "+1FL1",
+    "blatt": "1",
+    "of": "1",
+    "title_de": "KÜHLMITTELPUMPE 1+2 STEUERUNG",
+    "title_en": "control coolant pump 1+2",
+    "kind": "Stromlaufplan / circuit diagram",
+    "date": "05.04.90",
+    "drawn_by": "Nelwek",
     "drawing_no": "VMC300/810M/ST/D",
-    "revisions": ["1 X511 entf. X530 neu 05.04.90 Nelwek 014232"]
+    "revisions": [
+      "1 X511 entf. X530 neu 05.04.90 Nelwek 014232"
+    ]
   },
-  "frame": {"x1": 48, "x8": 1462, "ytop": 80, "ybottom": 1082},
+  "frame": {
+    "x1": 48,
+    "x8": 1462,
+    "ytop": 80,
+    "ybottom": 1082
+  },
   "elements": [
-    {"id": "a52a", "type": "box", "x": 322, "y": 262, "w": 123, "h": 40, "label": "=1FA0.M1+1FP1-A52", "comment": "/4.1",
-     "text": "", "pins": [{"name": "A2.1", "side": "s", "x": 382, "y": 302}]},
-    {"id": "s20", "type": "pin", "x": 382, "y": 338, "label": "X02402:20"},
-    {"id": "x502a", "type": "box", "x": 243, "y": 368, "w": 200, "h": 147, "label": "=1FA0.M1-X502", "comment": "/4.5",
-     "text": "Verstärker / amplifier\n+24V  LED  GND", "dashed": true, "pins": [
-       {"name": "X1:20", "side": "n", "x": 382, "y": 368},
-       {"name": "X0:5", "side": "s", "x": 302, "y": 515},
-       {"name": "X0:7", "side": "s", "x": 382, "y": 515}]},
-    {"id": "k1", "type": "coil", "x": 300, "y": 848, "label": "=1FG1.D1-K1", "comment": ""},
-    {"id": "a52b", "type": "box", "x": 648, "y": 265, "w": 123, "h": 40, "label": "=1FA0.M1+1FP1-A52", "comment": "/4.1",
-     "text": "", "pins": [{"name": "A2.3", "side": "s", "x": 707, "y": 305}]},
-    {"id": "s22", "type": "pin", "x": 707, "y": 338, "label": "X02402:22"},
-    {"id": "x502b", "type": "box", "x": 565, "y": 372, "w": 203, "h": 146, "label": "=1FA0.M1-X502", "comment": "/4.5",
-     "text": "Verstärker / amplifier\n+24V  LED  GND", "dashed": true, "pins": [
-       {"name": "X1:22", "side": "n", "x": 707, "y": 372},
-       {"name": "X0:11", "side": "s", "x": 624, "y": 518},
-       {"name": "X0:13", "side": "s", "x": 706, "y": 518}]},
-    {"id": "k2", "type": "coil", "x": 622, "y": 853, "label": "=1FG2.D1-K1", "comment": ""},
-    {"id": "q1", "type": "no", "x": 1031, "y": 390, "label": "=1FG1.D1-Q1", "comment": "13/14\n=1FG0.D1/1.2"},
-    {"id": "q2", "type": "no", "x": 1031, "y": 470, "label": "=1FG2.D1-Q1", "comment": "13/14\n=1FG0.D1/1.5"},
-    {"id": "x530", "type": "box", "x": 997, "y": 738, "w": 141, "h": 87, "label": "=1FA0.M1-X530", "comment": "/2.4",
-     "text": "+24V", "pins": [
-       {"name": "X0:24", "side": "n", "x": 1029, "y": 738},
-       {"name": "X0:25", "side": "n", "x": 1108, "y": 738},
-       {"name": "X1:14", "side": "s", "x": 1029, "y": 825}]},
-    {"id": "s14", "type": "pin", "x": 1029, "y": 856, "label": "X02404:14"},
-    {"id": "a50", "type": "box", "x": 965, "y": 888, "w": 122, "h": 42, "label": "=1FA0.M1+1FP1-A50", "comment": "/2.1",
-     "text": "", "pins": [{"name": "E1.3", "side": "n", "x": 1029, "y": 888}]}
+    {
+      "id": "a52a",
+      "type": "box",
+      "x": 322,
+      "y": 262,
+      "w": 123,
+      "h": 40,
+      "label": "=1FA0.M1+1FP1-A52",
+      "comment": "/4.1",
+      "text": "",
+      "pins": [
+        {
+          "name": "A2.1",
+          "side": "s",
+          "x": 382,
+          "y": 302
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "pin",
+      "x": 382,
+      "y": 338,
+      "label": "X02402:20"
+    },
+    {
+      "id": "x502a",
+      "type": "box",
+      "x": 243,
+      "y": 368,
+      "w": 200,
+      "h": 147,
+      "label": "=1FA0.M1-X502",
+      "comment": "/4.5",
+      "text": "Verstärker / amplifier\n+24V  LED  GND",
+      "dashed": true,
+      "pins": [
+        {
+          "name": "X1:20",
+          "side": "n",
+          "x": 382,
+          "y": 368
+        },
+        {
+          "name": "X0:5",
+          "side": "s",
+          "x": 302,
+          "y": 515
+        },
+        {
+          "name": "X0:7",
+          "side": "s",
+          "x": 382,
+          "y": 515
+        }
+      ]
+    },
+    {
+      "id": "k1",
+      "type": "coil",
+      "x": 300,
+      "y": 848,
+      "label": "=1FG1.D1-K1",
+      "comment": ""
+    },
+    {
+      "id": "a52b",
+      "type": "box",
+      "x": 648,
+      "y": 265,
+      "w": 123,
+      "h": 40,
+      "label": "=1FA0.M1+1FP1-A52",
+      "comment": "/4.1",
+      "text": "",
+      "pins": [
+        {
+          "name": "A2.3",
+          "side": "s",
+          "x": 707,
+          "y": 305
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "pin",
+      "x": 707,
+      "y": 338,
+      "label": "X02402:22"
+    },
+    {
+      "id": "x502b",
+      "type": "box",
+      "x": 565,
+      "y": 372,
+      "w": 203,
+      "h": 146,
+      "label": "=1FA0.M1-X502",
+      "comment": "/4.5",
+      "text": "Verstärker / amplifier\n+24V  LED  GND",
+      "dashed": true,
+      "pins": [
+        {
+          "name": "X1:22",
+          "side": "n",
+          "x": 707,
+          "y": 372
+        },
+        {
+          "name": "X0:11",
+          "side": "s",
+          "x": 624,
+          "y": 518
+        },
+        {
+          "name": "X0:13",
+          "side": "s",
+          "x": 706,
+          "y": 518
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "type": "coil",
+      "x": 622,
+      "y": 853,
+      "label": "=1FG2.D1-K1",
+      "comment": ""
+    },
+    {
+      "id": "q1",
+      "type": "no",
+      "x": 1031,
+      "y": 390,
+      "label": "=1FG1.D1-Q1",
+      "comment": "13/14\n=1FG0.D1/1.2"
+    },
+    {
+      "id": "q2",
+      "type": "no",
+      "x": 1031,
+      "y": 470,
+      "label": "=1FG2.D1-Q1",
+      "comment": "13/14\n=1FG0.D1/1.5"
+    },
+    {
+      "id": "x530",
+      "type": "box",
+      "x": 997,
+      "y": 738,
+      "w": 141,
+      "h": 87,
+      "label": "=1FA0.M1-X530",
+      "comment": "/2.4",
+      "text": "+24V",
+      "pins": [
+        {
+          "name": "X0:24",
+          "side": "n",
+          "x": 1029,
+          "y": 738
+        },
+        {
+          "name": "X0:25",
+          "side": "n",
+          "x": 1108,
+          "y": 738
+        },
+        {
+          "name": "X1:14",
+          "side": "s",
+          "x": 1029,
+          "y": 825
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "pin",
+      "x": 1029,
+      "y": 856,
+      "label": "X02404:14"
+    },
+    {
+      "id": "a50",
+      "type": "box",
+      "x": 965,
+      "y": 888,
+      "w": 122,
+      "h": 42,
+      "label": "=1FA0.M1+1FP1-A50",
+      "comment": "/2.1",
+      "text": "",
+      "pins": [
+        {
+          "name": "E1.3",
+          "side": "n",
+          "x": 1029,
+          "y": 888
+        }
+      ]
+    }
   ],
   "outlines": [],
   "nets": [
-    {"nodes": ["a52a:A2.1", "s20:1"]}, {"nodes": ["s20:2", "x502a:X1:20"]},
-    {"nodes": ["x502a:X0:5", "k1:A1"]}, {"nodes": ["k1:A2", "x502a:X0:7"]},
-    {"nodes": ["a52b:A2.3", "s22:1"]}, {"nodes": ["s22:2", "x502b:X1:22"]},
-    {"nodes": ["x502b:X0:11", "k2:A1"]}, {"nodes": ["k2:A2", "x502b:X0:13"]},
-    {"nodes": ["x530:X0:25", "q1:1"], "name": "+24V"},
-    {"nodes": ["q1:2", "q2:1"]},
-    {"nodes": ["q2:2", "x530:X0:24"]},
-    {"nodes": ["x530:X0:24", "x530:X1:14"]},
-    {"nodes": ["x530:X1:14", "s14:1"]}, {"nodes": ["s14:2", "a50:E1.3"]}
+    {
+      "nodes": [
+        "a52a:A2.1",
+        "s20:1"
+      ]
+    },
+    {
+      "nodes": [
+        "s20:2",
+        "x502a:X1:20"
+      ]
+    },
+    {
+      "nodes": [
+        "x502a:X0:5",
+        "k1:A1"
+      ]
+    },
+    {
+      "nodes": [
+        "k1:A2",
+        "x502a:X0:7"
+      ]
+    },
+    {
+      "nodes": [
+        "a52b:A2.3",
+        "s22:1"
+      ]
+    },
+    {
+      "nodes": [
+        "s22:2",
+        "x502b:X1:22"
+      ]
+    },
+    {
+      "nodes": [
+        "x502b:X0:11",
+        "k2:A1"
+      ]
+    },
+    {
+      "nodes": [
+        "k2:A2",
+        "x502b:X0:13"
+      ]
+    },
+    {
+      "nodes": [
+        "x530:X0:25",
+        "q1:1"
+      ],
+      "name": "+24V"
+    },
+    {
+      "nodes": [
+        "q1:2",
+        "q2:1"
+      ]
+    },
+    {
+      "nodes": [
+        "q2:2",
+        "x530:X0:24"
+      ]
+    },
+    {
+      "nodes": [
+        "x530:X0:24",
+        "x530:X1:14"
+      ]
+    },
+    {
+      "nodes": [
+        "x530:X1:14",
+        "s14:1"
+      ]
+    },
+    {
+      "nodes": [
+        "s14:2",
+        "a50:E1.3"
+      ]
+    }
   ],
   "texts": [
-    {"x": 372, "y": 138, "text": "<1>"}, {"x": 698, "y": 140, "text": "<2>"}, {"x": 1025, "y": 145, "text": "<3>"},
-    {"x": 878, "y": 483, "text": "<4>"},
-    {"x": 330, "y": 914, "text": "1-2 =1FG0.D1/1.2"},
-    {"x": 330, "y": 939, "text": "3-4 =1FG0.D1/1.2"},
-    {"x": 330, "y": 960, "text": "5-6 =1FG0.D1/1.2"},
-    {"x": 330, "y": 978, "text": "13-14"},
-    {"x": 655, "y": 924, "text": "1-2 =1FG0.D1/1.5"},
-    {"x": 655, "y": 944, "text": "3-4 =1FG0.D1/1.5"},
-    {"x": 655, "y": 965, "text": "5-6 =1FG0.D1/1.5"},
-    {"x": 600, "y": 982, "text": "13-14"},
-    {"x": 583, "y": 1053, "text": "OPTION"},
-    {"x": 1067, "y": 1066, "text": "<100>"},
-    {"x": 1477, "y": 165, "text": "1 Leistung Kühlmittelppe. 1 / power coolant pump 1"},
-    {"x": 1477, "y": 205, "text": "2 Leistung Kühlmittelppe. 2 / power coolant pump 2"},
-    {"x": 1477, "y": 245, "text": "3 Thermische Störung Kühlmittelpumpe 1+2 / therm. overload coolant pump 1+2"},
-    {"x": 1477, "y": 305, "text": "4 Kontakt =1FG2.D1-Q1 (13/14) entfällt bei einer Kühlmittelppe. / contact =1FG2.D1-Q1 (13/14) not necessary by one coolant pump"}
+    {
+      "x": 372,
+      "y": 138,
+      "text": "<1>"
+    },
+    {
+      "x": 698,
+      "y": 140,
+      "text": "<2>"
+    },
+    {
+      "x": 1025,
+      "y": 145,
+      "text": "<3>"
+    },
+    {
+      "x": 878,
+      "y": 483,
+      "text": "<4>"
+    },
+    {
+      "x": 330,
+      "y": 914,
+      "text": "1-2 =1FG0.D1/1.2"
+    },
+    {
+      "x": 330,
+      "y": 939,
+      "text": "3-4 =1FG0.D1/1.2"
+    },
+    {
+      "x": 330,
+      "y": 960,
+      "text": "5-6 =1FG0.D1/1.2"
+    },
+    {
+      "x": 330,
+      "y": 978,
+      "text": "13-14"
+    },
+    {
+      "x": 655,
+      "y": 924,
+      "text": "1-2 =1FG0.D1/1.5"
+    },
+    {
+      "x": 655,
+      "y": 944,
+      "text": "3-4 =1FG0.D1/1.5"
+    },
+    {
+      "x": 655,
+      "y": 965,
+      "text": "5-6 =1FG0.D1/1.5"
+    },
+    {
+      "x": 600,
+      "y": 982,
+      "text": "13-14"
+    },
+    {
+      "x": 583,
+      "y": 1053,
+      "text": "OPTION"
+    },
+    {
+      "x": 1067,
+      "y": 1066,
+      "text": "<100>"
+    },
+    {
+      "x": 1477,
+      "y": 165,
+      "text": "1 Leistung Kühlmittelppe. 1 / power coolant pump 1"
+    },
+    {
+      "x": 1477,
+      "y": 205,
+      "text": "2 Leistung Kühlmittelppe. 2 / power coolant pump 2"
+    },
+    {
+      "x": 1477,
+      "y": 245,
+      "text": "3 Thermische Störung Kühlmittelpumpe 1+2 / therm. overload coolant pump 1+2"
+    },
+    {
+      "x": 1477,
+      "y": 305,
+      "text": "4 Kontakt =1FG2.D1-Q1 (13/14) entfällt bei einer Kühlmittelppe. / contact =1FG2.D1-Q1 (13/14) not necessary by one coolant pump"
+    }
   ],
   "uncertain": [
     "-X502 modules: internal circuit (amplifier, LED, +24V, GND) simplified to a dashed box; X1:20 passes via LED to X0:7 (GND), amplifier output X0:5",
     "-X530: internal through-line X0:24 -> X1:14 given as a net; X0:25 is internal +24V",
     "OPTION bracket under column 3-4 (pump 2 circuit is optional)",
-    "date and revision row hard to read: '05.04.90', revision '1 X511 entf. X530 neu', Mittlg.Nr 014232?"
+    "verified against scan 000672"
   ]
 }

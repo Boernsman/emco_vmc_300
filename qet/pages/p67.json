@@ -1,104 +1,550 @@
 {
   "pdf_page": 67,
   "sheet": {
-    "plant": "=1FP1.M1", "location": "+1FL1", "blatt": "1", "of": "1",
-    "title_de": "TÜR-ÜBERWACHUNG", "title_en": "checking for door",
-    "kind": "Stromlaufplan / circuit diagram", "date": "11.04.90", "drawn_by": "Nelwek",
+    "plant": "=1FP1.M1",
+    "location": "+1FL1",
+    "blatt": "1",
+    "of": "1",
+    "title_de": "TÜR-ÜBERWACHUNG",
+    "title_en": "checking for door",
+    "kind": "Stromlaufplan / circuit diagram",
+    "date": "11.04.90",
+    "drawn_by": "Nelwek",
     "drawing_no": "VMC300/810M/ST/D",
-    "revisions": ["1 X511 entf. X530 neu 05.04.90 Nelwek 014252"]
+    "revisions": [
+      "1 X511 entf. X530 neu 05.04.90 Nelwek 014232"
+    ]
   },
-  "frame": {"x1": 35, "x8": 1450, "ytop": 97, "ybottom": 1078},
+  "frame": {
+    "x1": 35,
+    "x8": 1450,
+    "ytop": 97,
+    "ybottom": 1078
+  },
   "elements": [
-    {"id": "r1", "type": "ref", "x": 272, "y": 299, "rot": 180, "label": "2L+/=1FA0.M1/7.5"},
-    {"id": "t1", "type": "terminal", "x": 342, "y": 300, "label": "-X10:1"},
-    {"id": "t2", "type": "terminal", "x": 532, "y": 302, "label": "-X10:2"},
-    {"id": "t3", "type": "terminal", "x": 655, "y": 302, "label": "-X10:3"},
-    {"id": "t4", "type": "terminal", "x": 858, "y": 305, "label": "-X10:4"},
-    {"id": "k1a", "type": "co", "x": 332, "y": 440, "label": "-K1", "comment": "/3  11-12/14"},
-    {"id": "k2a", "type": "co", "x": 360, "y": 540, "label": "-K2", "comment": "/4  11-12/14"},
-    {"id": "s1a", "type": "ls_no", "x": 532, "y": 440, "label": "+1FU1-S1", "comment": "13-14"},
-    {"id": "t22", "type": "terminal", "x": 532, "y": 492, "label": "-X10:22"},
-    {"id": "s2b", "type": "ls_nc", "x": 532, "y": 545, "label": "+1FU1-S2", "comment": "21-22"},
-    {"id": "t24", "type": "terminal", "x": 532, "y": 641, "label": "-X10:24"},
-    {"id": "k1", "type": "coil", "x": 530, "y": 812, "label": "-K1", "comment": ""},
-    {"id": "v1", "type": "diode", "x": 592, "y": 810, "rot": 180, "label": "-V1", "comment": ""},
-    {"id": "t19a", "type": "terminal", "x": 530, "y": 862, "label": "-X10:19"},
-    {"id": "s1b", "type": "ls_nc", "x": 655, "y": 440, "label": "+1FU1-S1", "comment": "21-22"},
-    {"id": "t23", "type": "terminal", "x": 655, "y": 492, "label": "-X10:23"},
-    {"id": "s2a", "type": "ls_no", "x": 655, "y": 545, "label": "+1FU1-S2", "comment": "13-14"},
-    {"id": "t25", "type": "terminal", "x": 655, "y": 601, "label": "-X10:25"},
-    {"id": "k1b", "type": "co", "x": 698, "y": 678, "label": "-K1", "comment": "/3  21-22/24"},
-    {"id": "k2b", "type": "co", "x": 810, "y": 678, "label": "-K2", "comment": "/4  21-22/24"},
-    {"id": "t26", "type": "terminal", "x": 743, "y": 743, "label": "-X10:26"},
-    {"id": "k2", "type": "coil", "x": 742, "y": 812, "label": "-K2", "comment": ""},
-    {"id": "v2", "type": "diode", "x": 802, "y": 810, "rot": 180, "label": "-V2", "comment": ""},
-    {"id": "t19b", "type": "terminal", "x": 742, "y": 864, "label": "-X10:19"},
-    {"id": "r2", "type": "ref", "x": 405, "y": 858, "rot": 180, "label": "GND/=1FD1.M1/1.5"},
-    {"id": "k1c", "type": "co", "x": 868, "y": 405, "label": "-K1", "comment": "/3  31-32/34"},
-    {"id": "k2c", "type": "co", "x": 968, "y": 485, "label": "-K2", "comment": "/4  31-32/34"},
-    {"id": "x530", "type": "box", "x": 1007, "y": 737, "w": 141, "h": 85, "label": "=1FA0.M1-X530.",
-     "comment": "/2.4", "text": "+24V", "dashed": true, "pins": [
-       {"name": "X0:55", "side": "n", "x": 1038, "y": 737},
-       {"name": "X0:56", "side": "n", "x": 1118, "y": 737},
-       {"name": "X1:29", "side": "s", "x": 1038, "y": 822}]},
-    {"id": "p28", "type": "pin", "x": 1038, "y": 855, "label": "X02404:28"},
-    {"id": "a50", "type": "box", "x": 975, "y": 885, "w": 120, "h": 45, "label": "=1FA0.M1+1FP1-A50",
-     "comment": "/2.1", "text": "", "pins": [
-       {"name": "E3.2", "side": "n", "x": 1038, "y": 885}]}
+    {
+      "id": "r1",
+      "type": "ref",
+      "x": 272,
+      "y": 299,
+      "rot": 180,
+      "label": "2L+/=1FA0.M1/7.5"
+    },
+    {
+      "id": "t1",
+      "type": "terminal",
+      "x": 342,
+      "y": 300,
+      "label": "-X10:1"
+    },
+    {
+      "id": "t2",
+      "type": "terminal",
+      "x": 532,
+      "y": 302,
+      "label": "-X10:2"
+    },
+    {
+      "id": "t3",
+      "type": "terminal",
+      "x": 655,
+      "y": 302,
+      "label": "-X10:3"
+    },
+    {
+      "id": "t4",
+      "type": "terminal",
+      "x": 858,
+      "y": 305,
+      "label": "-X10:4"
+    },
+    {
+      "id": "k1a",
+      "type": "co",
+      "x": 332,
+      "y": 440,
+      "label": "-K1",
+      "comment": "/3  11-12/14"
+    },
+    {
+      "id": "k2a",
+      "type": "co",
+      "x": 360,
+      "y": 540,
+      "label": "-K2",
+      "comment": "/4  11-12/14"
+    },
+    {
+      "id": "s1a",
+      "type": "ls_no",
+      "x": 532,
+      "y": 440,
+      "label": "+1FU1-S1",
+      "comment": "13-14"
+    },
+    {
+      "id": "t22",
+      "type": "terminal",
+      "x": 532,
+      "y": 492,
+      "label": "-X10:22"
+    },
+    {
+      "id": "s2b",
+      "type": "ls_nc",
+      "x": 532,
+      "y": 545,
+      "label": "+1FU1-S2",
+      "comment": "21-22"
+    },
+    {
+      "id": "t24",
+      "type": "terminal",
+      "x": 532,
+      "y": 641,
+      "label": "-X10:24"
+    },
+    {
+      "id": "k1",
+      "type": "coil",
+      "x": 530,
+      "y": 812,
+      "label": "-K1",
+      "comment": ""
+    },
+    {
+      "id": "v1",
+      "type": "diode",
+      "x": 592,
+      "y": 810,
+      "rot": 180,
+      "label": "-V1",
+      "comment": ""
+    },
+    {
+      "id": "t19a",
+      "type": "terminal",
+      "x": 530,
+      "y": 862,
+      "label": "-X10:19"
+    },
+    {
+      "id": "s1b",
+      "type": "ls_nc",
+      "x": 655,
+      "y": 440,
+      "label": "+1FU1-S1",
+      "comment": "21-22"
+    },
+    {
+      "id": "t23",
+      "type": "terminal",
+      "x": 655,
+      "y": 492,
+      "label": "-X10:23"
+    },
+    {
+      "id": "s2a",
+      "type": "ls_no",
+      "x": 655,
+      "y": 545,
+      "label": "+1FU1-S2",
+      "comment": "13-14"
+    },
+    {
+      "id": "t25",
+      "type": "terminal",
+      "x": 655,
+      "y": 601,
+      "label": "-X10:25"
+    },
+    {
+      "id": "k1b",
+      "type": "co",
+      "x": 698,
+      "y": 678,
+      "label": "-K1",
+      "comment": "/3  21-22/24"
+    },
+    {
+      "id": "k2b",
+      "type": "co",
+      "x": 810,
+      "y": 678,
+      "label": "-K2",
+      "comment": "/4  21-22/24"
+    },
+    {
+      "id": "t26",
+      "type": "terminal",
+      "x": 743,
+      "y": 743,
+      "label": "-X10:26"
+    },
+    {
+      "id": "k2",
+      "type": "coil",
+      "x": 742,
+      "y": 812,
+      "label": "-K2",
+      "comment": ""
+    },
+    {
+      "id": "v2",
+      "type": "diode",
+      "x": 802,
+      "y": 810,
+      "rot": 180,
+      "label": "-V2",
+      "comment": ""
+    },
+    {
+      "id": "t19b",
+      "type": "terminal",
+      "x": 742,
+      "y": 864,
+      "label": "-X10:19"
+    },
+    {
+      "id": "r2",
+      "type": "ref",
+      "x": 405,
+      "y": 858,
+      "rot": 180,
+      "label": "GND/=1FD1.M1/1.5"
+    },
+    {
+      "id": "k1c",
+      "type": "co",
+      "x": 868,
+      "y": 405,
+      "label": "-K1",
+      "comment": "/3  31-32/34"
+    },
+    {
+      "id": "k2c",
+      "type": "co",
+      "x": 968,
+      "y": 485,
+      "label": "-K2",
+      "comment": "/4  31-32/34"
+    },
+    {
+      "id": "x530",
+      "type": "box",
+      "x": 1007,
+      "y": 737,
+      "w": 141,
+      "h": 85,
+      "label": "=1FA0.M1-X530.",
+      "comment": "/2.4",
+      "text": "+24V",
+      "dashed": true,
+      "pins": [
+        {
+          "name": "X0:55",
+          "side": "n",
+          "x": 1038,
+          "y": 737
+        },
+        {
+          "name": "X0:56",
+          "side": "n",
+          "x": 1118,
+          "y": 737
+        },
+        {
+          "name": "X1:29",
+          "side": "s",
+          "x": 1038,
+          "y": 822
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "type": "pin",
+      "x": 1038,
+      "y": 855,
+      "label": "X02404:29"
+    },
+    {
+      "id": "a50",
+      "type": "box",
+      "x": 975,
+      "y": 885,
+      "w": 120,
+      "h": 45,
+      "label": "=1FA0.M1+1FP1-A50",
+      "comment": "/2.1",
+      "text": "",
+      "pins": [
+        {
+          "name": "E3.2",
+          "side": "n",
+          "x": 1038,
+          "y": 885
+        }
+      ]
+    }
   ],
   "outlines": [],
   "nets": [
-    {"nodes": ["r1:1", "t1:1", "t2:1", "t3:1", "t4:1"], "name": "2L+"},
-    {"nodes": ["t1:2", "k1a:NO"]},
-    {"nodes": ["k1a:C", "k2a:C"]},
-    {"nodes": ["t2:2", "s1a:1"]},
-    {"nodes": ["s1a:2", "t22:1"]},
-    {"nodes": ["t22:2", "s2b:1"]},
-    {"nodes": ["s2b:2", "t24:1", "k2a:NC"]},
-    {"nodes": ["t24:2", "k1:A1", "v1:2"]},
-    {"nodes": ["k1:A2", "v1:1", "t19a:1"]},
-    {"nodes": ["r2:1", "t19a:2", "t19b:2"], "name": "GND"},
-    {"nodes": ["t3:2", "s1b:1"]},
-    {"nodes": ["s1b:2", "t23:1"]},
-    {"nodes": ["t23:2", "s2a:1"]},
-    {"nodes": ["s2a:2", "t25:1"]},
-    {"nodes": ["t25:2", "k1b:C", "k2b:C"]},
-    {"nodes": ["k1b:NO", "t26:1", "k2b:NO"]},
-    {"nodes": ["t26:2", "k2:A1", "v2:2"]},
-    {"nodes": ["k2:A2", "v2:1", "t19b:1"]},
-    {"nodes": ["t4:2", "k1c:NC"]},
-    {"nodes": ["k1c:C", "k2c:C"]},
-    {"nodes": ["k2c:NO", "x530:X0:55"]},
-    {"nodes": ["x530:X1:29", "p28:1"]},
-    {"nodes": ["p28:2", "a50:E3.2"]}
+    {
+      "nodes": [
+        "r1:1",
+        "t1:1",
+        "t2:1",
+        "t3:1",
+        "t4:1"
+      ],
+      "name": "2L+"
+    },
+    {
+      "nodes": [
+        "t1:2",
+        "k1a:NO"
+      ]
+    },
+    {
+      "nodes": [
+        "k1a:C",
+        "k2a:C"
+      ]
+    },
+    {
+      "nodes": [
+        "t2:2",
+        "s1a:1"
+      ]
+    },
+    {
+      "nodes": [
+        "s1a:2",
+        "t22:1"
+      ]
+    },
+    {
+      "nodes": [
+        "t22:2",
+        "s2b:1"
+      ]
+    },
+    {
+      "nodes": [
+        "s2b:2",
+        "t24:1",
+        "k2a:NC"
+      ]
+    },
+    {
+      "nodes": [
+        "t24:2",
+        "k1:A1",
+        "v1:2"
+      ]
+    },
+    {
+      "nodes": [
+        "k1:A2",
+        "v1:1",
+        "t19a:1"
+      ]
+    },
+    {
+      "nodes": [
+        "r2:1",
+        "t19a:2",
+        "t19b:2"
+      ],
+      "name": "GND"
+    },
+    {
+      "nodes": [
+        "t3:2",
+        "s1b:1"
+      ]
+    },
+    {
+      "nodes": [
+        "s1b:2",
+        "t23:1"
+      ]
+    },
+    {
+      "nodes": [
+        "t23:2",
+        "s2a:1"
+      ]
+    },
+    {
+      "nodes": [
+        "s2a:2",
+        "t25:1"
+      ]
+    },
+    {
+      "nodes": [
+        "t25:2",
+        "k1b:C",
+        "k2b:C"
+      ]
+    },
+    {
+      "nodes": [
+        "k1b:NO",
+        "t26:1",
+        "k2b:NO"
+      ]
+    },
+    {
+      "nodes": [
+        "t26:2",
+        "k2:A1",
+        "v2:2"
+      ]
+    },
+    {
+      "nodes": [
+        "k2:A2",
+        "v2:1",
+        "t19b:1"
+      ]
+    },
+    {
+      "nodes": [
+        "t4:2",
+        "k1c:NC"
+      ]
+    },
+    {
+      "nodes": [
+        "k1c:C",
+        "k2c:C"
+      ]
+    },
+    {
+      "nodes": [
+        "k2c:NO",
+        "x530:X0:55"
+      ]
+    },
+    {
+      "nodes": [
+        "x530:X1:29",
+        "p28:1"
+      ]
+    },
+    {
+      "nodes": [
+        "p28:2",
+        "a50:E3.2"
+      ]
+    }
   ],
   "texts": [
-    {"x": 420, "y": 283, "text": "+1FL1-X10"},
-    {"x": 612, "y": 287, "text": "+24V"},
-    {"x": 420, "y": 482, "text": "+1FL1-X10"},
-    {"x": 420, "y": 622, "text": "+1FL1-X10"},
-    {"x": 630, "y": 733, "text": "+1FL1-X10"},
-    {"x": 428, "y": 843, "text": "+1FL1-X10"},
-    {"x": 610, "y": 846, "text": "GND"},
-    {"x": 183, "y": 430, "text": "<1>"},
-    {"x": 183, "y": 530, "text": "<2>"},
-    {"x": 1085, "y": 757, "text": "+24V"},
-    {"x": 497, "y": 875, "text": "K1: 11-12/14 .2"},
-    {"x": 497, "y": 930, "text": "21-22/24 .4"},
-    {"x": 497, "y": 975, "text": "31-32/34 .5"},
-    {"x": 710, "y": 875, "text": "K2: 11-12/14 .2"},
-    {"x": 710, "y": 930, "text": "21-22/24 .4"},
-    {"x": 710, "y": 975, "text": "31-32/34 .5"},
-    {"x": 1055, "y": 1060, "text": "<100>"},
-    {"x": 1497, "y": 163, "text": "1 S1...Türendschalter rechts / S1...door limit switch right"},
-    {"x": 1497, "y": 203, "text": "2 S2...Türendschalter links / S2...door limit switch left"}
+    {
+      "x": 420,
+      "y": 283,
+      "text": "+1FL1-X10"
+    },
+    {
+      "x": 612,
+      "y": 287,
+      "text": "+24V"
+    },
+    {
+      "x": 420,
+      "y": 482,
+      "text": "+1FL1-X10"
+    },
+    {
+      "x": 420,
+      "y": 622,
+      "text": "+1FL1-X10"
+    },
+    {
+      "x": 630,
+      "y": 733,
+      "text": "+1FL1-X10"
+    },
+    {
+      "x": 428,
+      "y": 843,
+      "text": "+1FL1-X10"
+    },
+    {
+      "x": 610,
+      "y": 846,
+      "text": "GND"
+    },
+    {
+      "x": 183,
+      "y": 430,
+      "text": "<1>"
+    },
+    {
+      "x": 183,
+      "y": 530,
+      "text": "<2>"
+    },
+    {
+      "x": 1085,
+      "y": 757,
+      "text": "+24V"
+    },
+    {
+      "x": 497,
+      "y": 875,
+      "text": "K1: 11-12/14 .2"
+    },
+    {
+      "x": 497,
+      "y": 930,
+      "text": "21-22/24 .4"
+    },
+    {
+      "x": 497,
+      "y": 975,
+      "text": "31-32/34 .5"
+    },
+    {
+      "x": 710,
+      "y": 875,
+      "text": "K2: 11-12/14 .2"
+    },
+    {
+      "x": 710,
+      "y": 930,
+      "text": "21-22/24 .4"
+    },
+    {
+      "x": 710,
+      "y": 975,
+      "text": "31-32/34 .5"
+    },
+    {
+      "x": 1055,
+      "y": 1060,
+      "text": "<100>"
+    },
+    {
+      "x": 1497,
+      "y": 163,
+      "text": "1 S1...Türendschalter rechts / S1...door limit switch right"
+    },
+    {
+      "x": 1497,
+      "y": 203,
+      "text": "2 S2...Türendschalter links / S2...door limit switch left"
+    }
   ],
   "uncertain": [
     "S1/S2 door switches drawn as mechanically operated contacts with roller symbol; transcribed as ls_no/ls_nc (13-14 NO, 21-22 NC)",
     "Two terminals labelled +1FL1-X10:19 (one under each coil) on the GND line",
-    "PLC input read as E3.2; A50 tag =1FA0.M1+1FP1-A50",
+    "PLC input E3.2 via X1:29 / X02404:29 (was read :28; consistent with X02404:30 = E3.3 on p64)",
     "X530 pin X0:56 only connects internally to +24V (no external wire)",
-    "Date read 11.04.90 / revision 05.04.90 (font shows 0 like 8); revision text 'X511 entf. X530 neu' (X511 vs X5II)",
-    "Cross-reference contact tables below coils transcribed as texts"
+    "Cross-reference contact tables below coils transcribed as texts",
+    "verified against scan 000672"
   ]
 }

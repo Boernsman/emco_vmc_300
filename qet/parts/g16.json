@@ -158,5 +158,7 @@
    "function": ""
   }
  ],
- "uncertain": []
+ "uncertain": [
+  "verified against scan 000672: all rows match."
+ ]
 }

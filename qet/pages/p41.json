@@ -642,8 +642,9 @@
  ],
  "uncertain": [
   "sheet is a table only (CNC outputs A0.0-A3.7 of +1FP1-A52 on X02402 pins 3-34, A2.x also via terminal converter -X502 connector X0); no wiring, transcribed as texts",
-  "A2.5 reference read '=1FV1.M0/1.6' (plant suffix M0 vs M8/MB and /1.6 vs /1.8 unclear)",
-  "A0.x Strompfad digits 9.6 vs 9.8 ambiguous (A0.6, A0.7)",
-  "plotter font A drawn like R: '=1FR1' read as =1FA1; column 8 legend empty"
+  "A2.5 reference '=1FV1.M0/1.6': second plant char is a closed glyph (could be M8/MB/M0), /1.6 matches A2.4 glyph; still unclear",
+  "A0.6/A0.7 read 9.6 (open glyph) on new scan",
+  "plotter font A drawn like R: '=1FR1' read as =1FA1; column 8 legend empty",
+  "verified against scan 000672"
  ]
 }

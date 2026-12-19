@@ -2,8 +2,9 @@ component vmc300_atc "EMCO VMC 300 tool carousel, driven by the spindle through 
 description """
 The VMC 300 carousel has no motor. With the head at the top (above the normal Z limit) a gear on the
 spindle shaft engages a bevel gear that turns the carousel (LinuxCNC forum thread 50054, =1FD1.M1).
-This component positions the carousel by turning the spindle slowly, with the drive's torque limit
-(relay =1FD1.M1-K1 "Momentenbegrenzung") switched on.
+This component positions the carousel by turning the spindle slowly. The drive's torque limit
+(relay =1FD1.M1-K1 "Momentenbegrenzung") is hardwired through switch +1FU1-S1 and is active whenever the
+head is in the change position, so the torque_limit pin is informational only.
 
 Sensors (=1FD1.M1): B1 "strobe" = one pulse per pocket (exact stop), B3 "Vorsteuerung" = slow-down
 zone before a pocket, B2 "Position 1" = pocket 1 (home). After power-on the first move homes on B2.

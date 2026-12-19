@@ -170,6 +170,7 @@
   }
  ],
  "uncertain": [
-  "=1FR1.M1 -B2: 'KOLBENDRUCKSCHALTER' partly damaged in print ('KOLBE?DRUCKSCHALTER'); completed from -B1 row."
+  "=1FR1.M1 -B2: 'KOLBENDRUCKSCHALTER' partly damaged in print ('KOLBE?DRUCKSCHALTER'); completed from -B1 row.",
+  "verified against scan 000672: all rows match; -B2 'KOLBENDRUCKSCHALTER' still damaged in this scan (original print defect)."
  ]
 }

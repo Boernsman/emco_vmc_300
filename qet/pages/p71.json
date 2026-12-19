@@ -120,6 +120,7 @@
     "Third motor lead labelled N/W on the drawing (read W). Motor bottom terminal ('Y') joined to X20:10, M1~ and the switch; switch next to the motor drawn as cam-operated NC contact (mech_nc), unlabelled",
     "X20:2 and X20:3 have pin stubs but no wires",
     "Sensor cable shield (ellipse) connected to X20 PE; not modelled as an element",
-    "Revision date 18.12.89 vs 10.12.89; Q1 aux contacts 13-14/21-22 are not wired on this sheet"
+    "Revision date 18.12.89 vs 10.12.89; Q1 aux contacts 13-14/21-22 are not wired on this sheet",
+    "verified against scan 000672 (this page is equally degraded in the new scan; 6/8 in ref digits, X2 33 and revision date still not resolvable)"
   ]
 }

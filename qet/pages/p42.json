@@ -810,6 +810,8 @@
   "-X10:29 upper end and -X10:30 lower end are open stubs on this sheet",
   "-S1 drawn as 3 NC poles (1-4, 2-5, 3-6) with mushroom actuator; modelled as 3 estop elements",
   "-B1 pin names read +1, 2, B1, A1; A10/B1 belong to 'OP. R3Y 610'",
-  "pin names of -X121 (+24V, 0V, PE) are printed names, not numbers"
+  "pin names of -X121 (+24V, 0V, PE) are printed names, not numbers",
+  "PE refs 'PE1/1.3' (3 could be 9) and 'PE1/6.2' (6 could be 8) still ambiguous on new scan; -X10:20 top terminal read 20 (heavy glyph, 28 not excluded)",
+  "verified against scan 000672"
  ]
 }

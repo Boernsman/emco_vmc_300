@@ -886,8 +886,9 @@
  "uncertain": [
   "circled letters S1/U1/S2/U2 are wire-link markers between the alternative button wiring (<1> or <2>) and -X205; modelled as ref elements with the letter as label",
   "-S3/-S4 contact numbering: left contact 4(top)/3, right contact 2(top)/1; right contact assumed NC (pb_nc), left NO",
-  "first input plug printed 'X20405:11' (apparent typo), transcribed as X02405:11",
-  "-S21 plug pins 24/20/8/16/12/4 (same numbers as -X204) carry no connector tag; mapping A->24, B->20, C->8, D->16, E->12, +24V->4 read from routing",
-  "-X205:6 and -X205:5 have no outside connection (open stubs)"
+  "first input plug printed 'X20405:11' (typo confirmed on new scan), transcribed as X02405:11",
+  "-S21 plug pins 24/20/8/16/12/4 (same numbers as -X204) carry no connector tag; mapping A->24, B->20, C->8, D->16, E->12, +24V->4 read from routing; new scan: S21 C pin looks like two digits (10/18?) while -X204 shows single digit 8; kept 8 (pin series 4..24 step 4)",
+  "-X205:6 and -X205:5 have no outside connection (open stubs)",
+  "verified against scan 000672"
  ]
 }

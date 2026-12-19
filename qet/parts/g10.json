@@ -161,7 +161,7 @@
  "uncertain": [
   "Page starts with a list title block: 'GERÄTESTÜCKLISTE/appliance list VMC301 06.04.90', Projektbez: ELEKTR. DOKUMENTATION, Zeichn.Nr.: VMC300/810M/ST/D, AuftragsNr: 530060",
   "-F1 ZEL683250 (Sicherungsautomat): no manufacturer printed",
-  "-Q0: digit zero vs letter O ambiguous in this font; same for 'IP00'",
-  "-L1 ZEG200114: no manufacturer printed"
+  "-L1 ZEG200114: no manufacturer printed",
+  "verified against scan 000672: all rows match; -Q0 and IP00 confirmed as digit zero (narrow 0 glyph)."
  ]
 }

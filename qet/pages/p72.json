@@ -431,9 +431,11 @@
   }
  ],
  "uncertain": [
-  "-X530 lower pin X1:19 / plug X02404:19 poorly legible here; confirmed by sheet p75 (same E2.0 / X0:34 path)",
+  "-X530 lower pin X1:19 / plug X02404:19 confirmed on new scan (9 vs 8 slightly blurred)",
   "'(2)' inside -A1 outline: meaning unclear",
   "-X502 drawn as dashed outline with internal optocoupler block (amplifier + LED); internal wiring simplified to IN/OUT/+24V/GND",
-  "K1 NC contact 12 unconnected"
+  "K1 NC contact 12 unconnected",
+  "Revision 4 Mittlg.-Nr. reads 014232 on new scan; p69/p70 show 014252 for the same 05.04.90 X530 change (5th digit 3 vs 5 uncertain)",
+  "verified against scan 000672"
  ]
 }

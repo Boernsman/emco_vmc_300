@@ -797,8 +797,9 @@
   }
  ],
  "uncertain": [
-  "X141.1 / A20 pin numbers of bl, rs, gr wires hidden by the connector symbols: read as 8?, 10?, 9? (21 is clear)",
-  "A50 input of S1 path read as E3.6 (last digit unclear, could be E3.0/E3.8)",
+  "verified against scan 000672",
+  "X141.1 / A20 pin numbers of bl, rs, gr wires still hidden by connector symbols in new scan: read as 8?, 10?, 9? (21 is clear)",
+  "A50 input of S1 path E3.6 (glyph 6/8 ambiguous, but follows X02404:32=E3.5 on p55 -> X02404:33=E3.6)",
   "SH/=1FC1.M1/1.3 -> SH/=1FC3.M1/1.3 is a dashed cable shield passing through, modelled as a net between the two refs",
   "+1FL1-X11:17 lower side goes to the dashed shield of the cable to X8 (outline only, no pin)",
   "X9 bus pins x.1 and x.2 are looped through inside A1; modelled as nets between box pins; BUS refs over the two groups kept as texts",

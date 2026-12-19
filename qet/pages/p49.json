@@ -30,14 +30,14 @@
   ],
   "texts": [
     {"x": 455, "y": 396, "text": "-Q1 aux: 13-14 (NO), 21-22 (NC)"},
-    {"x": 478, "y": 455, "text": "=1FB1.M0/1.2"},
+    {"x": 478, "y": 455, "text": "=1FB1.M1/1.2"},
     {"x": 500, "y": 745, "text": "eingebaut in Hauptantriebsmotor (=1DB1.G1-M1)"},
     {"x": 1040, "y": 1013, "text": "<100>"}
   ],
   "uncertain": [
-    "-Q1 auxiliary contacts 13-14 / 21-22 are not wired on this sheet; only cross-reference (vertical text) read as '=1FB1.M0/1.2' (M0 vs M1 unclear); kept as texts",
+    "verified against scan 000672",
+    "-Q1 auxiliary contacts 13-14 / 21-22 are not wired on this sheet; cross-reference (vertical text) reads '=1FB1.M1/1.2' on new scan (matches =1FB1.M1 sheet 1 '-Q1 13-14 /1.2'); kept as texts",
     "1L11 and 1L21 arrive twice (bus refs 1L11...31 and single refs 1L11/1L21 =1FA1.C1/1.4) and join at dots on -Q1:1 and -Q1:3",
-    "fan wheel below -E1 (mechanical coupling) not transcribed; PE goes to motor housing (pe element)",
-    "built-in note reads '(=1DB1.G1-M1)'"
+    "fan wheel below -E1 (mechanical coupling) not transcribed; PE goes to motor housing (pe element)"
   ]
 }

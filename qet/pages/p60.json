@@ -732,10 +732,11 @@
   }
  ],
  "uncertain": [
-  "right X530 channel numbers read as X0:8/X0:9, X1:6, X02404:6, A50 E0.3 (6/8/9 glyphs ambiguous; chosen by the channel pattern)",
-  "X502 output module internals (amplifier from +24V to X0:14, LED from X1:23 to GND/X0:16) simplified to a box",
-  "K1 contact mirror (11-12/14 =1FB1.M1/2.8, 21-22/24 =1FB1.M1/2.8, 31-32/34 =1FB1.M1/2.5, 41-42/44) kept as texts",
-  "revision 1 date read 30.10.89 (unclear); legend 6 has no English text",
-  "Y1 plug contacts 1/2 drawn as pin elements -Y1:1/-Y1:2"
+  "verified against scan 000672",
+  "right X530 channel X0:8/X0:9, X1:6, X02404:6, A50 E0.3: 6/8 glyphs still ambiguous in new scan; kept by channel pattern",
+  "K1 contact cross-refs 11/21 read =1FB1.M1/2.8 but glyph could be 2.6 in new scan; check against =1FB1.M1 sheet 2",
+  "X502 output module internals simplified to a box",
+  "K1 contact mirror kept as texts; Y1 plug contacts drawn as pin elements",
+  "legend 6 has no English text (confirmed)"
  ]
 }

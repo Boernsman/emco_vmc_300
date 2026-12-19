@@ -875,11 +875,11 @@
   }
  ],
  "uncertain": [
-  "X51 contact numbers under U2 (gr) and 2nd +5V (sw) read as 8 and 10 (font ambiguous 0/6/8)",
-  "X50 6th/9th contact read as 6 and 8 by elimination",
-  "A1 X53:8 Sh drawn to cable shield (modelled as ref 'Schirm'); X50:12 (gr/rt) tied to X53:7 BSd via dot - interpretation of crossing lines",
-  "X52:6 Sh goes to shield dot and on to X51:9 (br)",
-  "A1 signal names U0/Ua0 with overbars written as /U0 etc.; 'Ukla' partly legible",
-  "refs ZW/... could be 'ZK'; '=1FA1' printed in font where A looks like R"
+  "verified against scan 000672 (no value changes needed)",
+  "X51 contacts under U2 (gr) and 2nd BSd (br) both printed with the ambiguous 0/6/8 glyph; read 8 and 10, consistent with Heidenhain 12-pin assignment (Ua2=8, 0V=10, 0V sensor=11, Up=12, Up sensor=2)",
+  "X50 6th/9th contact (rs / ws) printed with 0/6/8 glyph; read 6 and 8 by elimination",
+  "A1 X53:8 Sh drawn to cable shield (modelled as ref 'Schirm'); X50:12 (gr/rt) tied to X53:7 BSd via dot - interpretation of crossing lines (same on new scan)",
+  "X52:6 Sh goes to shield dot and on to X51:9 (unlabelled wire); X52:1 BSd feeds ws->X51:11 and br->X51:10, X52:2 +5V feeds vl->X51:2 and sw->X51:12 (confirmed)",
+  "A1 signal names U0/U1/U2 with overbars written as /U0 etc.; 'Ukla' confirmed"
  ]
 }

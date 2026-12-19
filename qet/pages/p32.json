@@ -42,6 +42,6 @@
     "Overview sheet: 3-phase single-line; Q1 motor protection breakers drawn as cb, K1 contacts as no",
     "=1FV1.D1-T1 three-winding transformer as box; third (right) winding has no drawn connection",
     "-A1/-A2 dashed box carries both tags =1FV1.D1-A1 and =1FV1.D1-A2",
-    "ref at top read as 1L/1.7 (rotated text)"
+    "verified against scan 000672"
   ]
 }

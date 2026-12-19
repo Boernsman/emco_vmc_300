@@ -61,7 +61,8 @@
   ],
   "uncertain": [
     "Third path (X0:18-X0:19 -> E1.0) is a plain wire bridge with no device and no path number",
-    "X0:16 read as 16 (6/8 glyph ambiguity); E0.7, E0.6, E1.0 inputs",
-    "Foot switches S1/S2 drawn as NO contacts 13-14, transcribed as pb_no"
+    "X0:16 (path 1) and X0:18 (path 3) confirmed on new scan; E0.7, E0.6, E1.0 inputs",
+    "Foot switches S1/S2 drawn as NO contacts 13-14, transcribed as pb_no",
+    "verified against scan 000672"
   ]
 }

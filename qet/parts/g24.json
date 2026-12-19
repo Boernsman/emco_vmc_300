@@ -61,6 +61,7 @@
  ],
  "uncertain": [
   "=1FV2.M1 -Y1 and -B1 are blank (no part number/description).",
-  "Last row has placeholder designation '=' '+' '-' with no path (Schuko socket, not assigned to a device). Page says next page 16, but this is the last list page (rest of PDF page empty)."
+  "Last row has placeholder designation '=' '+' '-' with no path (Schuko socket, not assigned to a device). Page says next page 16, but this is the last list page (rest of PDF page empty).",
+  "verified against scan 000672: all rows match."
  ]
 }

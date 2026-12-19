@@ -130,7 +130,7 @@
    "x": 550,
    "y": 448,
    "rot": 0,
-   "label": "SH?/=1FV2.M1/1.2"
+   "label": "Sh1/=1FV2.M1/1.2"
   },
   {
    "id": "rrfg1",
@@ -891,10 +891,11 @@
   }
  ],
  "uncertain": [
-  "area right of X11:25 ref and around =1FD1.M1-K1 11-12 / R4 / R1 is erased on the scan: ref 'SH?/=1FV2.M1/1.2', R4 value, R1 tag/value ('?0E'), K1 contact 11 number and R1 right-hand connection (assumed to -10V like R2) are guesses",
-  "rotated refs RFG/=1FA0.M1/3.5 and RFG/=1FC1.M1/1.1 barely legible",
+  "verified against scan 000672",
+  "erased area (paper damage, also on new scan) right of X11:25 and around =1FD1.M1-K1 11-12 / R4 / R1: second shield ref reads 'SH.. ...2.M1/1.2', completed as 'Sh1/=1FV2.M1/1.2' from revision 1 'Signalquerv. SH1,Sh1 neu'; R4 value only '56..' legible (560E assumed like R3); R1 tag ('-R?') and value ('..0E') illegible; K1 contact 11 number and R1 right-hand connection (assumed to -10V like R2) are guesses",
+  "rotated refs RFG/=1FA0.M1/3.5 (upper) and RFG/=1FC1.M1/1.1 (lower) confirmed but faint",
   "X11:25 to X1:22 SE vertical partly faded; assumed continuous; br wire X11:22 to X1:18 also partly faded",
-  "opamp inside A1 (inputs X1:19 +, X1:18 -, output nsoll to X1:20, bridged to X1:21) modelled as small box",
+  "opamp inside A1 (inputs X1:19 +, X1:18 -, output nsoll to X1:20, bridged to X1:21) modelled as small box; X1:19 number faint, 18 clear",
   "X1:23 BSn bridged to X1:24; RFG is pin 12 (number displaced by the diagonal to the diode)",
   "X30:1..10 drawn as ribbon to VBUS/=1FA1.C1/1.4 (modelled as flat box, 1:1 pins); X1:16 +10V has no visible wire"
  ]

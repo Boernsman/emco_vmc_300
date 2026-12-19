@@ -854,7 +854,7 @@
   {
    "x": 562,
    "y": 866,
-   "text": "=1FP1.M1/1.6"
+   "text": "=1FP1.M1/1.8"
   },
   {
    "x": 712,
@@ -1030,8 +1030,9 @@
  "uncertain": [
   "sheet is a table only (CNC inputs E0.0-E3.7 of +1FP1-A50 via X02404 to terminal converter -X530 / connector X0); no wiring drawn, transcribed as texts; table grid approximated by one solid outline",
   "plotter font draws A like R: '=1FR1' read as =1FA1",
-  "6/8 ambiguous in bold refs: E1.5 =1FA1.M1/1.6, E2.7 =1FB1.M1/3.6, E3.2 =1FP1.M1/1.6 (could be .8); E0.4 /1.3 could be /1.8",
-  "E1.3 reference read =1FG0.M1/1.5",
-  "column 8 legend empty (only '1' markers)"
+  "E1.5 /1.6 and E2.7 /3.6 read as 6 (open glyph), E3.2 read /1.8 (closed glyph) on new scan; 6/8 still not fully certain",
+  "E1.3 reference =1FG0.M1/1.5 confirmed",
+  "column 8 legend empty (only '1' markers)",
+  "verified against scan 000672"
  ]
 }

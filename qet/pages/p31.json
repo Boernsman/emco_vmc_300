@@ -121,7 +121,8 @@
     "Tachos and encoders are mechanically coupled to the motors (solid/dashed shaft lines), not wired; left without nets",
     "Fan impeller coupled to -E1 not drawn as element (only text)",
     "capacitor -C1/C2/C3 right side is a short open stub (star point?)",
-    "revision 2 date/Mitt.Nr. barely legible (22.02.90?, 940295?)",
-    "-A1 rectifier pin names AC/DC/AUX invented (not printed)"
+    "-A1 rectifier pin names AC/DC/AUX invented (not printed)",
+    "revision 2 Mitt.Nr. still barely legible on new scan (940295?), date 22.02.90",
+    "verified against scan 000672"
   ]
 }

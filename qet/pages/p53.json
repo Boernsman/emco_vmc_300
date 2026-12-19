@@ -847,8 +847,9 @@
   }
  ],
  "uncertain": [
-  "internal A1 relay contacts: Stillstandsmeldung read as C=16, n=0 contact 14 (drawn closed), n≠0 contact 15 (open); Betriebsbereit C=22, 20 closed, 21 open",
-  "BUS ref column digit 6/8 ambiguous (font), read 1.6; X9 x.1 / x.2 internally bridged pin by pin; BUS flat cables modelled as thin boxes with 1:1 pins",
-  "X0:48 / X0:49 and E3.0 digits read through 0/8 font ambiguity; revision 2 has no name entry"
+  "verified against scan 000672 (no value changes needed)",
+  "internal A1 relay contacts (confirmed on new scan): Stillstandsmeldung C=16, n=0 contact 14 (drawn closed), n≠0 contact 15 (open); Betriebsbereit C=22, 20 closed (no external wire), 21 open",
+  "BUS ref '=1FC1.M1/1.6': last digit printed with ambiguous 6/8 glyph; X9 x.1 / x.2 internally bridged pin by pin; BUS flat cables modelled as thin boxes with 1:1 pins",
+  "revision 2 has no name entry"
  ]
 }

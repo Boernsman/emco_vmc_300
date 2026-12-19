@@ -26,7 +26,11 @@ setp atc.timeout   [ATC]TIMEOUT
 net atc-strobe      => atc.strobe                                  # E0.1 B1
 net atc-pos1        => atc.pos1                                    # E0.2 B2
 net atc-precontrol  => atc.precontrol                              # E0.4 B3
-net atc-zpos        => atc.z-top motion.digital-in-03              # E0.3 head at change height [TBD-M]
+# E0.3 = S1/K1 state (high while S1 is at rest = head NOT at change height) -> inverted [POL]
+loadrt not names=not.ztop
+addf not.ztop servo-thread
+net atc-zpos        => not.ztop.in
+net atc-ztop        <= not.ztop.out => atc.z-top motion.digital-in-03
 net machine-is-enabled => atc.enable
 
 # ---------------------------------------------------------------- command from the M6 remap
@@ -40,7 +44,9 @@ net atc-homed       <= atc.homed => motion.digital-in-06
 # ---------------------------------------------------------------- spindle drive (spindle.hal) + K1
 net atc-active      <= atc.active
 net atc-speed       <= atc.speed
-net atc-torque-limit <= atc.torque-limit => [HMOT](CARD0).7i84.0.2.output-01   # =1FD1.M1-K1 Momentenbegrenzung [TBD-M]
+# K1 "Momentenbegrenzung" is HARDWIRED (=1FD1.M1, scan p.60): its coil is fed +24V through the NC side of
+# the changeover switch +1FU1-S1 and drops out when S1 is actuated by the head in the change position.
+# The control only reads that state on E0.3 – nothing to drive here. atc.torque-limit stays unconnected.
 
 # ---------------------------------------------------------------- Z soft limit raised only during M6
 setp mux.zlim.in0  [AXIS_Z]MAX_LIMIT

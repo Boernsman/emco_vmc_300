@@ -157,10 +157,10 @@
   }
  ],
  "uncertain": [
-  "N terminal read as +1FL1-X2:19 (could be 18)",
   "lamp housing wire to PE line (junction at x 480) modelled as a pe element pe1 on the PE net",
-  "left refs page/column '/1.6' hard to read (1.6 or 1.8)",
-  "revision text '1 Signalquerv. PE2 ab neu' barely legible",
-  "legend column 8 has only empty entry 1"
+  "left refs '/1.6' (font draws 6 like 8; source page 63 refs sit in column 6)",
+  "N terminal +1FL1-X2:19 confirmed",
+  "legend column 8 has only empty entry 1",
+  "verified against scan 000672"
  ]
 }

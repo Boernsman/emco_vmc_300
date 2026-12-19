@@ -38,7 +38,7 @@
 <line x1="660" y1="200" x2="670" y2="200" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
 <text x="646" y="202" text="X9:3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <line x1="40" y1="220" x2="40" y2="230" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="41" y="218" text="X1:9" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="41" y="218" text="X1:3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <line x1="110" y1="220" x2="110" y2="230" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
 <text x="111" y="218" text="X0:L+1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <line x1="150" y1="220" x2="150" y2="230" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
@@ -89,7 +89,7 @@
 <terminal uuid="{3b407038-1568-1a3d-dfd7-079b0d6a268a}" name="X9:1" x="670" y="160" orientation="e" type="Generic"/>
 <terminal uuid="{e54f8b27-e1ee-7774-d2c6-68d4d51e816f}" name="X9:2" x="670" y="180" orientation="e" type="Generic"/>
 <terminal uuid="{33b0158f-96d2-f243-d902-a0b2f32802d1}" name="X9:3" x="670" y="200" orientation="e" type="Generic"/>
-<terminal uuid="{c2532b8b-b5d3-09b8-845d-dc8c05c51c19}" name="X1:9" x="40" y="230" orientation="s" type="Generic"/>
+<terminal uuid="{7163619b-5834-4905-fda5-c564f600e3ac}" name="X1:3" x="40" y="230" orientation="s" type="Generic"/>
 <terminal uuid="{6bf15892-c5b0-e9ba-bb9d-ba311f71ce6e}" name="X0:L+1" x="110" y="230" orientation="s" type="Generic"/>
 <terminal uuid="{f51e7afb-6149-fd49-2086-cc60f17fb735}" name="X0:L-1" x="150" y="230" orientation="s" type="Generic"/>
 <terminal uuid="{8a6258b9-646e-9be3-71bb-2f9798a3f4c2}" name="X1:7" x="240" y="230" orientation="s" type="Generic"/>

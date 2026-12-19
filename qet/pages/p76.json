@@ -504,6 +504,8 @@
  "uncertain": [
   "this sheet is an older issue of =1FV2.M1 Blatt 2 (same as p75 without E3.1 / rev 'E3.1 neu'); +1DU1-X1:4 (open side of A1 changeover) has no outgoing wire",
   "-X502 drawn as dashed outline with internal optocoupler block; internal wiring simplified to IN/OUT/+24V/GND",
-  "X530 / X02404 pin numbers small but consistent with p75 (X1:20/X02404:20, X1:19/X02404:19)"
+  "X530 / X02404 pin numbers small but consistent with p75 (X1:20/X02404:20, X1:19/X02404:19)",
+  "sheet date 06.04.90 confirmed; revision 4 Mittlg.-Nr. 014232 vs 014252 (p69/p70) not resolvable",
+  "verified against scan 000672"
  ]
 }

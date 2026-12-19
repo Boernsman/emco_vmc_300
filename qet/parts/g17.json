@@ -159,6 +159,7 @@
   }
  ],
  "uncertain": [
-  "Rows whose only text is an 'eingebaut/angebaut in^...' line (printed on the Funktionstext line) keep it in description so the row has one; where a real description exists it goes to function."
+  "Rows whose only text is an 'eingebaut/angebaut in^...' line (printed on the Funktionstext line) keep it in description so the row has one; where a real description exists it goes to function.",
+  "verified against scan 000672: all rows match."
  ]
 }

@@ -67,8 +67,8 @@
     {"x": 1430, "y": 246, "text": "4 Steckdose 220V / socket 220V"}
   ],
   "uncertain": [
-    "left reference of the top wire reads '2L10/=1FA0.C0/1.4' (wire itself labelled 2L1) - may be '2L1/'",
     "PE connections of chokes, lamp housings and motor drawn as wires to the PE rail; modelled with pe elements",
-    "fan impeller of -E1 (mechanically coupled to motor) only noted in comment"
+    "fan impeller of -E1 (mechanically coupled to motor) only noted in comment",
+    "verified against scan 000672"
   ]
 }

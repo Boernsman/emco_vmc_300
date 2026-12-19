@@ -182,6 +182,7 @@
  ],
  "uncertain": [
   "Rows =1FV1.D1 -A1/-A2 and =1FV2.G1 -A1/-B1/-B2 have no part number; their only text is on the Funktionstext line, put in `function` with '^' kept as printed (description empty).",
-  "Last row (=1FV2.G1 -M1) printed in a different typeface (added later); part_no 'ZM0910346' - 0 vs O uncertain."
+  "Last row (=1FV2.G1 -M1) part_no ZM0910346 confirmed (digit 0) in scan 000672.",
+  "verified against scan 000672: all rows match."
  ]
 }

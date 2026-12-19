@@ -12,9 +12,9 @@
   "drawn_by": "Nelwek",
   "drawing_no": "VMC300/810M/ST/D",
   "revisions": [
-   "1 +1FL1-X2:5/=1FA1.E3-E2 NEU 27.09.89 NELWEK",
+   "1 +1FL1-X2:3/=1FA1.E3-E2 NEU 27.09.89 NELWEK",
    "2 =1FA1.C1-L2/C1..3/X5 NEU 22.02.90 Nelwek 042295",
-   "3 -X1:9/7/8 war 1/2/3 06.04.90 Nelwek"
+   "3 -X1:3/7/8 war 1/2/3 06.04.90 Nelwek"
   ]
  },
  "frame": {
@@ -604,7 +604,7 @@
      "y": 895
     },
     {
-     "name": "X1:9",
+     "name": "X1:3",
      "side": "s",
      "x": 250,
      "y": 912
@@ -1227,7 +1227,7 @@
     "rpeL:1",
     "rpeR:1",
     "a1:X0:PE",
-    "a1:X1:9"
+    "a1:X1:3"
    ],
    "name": "PE"
   },
@@ -1435,12 +1435,14 @@
   }
  ],
  "uncertain": [
-  "-X11 bridges below the plug: drawn with dots joining X11:1-X11:2 and X11:3-X11:4 (via a second dot on the X11:2 line); a literal reading would short L and N, transcribed as L = X11:1+2 -> E1:1, N = X11:3+4 -> E1:2",
-  "two +1FL1-X2 terminals on the N line are both printed '15' (x=1057 and x=1218); second one labelled '+1FL1-X2:15?'",
+  "verified against scan 000672",
+  "-X11 bridges below the plug (confirmed on new scan): dots join X11:1-X11:2 and X11:3-X11:4, plus a link from X11:3/4 to a second dot on the X11:2 line; a literal reading would short L and N, transcribed as L = X11:1+2 -> E1:1, N = X11:3+4 -> E1:2",
+  "two +1FL1-X2 terminals on the N line are both clearly printed '15' (x=1057 and x=1218); second one labelled '+1FL1-X2:15?'",
   "-L2 and -L1 3-phase chokes drawn as boxes; their core bars and the core of -T1 are tied to the PE21 line (T1 core-to-PE link not representable)",
   "-T1 drawn as star-connected autotransformer (1U1/2U3 taps, common star point); modelled as trafo3 U1..W1 -> U2..W2",
-  "right-hand 1L1...3 reference read '=1FG0.D1/1.2' (G/C and D/0 unclear)",
+  "right-hand 1L1...3 reference reads '=1FG0.D1/1.2' on new scan (G still not certain)",
   "-A1 X9 bus and X25 VBUS: one ref per wire, all to BUS/=1FB1.M1/3.4 resp. VBUS/=1FB1.M1/2.2",
-  "X1:9 has a shield/earth mark and is routed to the -X0 PE pin"
+  "A1 pin read X1:3 (was X1:9; flat-top 3, matches revision 3 '-X1:3/7/8 war 1/2/3'); it has a shield/earth mark and is routed to the -X0 PE pin",
+  "revision 1 terminal reads 'X2:3' on new scan (same glyph as 'E3'); Mitteilungs-Nr. of rev 2 printed '942295', kept 042295"
  ]
 }

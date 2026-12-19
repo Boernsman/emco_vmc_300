@@ -141,7 +141,7 @@
    "bmk": "-K1",
    "path": "1.2",
    "part_no": "ZEL590210",
-   "description": "WECHSELSTROMSCHÜTZ 3TJ 5001 - OBB4",
+   "description": "WECHSELSTROMSCHÜTZ 3TJ 5001 - 0BB4",
    "order_no": "",
    "manufacturer": "SIEMENS",
    "function": ""
@@ -185,7 +185,7 @@
    "bmk": "-K1",
    "path": "1.3",
    "part_no": "ZEL590210",
-   "description": "WECHSELSTROMSCHÜTZ 3TJ 5001 - OBB4",
+   "description": "WECHSELSTROMSCHÜTZ 3TJ 5001 - 0BB4",
    "order_no": "",
    "manufacturer": "SIEMENS",
    "function": ""
@@ -203,6 +203,7 @@
   }
  ],
  "uncertain": [
-  "Rows -B1,-B2,-B3,-S1,-Y1 (=1FD1.M1 +1FU1) and -M1 (=1FG1.D1 +1FU1) have no part number and no description (blank in source)."
+  "Rows -B1,-B2,-B3,-S1,-Y1 (=1FD1.M1 +1FU1) and -M1 (=1FG1.D1 +1FU1) have no part number and no description (blank in source).",
+  "verified against scan 000672: corrected 'OBB4' -> '0BB4' (digit zero, Siemens 3TJ5001-0BB4) for both WECHSELSTROMSCHÜTZ rows; other rows match."
  ]
 }

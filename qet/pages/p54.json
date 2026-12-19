@@ -940,10 +940,11 @@
   }
  ],
  "uncertain": [
-  "refs 'ZW/...' (could be 'ZK'), left ZW ref column /1.3 small print",
-  "X7:9 U0 also bridged by dots to X50:8 BSn1 and X50:11 BSn2 (two dots on the U0 wire)",
+  "verified against scan 000672",
+  "refs 'ZW/...' confirmed as ZW (not ZK) in new scan",
+  "X7:9 U0 bridged by two dots to X50:8 BSn1 and X50:11 BSn2 (confirmed)",
   "X7:8 Sh goes via shield dot to X50:12 Sh (gr/rs)",
-  "B2 supply pins read '+15V' (both) - small print",
+  "B2 supply pins both printed '+15V' (and both '0V'); disambiguated here as +15Vb/0Vb",
   "dashed lines M1-B1-B2 are mechanical couplings, not wires"
  ]
 }

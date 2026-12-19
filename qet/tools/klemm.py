@@ -26,7 +26,7 @@ def page_chunks(d, maxrows=None):
     return [rows[i:i + maxrows] for i in range(0, max(len(rows), 1), maxrows)] or [[]]
 
 
-def folio_ops(d, rows, part, nparts, strip_ref, F="$f"):
+def folio_ops(d, rows, part, nparts, strip_ref, F="$f", linked=None):
     """ops for one folio; strip_ref is the strip index (int) or '$id'. Returns (ops, terminal_ids)."""
     sh = d["sheet"]
     title = f"{d.get('kind', 'Anschlußleiste')} {d['strip']} – {sh.get('title_de', '')}"
@@ -74,14 +74,23 @@ def folio_ops(d, rows, part, nparts, strip_ref, F="$f"):
         if r.get("terminal"):
             tid = f"t{part}_{i}"
             inst, loc, name = split_strip(d["strip"])
+            key = (d["strip"], r["terminal"])
+            if linked and key in linked:
+                # the real terminal is drawn in a circuit diagram: it goes into the strip; here only a marker
+                ops += [{"op": "add_shape", "folio": F, "shape": "ellipse", "x1": 582, "y1": cy - 3, "x2": 588, "y2": cy + 3},
+                        {"op": "add_text", "folio": F, "text": f"{name}:{r['terminal']}  → Folio {linked[key]['folio'] + 1}",
+                         "x": 596, "y": y - 1}]
+                tids.append((None, bool(r.get("bridge")), key))
+                if r.get("bridge"):
+                    ops += line(570, cy, 570, cy + ROWH_T)
+                continue
             ops += [{"op": "add_element", "folio": F, "path": "common://emco/tb_term.elmt", "x": 585, "y": cy, "id": tid},
                     {"op": "set_label", "folio": F, "element": "$" + tid, "label": f"{name}:{r['terminal']}"},
                     {"op": "set_info", "folio": F, "element": "$" + tid, "key": "plant", "value": inst or sh.get("plant", "")},
                     {"op": "set_info", "folio": F, "element": "$" + tid, "key": "location", "value": loc or sh.get("location", "")}]
             if r.get("signal"):
                 ops.append({"op": "set_info", "folio": F, "element": "$" + tid, "key": "function", "value": r["signal"]})
-            tids.append((tid, bool(r.get("bridge"))))
-            prev_tid = tid
+            tids.append((tid, bool(r.get("bridge")), key))
         if r.get("bridge"):
             ops += line(570, cy, 570, cy + ROWH_T)
     if d.get("notes") and part == nparts - 1:
@@ -102,3 +111,37 @@ def write_csv(pages, path):
                             "x" if r.get("bridge") else "", r.get("signal", ""), r.get("cable_from", ""),
                             r.get("core_from", ""), r.get("cable_to", ""), r.get("core_to", ""),
                             d["sheet"].get("plant", ""), d["sheet"].get("location", ""), d["pdf_page"]])
+
+
+def build_index(pages):
+    """strip -> set of terminal numbers, for resolving schematic labels."""
+    idx = {}
+    for d in pages:
+        for r in d["rows"]:
+            if r.get("terminal"):
+                idx.setdefault(d["strip"], {}).setdefault(r["terminal"], r)
+    return idx
+
+
+def resolve(label, plant, location, idx):
+    """Schematic terminal label ('-X10:25', '+1FL1-X2:30', '=1FA1.C1-X11:3') -> (strip, number) or None."""
+    if not label or ":" not in label:
+        return None
+    lab = label.strip().rstrip("?")
+    m = re.match(r"^(=[^+\-]*)?(\+[^\-]*)?-([^:]+):(.+)$", lab)
+    if not m:
+        m = re.match(r"^()()([^:]+):(.+)$", lab)
+        if not m:
+            return None
+    pl, loc, name, num = m.group(1) or "", m.group(2) or "", m.group(3), m.group(4).strip()
+    cands = []
+    if pl or loc:
+        cands.append(f"{pl}{loc}-{name}")
+        if loc: cands.append(f"{loc}-{name}")
+        if pl: cands.append(f"{pl}-{name}")
+    else:
+        cands += [f"{location}-{name}", f"{plant}-{name}"]
+    for c in cands:
+        if c in idx and num in idx[c]:
+            return (c, num)
+    return None

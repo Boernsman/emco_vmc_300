@@ -494,7 +494,6 @@
  "uncertain": [
   "Q1 auxiliary contacts 13/14 (NO) and 21/22 (NC) are unwired here (cross ref =1FG0.M1/1.5); kept as text only",
   "RC suppressor networks -A1/-A2 (star of 3 R-C legs) simplified to boxes with pins U/V/W",
-  "pump 2 motor current read as 4.67/2.7A (odd value, as printed)",
-  "left supply ref read as 1L1...3/=1FR1.C1/1.4"
+  "verified against scan 000672"
  ]
 }

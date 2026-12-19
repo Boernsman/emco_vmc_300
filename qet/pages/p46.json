@@ -86,5 +86,5 @@
     {"x": 1420, "y": 287, "text": "5 LED Einzelstück (FREI) / LED single part (free)"},
     {"x": 1420, "y": 326, "text": "6 LED Beladestart (FREI) / LED handling part (free)"}
   ],
-  "uncertain": ["internal wiring between LED bar graph and its driver inside -A7 simplified to one link"]
+  "uncertain": ["verified against scan 000672 (no changes needed)", "internal wiring between LED bar graph and its driver inside -A7 simplified to one link"]
 }

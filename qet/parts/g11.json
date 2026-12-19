@@ -170,6 +170,7 @@
   }
  ],
  "uncertain": [
-  "Last row (-F2 ZEE750081): 'GLASROHRSICHERUNG' partly obscured in scan ('G .SROHR...'), completed from identical entries"
+  "Last row (-F2 ZEE750081): 'GLASROHRSICHERUNG' partly obscured in scan ('G .SROHR...'), completed from identical entries",
+  "verified against scan 000672: all rows match; last row's 'GLASROHRSICHERUNG' is damaged in this scan too (original print defect)."
  ]
 }

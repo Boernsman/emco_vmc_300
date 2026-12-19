@@ -897,9 +897,11 @@
   }
  ],
  "uncertain": [
+  "verified against scan 000672 (no value changes; A20 pins SH/9/22/12/25 and wire colours confirmed)",
   "plug connector at A20 (pins SH, 9, 22, 12, 25) has no printed tag on this sheet (=X141.1 on the Y sheet); pin elements labelled with the pin number only",
   "SH ref at the vertical line left of X11:21 continues down to the dashed shield of the setpoint cable (shield has no pin)",
   "F1 thermo contact cable drawn as an oval (cable/shield) bonded to the PE line between PE2/=1FC3.G1/1.5 and PE2/=1FG0.D1/1.2; modelled as outline, PE net only joins the two refs",
-  "X9 bus pins x.1/x.2 looped through inside A1, modelled as nets between box pins"
+  "X9 bus pins x.1/x.2 looped through inside A1, modelled as nets between box pins",
+  "revision 1 date 16.12.89 (6/8 ambiguous; matches =1FC3.G1 sheet date)"
  ]
 }

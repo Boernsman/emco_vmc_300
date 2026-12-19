@@ -637,13 +637,14 @@
   }
  ],
  "uncertain": [
-  "-X2 terminal numbers next to the three phase lines read as 30/40/50 (could be 38/48/58); blurred",
-  "-T1 primary rating printed '1,5KVA/L,28A' - read as 2,28A (sheet =1FA0.B1/1 says 2.28A)",
+  "-X2 terminal numbers 30/40/50 still blotted on new scan (38/48/58 not excluded)",
+  "-T1 primary rating printed '1,5KVA/L,28A' (first digit malformed also on new scan) - read as 2,28A per sheet =1FA0.B1/1",
   "-T1 drawn as individual windings: primary R/S/T in delta (each winding = choke element), secondary 115V, 3x'380V' (star point MP) and 3x18V (own star point); shield between primary and secondary (double line) modelled as thin box with PE pin",
   "MP star point is connected to ground symbol and to ref N/=1FA0.E0/1.2; 18V star point has no further connection",
   "115V winding lower end is open on this sheet (label 115V only), modelled as ref '115V'",
   "branch tap to 2L11/=1FH1.E1/1.2 leaves below fuse =1FA0.E1-F1 (diagonal line)",
-  "ref labels 2L10 read as 2L1Ø (0 vs 8 ambiguous in font)",
-  "Column 8 legend empty"
+  "ref labels 2L10 (0 slashed, consistent with 2L11 next to it)",
+  "Column 8 legend empty",
+  "verified against scan 000672"
  ]
 }

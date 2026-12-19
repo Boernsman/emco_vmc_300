@@ -1017,10 +1017,11 @@
   }
  ],
  "uncertain": [
-  "left reference printed '2L+/8.4' or '2L+/6.4' (6/8 indistinguishable); 6.4 chosen since p43 (Blatt 6) points to 2L+/7.4",
+  "left reference printed '2L+/8.4' or '2L+/6.4' (new scan glyph looks closed, like 8); 6.4 kept since p43 (Blatt 6) points to 2L+/7.4",
   "S201..S208 feed a coding block (dashed box) whose 4 outputs go to -X201:3..6; internal logic only given as the printed table (texts); output order assumed left->right = X201:3..6 per drawn routing",
   "connector of pins 2/4 at 'ANZEIGE HAUPTANTRIEB' has no printed tag; pins labelled '2'/'4', the upward stubs end at refs 'siehe Blatt =1FB1.M1 Bl.2'",
   "-X203:5 is only bridged to -X203:1 inside -A7, its outer side is unwired",
-  "S201-S211 typed pb_no (operator buttons), S212 key_no (key switch, legend 10)"
+  "S201-S211 typed pb_no (operator buttons), S212 key_no (key switch, legend 10)",
+  "verified against scan 000672"
  ]
 }

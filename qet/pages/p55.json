@@ -991,10 +991,11 @@
   }
  ],
  "uncertain": [
+  "verified against scan 000672",
   "ref SH/=1FC2.M1/1.2 is the continuation of the dashed X141.1 cable shield (no wire), so it is in no net",
   "X11:13 (from Sh/=1FC2.M1/1.2) only connects to the lower cable shield",
-  "BUS ref column digits 6/8 ambiguous (read 3.6 and 1.6)",
-  "rotated RFG refs small: RFG/=1FB1.M1/2.1, RFG/=1FC2.M1/1.1",
+  "BUS ref column digits 6/8 still ambiguous in new scan (read 3.6 and 1.6)",
+  "rotated RFG refs confirmed: RFG/=1FB1.M1/2.1, RFG/=1FC2.M1/1.1",
   "A1 drawn in two places (setpoint input X8:2/3/5 and bus/ready X9, X8:9/10) - two boxes with same tag",
   "S1 limit switch: actuator drawn 'o--' (roller/plunger), NC 21-22"
  ]

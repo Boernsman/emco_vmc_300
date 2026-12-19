@@ -171,7 +171,7 @@
    "x": 300,
    "y": 442,
    "rot": 180,
-   "label": "Sh0/=1FB1.M1/2.3"
+   "label": "SH1/=1FB1.M1/2.3"
   },
   {
    "id": "rsh1",
@@ -592,14 +592,14 @@
     "rsh0:1",
     "shu:1"
    ],
-   "name": "Sh"
+   "name": "SH"
   },
   {
    "nodes": [
     "rsh1:1",
     "shl:1"
    ],
-   "name": "Sh"
+   "name": "Sh1"
   },
   {
    "nodes": [
@@ -759,11 +759,13 @@
   }
  ],
  "uncertain": [
-  "-X141.2 pin numbers of bl/rs/gr wires read as 8, 10, 5 (poorly legible); 21 is clear",
-  "terminals 28/27/26 carry no strip name; assumed +1FL1-X11 like terminal 4",
-  "upper shield ref read 'Sh0/=1FB1.M1/2.3' (may be Sh1); upper shield shown dashed from the ref, its connection unclear",
+  "-X141.2 pin numbers of bl/rs/gr wires read as 8, 10, 5 (still poorly legible on new scan); 21 is clear",
+  "terminals 28/27/26 (27 clear, 28/26 6-vs-8 blurred) carry no strip name; assumed +1FL1-X11 like terminal 4",
+  "upper shield ref is 'SH1/=1FB1.M1/2.3' (new scan; matches SH1 on p69 =1FB1.M1 sheet 2), lower 'Sh1/=1FB1.M1/2.3'; nets named SH / Sh1 as on p69",
   "X9 bus: each n.1 pin internally bridged to n.2; the .1 pins fed from BUS/=1FC3.M1/1.7 - modelled with one ref per pin",
   "-X530 +24V printed like '+21V', taken as +24V",
-  "two drawings of the same drive =1FV2.U1-A1 kept as separate boxes (a1a, a1b)"
+  "two drawings of the same drive =1FV2.U1-A1 kept as separate boxes (a1a, a1b)",
+  "Revision 2 Mittlg.-Nr. reads 014232 (p69/p70 show 014252 for the same change; 3 vs 5 uncertain)",
+  "verified against scan 000672"
  ]
 }

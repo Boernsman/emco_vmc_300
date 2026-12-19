@@ -43,8 +43,9 @@
   ],
   "uncertain": [
     "Overview single-line: neutral/return conductors not drawn; motor/lamps/socket second pins left open",
-    "right ref read as 2L3N/4.1 (could be 2L3/4.1)",
+    "right ref reads 2L3N/4.1 on new scan (N partly blotted)",
     "lamps -E1 are fluorescent tubes (oval with XXX) mapped to lamp; -L1 are their ballast chokes",
-    "socket -X10 mapped to pin type"
+    "socket -X10 mapped to pin type",
+    "verified against scan 000672"
   ]
 }

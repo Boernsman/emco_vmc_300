@@ -151,6 +151,7 @@
   "Rows whose only text is an 'eingebaut/angebaut in^...' line (printed on the Funktionstext line) keep it in description so the row has one; where a real description exists it goes to function.",
   "-B1 and -B3 (=1FB1.G1) reference =1DB1.U1-M1 while -F1 references =1DB1.G1-M1; copied as printed.",
   "=1FC1.U1 -A1 ZEM550211: second line damaged ('[ ~45M'), read as DS45M by analogy with page 19 (marked '?').",
-  "'Achstantriebsmotor' spelled as printed (sic)."
+  "'Achstantriebsmotor' spelled as printed (sic).",
+  "verified against scan 000672: all rows match; -A1 ZEM550211 second line is damaged in this scan too ('[ ~45M'), DS45M remains inferred."
  ]
 }

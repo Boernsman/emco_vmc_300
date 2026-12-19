@@ -26,6 +26,8 @@ BUILD = os.path.join(QETDIR, "build")
 # QElectroTech folio frame: 8 columns x 190 px, 6 rows x 170 px, headers 20 px
 COLW, NCOL, ROWH, NROW, HDR = 190, 8, 160, 6, 20
 PARTS = {}
+KIDX = {}
+SCH_TERMS = {}     # (strip, number) -> {folio, uuid} of the terminal drawn in a circuit diagram          # terminal-plan index: strip -> {terminal number: row}
 MASTER_TYPES = {"coil", "coil_timer", "cb3", "mpcb3", "ol3"}
 SLAVE_TYPES = {"no", "nc", "co", "no_power3"}
 # symbol centre relative to element origin
@@ -159,6 +161,11 @@ def page_ops(d, masters):
         eid = el["id"]
         label = el.get("label", "") or ""
         rot = el.get("rot", 0) or 0
+        kl = None
+        if t in ("pin", "terminal") and KIDX:
+            kl = KL.resolve(label, plant, sh.get("location", ""), KIDX)
+            if kl:
+                t = "terminal"          # a terminal of a strip in the terminal plans -> real terminal element
         if t == "box":
             path, (x0, y0), tu = make_box(page, el, m)
         else:
@@ -198,7 +205,14 @@ def page_ops(d, masters):
             ops.append({"op": "set_info", "folio": F, "element": "$e_" + eid, "key": "plant", "value": pl})
         if sh.get("location"):
             ops.append({"op": "set_info", "folio": F, "element": "$e_" + eid, "key": "location", "value": sh["location"]})
-        meta["elements"][eid] = {"type": t, "label": label, "key": master_key(label, plant) if label else ""}
+        meta["elements"][eid] = {"type": t, "label": label, "key": master_key(label, plant) if label else "", "kl": kl}
+        if kl:
+            row = KIDX[kl[0]][kl[1]]
+            if row.get("signal"):
+                ops.append({"op": "set_info", "folio": F, "element": "$e_" + eid, "key": "function", "value": row["signal"]})
+            ft = " / ".join(x for x in (row.get("from", ""), row.get("to", "")) if x)
+            if ft:
+                ops.append({"op": "set_info", "folio": F, "element": "$e_" + eid, "key": "description", "value": ft})
     # crowded rows of pins/terminals/refs: print their labels vertically, as the originals do
     small = [el for el in d["elements"] if el.get("label") and (el["type"] in ("pin", "terminal")
              or (el["type"] == "ref" and (el.get("rot", 0) or 0) in (90, 270)))]
@@ -445,16 +459,19 @@ def write_review(report, path):
     open(path, "w").write("\n".join(L))
 
 
-def add_terminal_plans(cur, report):
-    files = sorted(glob.glob(os.path.join(QETDIR, "klemm", "k*.json")))
+def load_klemm():
     pages = []
-    for f in files:
+    for f in sorted(glob.glob(os.path.join(QETDIR, "klemm", "k*.json"))):
         d = json.load(open(f))
         e, _ = check_klemm(d)
         if e:
             print(f"SKIP {f}: {e[0]}")
             continue
         pages.append(d)
+    return pages
+
+
+def add_terminal_plans(cur, report, pages):
     if not pages:
         return cur
     KL.write_csv(pages, os.path.join(QETDIR, "VMC300_Klemmenplan.csv"))
@@ -481,11 +498,19 @@ def add_terminal_plans(cur, report):
         chunks = KL.page_chunks(d)
         for part, rows in enumerate(chunks):
             ops = [{"op": "add_folio", "id": "f"}] + border_ops("$f")
-            fops, tids = KL.folio_ops(d, rows, part, len(chunks), sidx[st])
+            fops, tids = KL.folio_ops(d, rows, part, len(chunks), sidx[st], linked=SCH_TERMS)
             ops += fops
-            for tid, br in tids:
+            for tid, br, key in tids:
                 if sidx[st] is not None:
-                    ops.append({"op": "add_to_strip", "strip": sidx[st], "folio": "$f", "element": "$" + tid})
+                    if tid is None:
+                        sch = SCH_TERMS[key]
+                        if sch.get("in_strip"):
+                            continue    # terminal number printed twice in the plan: already in the strip
+                        sch["in_strip"] = True
+                        ops.append({"op": "add_to_strip", "strip": sidx[st], "folio": sch["folio"], "element": sch["uuid"]})
+                        report.setdefault("linked_terminals", 0); report["linked_terminals"] += 1
+                    else:
+                        ops.append({"op": "add_to_strip", "strip": sidx[st], "folio": "$f", "element": "$" + tid})
                 k = count[st]; count[st] += 1
                 if st in pending:
                     bridges[st].append([pending.pop(st), k])
@@ -552,7 +577,9 @@ def main():
             print(f"SKIP {f}: {len(errs)} errors, first: {errs[0]}")
             continue
         pages.append(d)
-    global PARTS
+    global PARTS, KIDX
+    KPAGES = load_klemm() if not a.no_klemm else []
+    KIDX = KL.build_index(KPAGES)
     prow = PT.load(QETDIR)
     PARTS = PT.lookup(prow)
     if prow:
@@ -594,6 +621,8 @@ def main():
             u = ids.get("e_" + eid)
             if u:
                 placed.append((folio, u, em["type"], em["key"]))
+                if em.get("kl") and tuple(em["kl"]) not in SCH_TERMS:
+                    SCH_TERMS[tuple(em["kl"])] = {"folio": folio, "uuid": u}
         report["pages"].append({"page": d["pdf_page"], "folio": folio + 1, "ops": len(ops),
                                 "dropped": dropped, "uncertain": d.get("uncertain", []),
                                 "sheet": d["sheet"]})
@@ -621,7 +650,7 @@ def main():
         cur = add_parts_folios(cur, prow)
     # 4b) terminal plans (redrawn from qet/klemm/kNN.json)
     if not a.no_klemm:
-        cur = add_terminal_plans(cur, report)
+        cur = add_terminal_plans(cur, report, KPAGES)
     # 5) appendices (scans)
     if not a.no_scans:
         cur = add_scan_group(cur, "Anhang A – Dokumentationsdeckblatt, Änderungen, Blattverzeichnis, Geräteliste (Scan)",

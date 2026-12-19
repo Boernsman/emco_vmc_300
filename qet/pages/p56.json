@@ -1250,7 +1250,8 @@
   }
  ],
  "uncertain": [
-  "B1 pin 2 name read as 'Ukla' (tiny print)",
+  "verified against scan 000672 (no value changes needed; B2 supply is +5V here vs +15V on p54, confirmed)",
+  "B1 pin 2 name 'Ukla' (tiny print, consistent with p54)",
   "cable shields (dashed loops) drawn as outlines; X7 shield bonded to Sh line (X7:8/X50:12), encoder shield bonded to SH line (X112.1:9/X111.1:PE)",
   "dashed mechanical coupling M1-B1-B2 not drawn",
   "BSn1/BSn2/BSn3 (X50:8/11/6) all tied to U0 (X7:9) by junctions - as read"

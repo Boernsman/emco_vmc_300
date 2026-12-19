@@ -602,7 +602,9 @@
   "-Y1 path has no printed <4> mark; legend 4 'Klemmung' presumably refers to Y1",
   "-X502 drawn as dashed outline with internal optocoupler block; internal wiring simplified to IN/OUT/+24V/GND",
   "+1FU1-B1 pressure switch drawn NC (rev 2: was NO)",
-  "A1 changeover: pin 1 common (sw, +24V), pin 2 closed side (br -> E2.0), pin 3 open side (bl -> E3.1)",
-  "revision 4 date read 16.11.90"
+  "A1 changeover confirmed on new scan: pin 1 common (sw, +24V via X0:35), pin 2 closed side (br -> E2.0), pin 3 open side (bl -> X0:53 -> E3.1); X0:54 only +24V",
+  "revision 4 date read 16.11.90 (6/8 still blurred)",
+  "Revision 3 Mittlg.-Nr. 014232 vs 014252 (p69/p70) not resolvable",
+  "verified against scan 000672"
  ]
 }

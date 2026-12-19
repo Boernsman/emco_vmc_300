@@ -67,7 +67,7 @@
      "y": 388
     },
     {
-     "name": "X0:9",
+     "name": "X0:8",
      "side": "s",
      "x": 323,
      "y": 532
@@ -300,7 +300,7 @@
   },
   {
    "nodes": [
-    "x502:X0:9",
+    "x502:X0:8",
     "k1:A1"
    ]
   },
@@ -467,10 +467,10 @@
   }
  ],
  "uncertain": [
-  "-X502 left output pin read as X0:9 (scan could also be X0:8)",
   "-X502 / -X530 internals simplified (amplifier, LED, +24V); X530 through-line X0:n -> X1:n given as a net",
   "=1FH1.E1-K1 changeover: wire uses NC 12 -> 11, NO 14 not wired",
   "pressure switch +1FU1-B1 drawn as NO",
-  "date / revision row low resolution: 05.04.90, '1 X511/X512 entf. X530 neu'"
+  "-X502 left output read X0:8 (glyph blurred; X1:21 -> X0:8..10 per X502 numbering pattern 5/7, 11/13, 20/22)",
+  "verified against scan 000672"
  ]
 }

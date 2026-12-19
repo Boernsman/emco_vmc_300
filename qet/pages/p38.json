@@ -744,11 +744,10 @@
   }
  ],
  "uncertain": [
-  "input reference read as '18V/=1FA0.C0/1.6' (last digit could be 1.8)",
-  "X1 pin numbers 10 and 18 printed like '1B'; sequence 20,13,7,14,8,15,9,16,10,17,11,18,12,19 assumed",
   "-X1:16,17,18,19,13,20,11,12 have no outgoing wire on this sheet",
   "-X10:10 and -X10:11 each appear twice on the GND rail (printed so)",
   "X10:1/X10:2 arrangement: P1 x2 joins at terminal 1, path continues through terminal 2 - exact bridging unclear",
-  "bottom reference 52L+/8.2 last digit possibly 6.2"
+  "-X10:11 terminals have no upward wire; they only branch GND outputs from the rail",
+  "verified against scan 000672"
  ]
 }

@@ -161,6 +161,7 @@
  "uncertain": [
   "Rows whose only text is an 'eingebaut/angebaut in^...' line (printed on the Funktionstext line) keep it in description so the row has one; where a real description exists it goes to function.",
   "=1FC3.G1 -F1: no part number and no text printed; description left empty.",
-  "=1FD1.M1 -K1: description runs to page edge ('250V/5', probably 5A truncated)."
+  "=1FD1.M1 -K1: description runs to page edge ('250V/5', probably 5A truncated).",
+  "verified against scan 000672: all rows match; '250V/5' truncation is in the original print."
  ]
 }

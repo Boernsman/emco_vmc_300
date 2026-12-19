@@ -178,9 +178,9 @@ def main():
         hal_pin=f"{HAL}7i84.0.2.output-00", status="new", notes="in series with the safety relay start/enable")
 
     add(id="NEW_ATC_K1", group="tool changer", orig_address="=1FD1.M1-K1", function="Momentenbegrenzung: spindle torque limit while the spindle turns the carousel",
-        orig_sheet_ref="=1FD1.M1/1.6, =1FB1.M1/2.8", orig_connector_pin="coil driven by the 810M (no PLC output in the I/O list)",
-        voltage="24V DC", type="output", mesa_board="7i84", mesa_channel="output-01",
-        hal_pin=f"{HAL}7i84.0.2.output-01", status="new", notes="[TBD-M] coil voltage and present driver; see hal/atc.hal")
+        orig_sheet_ref="=1FD1.M1/1.6, =1FB1.M1/2.8", orig_connector_pin="coil +24V via NC of +1FU1-S1 (X530 X0:9 -> S1 -> X0:8), A2 to GND X10:13",
+        voltage="24V DC", type="hardwired", mesa_board="", mesa_channel="",
+        hal_pin="", status="used", notes="stays hardwired - drops when the head actuates S1; state read on E0.3 (7i77 input-03)")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLS, delimiter=";")

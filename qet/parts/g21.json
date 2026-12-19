@@ -193,6 +193,7 @@
  ],
  "uncertain": [
   "Rows =1FG2.D1 -M1 and =1FN1.E3 -H1 are blank (no part number/description).",
-  "Miniaturrelais text truncated at right margin: '250V/5' (probably 250V/5A)."
+  "Miniaturrelais text truncated at right margin: '250V/5' (probably 250V/5A).",
+  "verified against scan 000672: all rows match."
  ]
 }

@@ -34,7 +34,7 @@
    "x": 288,
    "y": 170,
    "rot": 180,
-   "label": "2L3/=1FA1.C1/1.7"
+   "label": "2L3/=1FR1.C1/1.7"
   },
   {
    "id": "rn",
@@ -42,7 +42,7 @@
    "x": 288,
    "y": 188,
    "rot": 180,
-   "label": "N/=1FA1.C1/1.7"
+   "label": "N/=1FR1.C1/1.7"
   },
   {
    "id": "rpe",
@@ -393,7 +393,7 @@
   {
    "x": 476,
    "y": 440,
-   "text": "=1FH1.M1/1.2"
+   "text": "=1FH1.M1/1.7"
   },
   {
    "x": 922,
@@ -437,10 +437,11 @@
   }
  ],
  "uncertain": [
-  "terminal on N line top-left read as +1FL1-X2:16 (could be 18)",
-  "left ref '2L11/=1FA0.C0/1.4' feeds line labelled 2L1",
-  "Q1 series wiring read as bridges 2-4 (bottom) and 3-5 (top); aux contacts 13/14, 21/22 drawn but not wired",
-  "vertical text '=1FH1.M1/1.2' next to Q1 pole 6 - meaning unclear",
-  "float switch +1FU1-M1 contact 3/4 shown open (NO?); red lamp rt between switch output and X100:3"
+  "terminal on N line top-left read as +1FL1-X2:16 (filled glyph, could be 18)",
+  "left ref '2L11/=1FA0.C0/1.4' (confirmed) feeds line labelled 2L1",
+  "Q1 bridges 2-4 (bottom) and 3-5 (top) confirmed; aux contacts 13/14, 21/22 drawn but not wired",
+  "vertical text next to Q1 pole 6 reads '=1FH1.M1/1.7' (aux contact cross ref)",
+  "float switch +1FU1-M1 contact 3/4 shown open (NO); red lamp rt between switch output and X100:3",
+  "verified against scan 000672"
  ]
 }

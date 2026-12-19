@@ -12,7 +12,7 @@
   "drawn_by": "Nelwek",
   "drawing_no": "VMC300/810M/ST/D",
   "revisions": [
-   "1 Signalquerv. SH1,Sh1 neu 18.12.89 Nelwek",
+   "1 Signalquerv. SH1,Sh1 neu 16.12.89 Nelwek",
    "2 Anl.=1FD1.M1-K1/R1/R2/.. neu 05.04.90 Nelwek 014252",
    "3 Vb. X11:25 -> .U1-X1:22 entf 23.10.90 Nelwek"
   ]
@@ -947,12 +947,13 @@
  ],
  "uncertain": [
   "SCAN IS UPSIDE DOWN: qet/scans/r150/p-69.jpg is rotated 180 deg; all coordinates here refer to the 180-deg-rotated (truly upright) image, i.e. x' = 1719 - x, y' = 1208 - y of the r150 file",
-  "Sheet date read 20.11.90 (could be 20.11.88); revision 1 date 18.12.89 vs 16.12.89",
+  "Revision 1 date read 16.12.89 on new scan (6 vs 8 still slightly ambiguous); sheet date 20.11.90 confirmed",
   "A1 (=1FB1.U1, BUH 2-60/60-34-001-00) modelled as one box; internal op-amp (19 -, 18 +, output nsoll to 20) not modelled; bridges 23-24 and 20-21 drawn above the terminals",
   "X1:22 (SE) has no wire (revision 3 removed X11:25 -> U1-X1:22)",
   "X30:1..10 go to a bus line VBUS/=1FA1.C1/1.4; modelled as one ref per pin",
   "Shield of the lower ws/br cable section (ellipse) connected to X11:25 not modelled as element; SH1/Sh1 refs as printed (upper/lower case differ on drawing)",
   "=1FD1.M1-K1 contacts 31-32 and 11-12 drawn with common on top (rot 180); NO 34/14 unwired; 21-22/24: 22 wired to X1:7 BSa via loop on the right",
-  "Pin x positions of ws/br in X141.2 (458/497) vs A1 X1:19/18 (464/502) averaged"
+  "Pin x positions of ws/br in X141.2 (458/497) vs A1 X1:19/18 (464/502) averaged",
+  "verified against scan 000672"
  ]
 }

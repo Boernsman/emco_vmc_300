@@ -12,7 +12,7 @@
   "drawn_by": "Nelwek",
   "drawing_no": "VMC300/810M/ST/D",
   "revisions": [
-   "1 Steuerung/Motor/Steller 18.12.89? Nelwek"
+   "1 Steuerung/Motor/Steller 18.12.89 Nelwek"
   ]
  },
  "frame": {
@@ -559,6 +559,6 @@
   "plug contacts -X112.2 ... -X141.1 are cable-shield (SH) connections; their far side is open",
   "top PE rail has an open right end (~x=985) without text",
   "-A2 box pin names PE/S1..S8 invented (not printed)",
-  "revision 1 text/date small: 'Steuerung/Motor/Steller 18.12.89?'"
+  "verified against scan 000672"
  ]
 }

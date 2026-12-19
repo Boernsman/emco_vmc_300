@@ -172,6 +172,7 @@
  "uncertain": [
   "-X502 path 6.2 and -X530 path 2.4: printed with empty SachNr./description (second use of the same part as the row above); description left empty",
   "-A5: '^' characters printed literally in 'enthalten bei^Steuerung 810T^(=1DA0.M1-A2)' (probably typesetting artefacts for spaces); note says 810T and =1DA0 although list is VMC301/810M",
-  "ZME290507, ZME290528, ZEE750044 Ersatzteil rows: no manufacturer printed"
+  "ZME290507, ZME290528, ZEE750044 Ersatzteil rows: no manufacturer printed",
+  "verified against scan 000672: all rows match."
  ]
 }

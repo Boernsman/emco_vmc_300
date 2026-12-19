@@ -79,7 +79,7 @@ Sheet references below are `=Anlage/Blatt.Pfad` as in the original.
 
 **Tool changer** (`=1FD1.M1` "Werkzeugwender")
 - Sensors: `+1FU1-B1` strobe (E0.1), `B2` position 1 (E0.2), `B3` pre-control (E0.4), Z position monitoring (E0.3). Output A2.4 = turret cleaning valve `Y1`.
-- `K1` "Momentenbegrenzung" switches the spindle drive's external current limit. No dedicated turret motor or indexing output exists in the I/O list, so the changer is probably moved mechanically by Z/spindle motion with limited spindle torque **[TBD-M]**: confirm on the machine before writing the M6 remap (§10).
+- `K1` "Momentenbegrenzung" switches the spindle drive's external current limit. It is hardwired through switch `+1FU1-S1` (head in change position) and reported on E0.3. There is no turret motor: the spindle turns the carousel through a bevel gear (confirmed by the LinuxCNC forum, §10).
 
 **Aux**: coolant pumps 1+2 (`=1FG0`, A2.1/A2.3, thermal E1.3), central lube (`=1FH1`, A2.2, float E3.3, pressure E3.4, thermal E1.4), warning beacon (`=1FN1`, A2.6), chuck/collet clamping by foot switches (E0.6/E0.7) with pressure switches (E1.5/E1.6), cabinet fan, machine lamps 220 V.
 
@@ -212,15 +212,15 @@ Then:
 
 ## 10. Phase 8: Automatic tool changer
 
-**Mechanics** (drawings =1FD1.M1 + LinuxCNC forum thread 50054 by a VMC-300/810M owner): the carousel has **no motor**. With the head at the top (S5, **above the normal Z soft limit**) a gear on the spindle shaft engages a bevel gear and **the spindle turns the carousel**, with the drive's current limit active (relay K1 "Momentenbegrenzung"). Sensors: B1 strobe (one pulse per pocket, E0.1), B3 pre-control/slow-down (E0.4), B2 pocket 1 (E0.2), head at change height (E0.3). The first change after power-on homes on B2.
+**Mechanics** (drawings =1FD1.M1 + LinuxCNC forum thread 50054 by a VMC-300/810M owner): the carousel has **no motor**. With the head at the top (S5, **above the normal Z soft limit**) a gear on the spindle shaft engages a bevel gear and **the spindle turns the carousel**, with the drive's current limit active (relay K1 "Momentenbegrenzung"). K1 is **hardwired**: its coil gets +24 V through the NC side of switch +1FU1-S1, so it switches the limit by itself when the head actuates S1; the control only reads that state (E0.3). Sensors: B1 strobe (one pulse per pocket, E0.1), B3 pre-control/slow-down (E0.4), B2 pocket 1 (E0.2), head at change height (E0.3). The first change after power-on homes on B2.
 
 **Implemented** in `config/vmc300/` (untested):
-- `components/vmc300_atc.comp` – carousel state machine: home on B2, count strobes, slow down on B3, stop on the target strobe, timeout/fault; drives the spindle (mux in `hal/spindle.hal`) and K1 (7i84 output-01).
+- `components/vmc300_atc.comp` – carousel state machine: home on B2, count strobes, slow down on B3, stop on the target strobe, timeout/fault; drives the spindle (mux in `hal/spindle.hal`). K1 stays hardwired.
 - `hal/spindle.hal` – spindle command mux: normal speed / M19 orient position loop (`orient` + `pid.s` on the ROD 426) / carousel drive.
 - `hal/atc.hal` – Z soft limit raised only while M64 P3 is on (`mux2` on `ini.z.max_limit`, `ini.2.max_limit`), M68/M64/M66 handshake.
 - `nc_subroutines/vmc300_m6.ngc` + `python/` (stdglue) – M6 remap: M5 → M19 → raise limit → G53 Z to [ATC]CHANGE_Z → wait E0.3 → M5 (orient off, gear engaged) → carousel to pocket → G53 Z0 → limit back. Every wait has a timeout; refuses to run with a tool in the spindle while the carousel is not referenced.
 
-**Still to determine on the machine [TBD-M]:** pocket count, change height and the S5 position, carousel rpm and direction, whether the stop position also aligns the drive dogs for re-clamping, how K1 is driven today (coil voltage), the orient angle, sensor polarities. Before the first real change: dry runs with no tools, single-step through the sequence (manual ATC jog screen still to do), then ×100 repeat test.
+**Still to determine on the machine [TBD-M]:** pocket count, change height and the S5 position, carousel rpm and direction, whether the stop position also aligns the drive dogs for re-clamping, polarity of E0.3 (S1/K1 state), the orient angle, sensor polarities. Before the first real change: dry runs with no tools, single-step through the sequence (manual ATC jog screen still to do), then ×100 repeat test.
 
 ---
 

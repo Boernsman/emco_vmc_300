@@ -25,7 +25,7 @@ DI22;digital in;E2.6;Ready Bb Achssteller Z;=1FC3.M1/1.5;-A50 X02404 PIN 25;-X53
 DI23;digital in;E2.7;Hauptantrieb Ready Bb;=1FB1.M1/3.6;-A50 X02404 PIN 26;-X530 X0 PIN 48 (+24V PIN 49);24V DC;input;7i77;input-23;hm2_7i92.0.7i77.0.0.input-23;used;
 DI24;digital in;E3.0;Hauptantrieb n = 0;=1FB1.M1/3.4;-A50 X02404 PIN 27;-X530 X0 PIN 51 (+24V PIN 52);24V DC;input;7i77;input-24;hm2_7i92.0.7i77.0.0.input-24;used;
 DI25;digital in;E3.1;;;-A50 X02404 PIN 28;-X530 X0 PIN 53 (+24V PIN 54);24V DC;input;7i77;input-25;hm2_7i92.0.7i77.0.0.input-25;spare;
-DI26;digital in;E3.2;Sicherheitsschaltung Tür;=1FP1.M1/1.6;-A50 X02404 PIN 29;-X530 X0 PIN 55 (+24V PIN 56);24V DC;input;7i77;input-26;hm2_7i92.0.7i77.0.0.input-26;used;
+DI26;digital in;E3.2;Sicherheitsschaltung Tür;=1FP1.M1/1.8;-A50 X02404 PIN 29;-X530 X0 PIN 55 (+24V PIN 56);24V DC;input;7i77;input-26;hm2_7i92.0.7i77.0.0.input-26;used;
 DI27;digital in;E3.3;Schwimmerschalter Schmiermittelpumpe;=1FH1.M1/1.4;-A50 X02404 PIN 30;-X530 X0 PIN 57 (+24V PIN 58);24V DC;input;7i77;input-27;hm2_7i92.0.7i77.0.0.input-27;used;
 DI28;digital in;E3.4;Druckschalter Zentralschmierung;=1FH1.M1/1.5;-A50 X02404 PIN 31;-X530 X0 PIN 59 (+24V PIN 60);24V DC;input;7i77;input-28;hm2_7i92.0.7i77.0.0.input-28;used;
 DI29;digital in;E3.5;Endschalter Referenzpunkt X-Achse;=1FC1.M1/1.7;-A50 X02404 PIN 32;-X530 X0 PIN 61 (+24V PIN 62);24V DC;input;7i77;input-29;hm2_7i92.0.7i77.0.0.input-29;used;
@@ -174,4 +174,4 @@ ENC4_+5V_14;encoder;encoder Spindle +5V;Heidenhain ROD 426E 1024 Imp – +5V;=1F
 ENC5;encoder;handwheel -A10/-B1 A1,B1;Siemens 6FC9320-5DA handwheel;=1FA0.M1/5.9;-A10 / -XMPG1;;5V (single-ended?);encoder;7i77;encoder 5 (MPG);hm2_7i92.0.encoder.05;used;"[TBD-M] check signal level; single-ended needs the 7i77 TTL/single-ended setting"
 NEW_ESTOP;safety;+1FP1-S1 (3 NC poles);E-stop chain;=1FA0.M1/5.5;via 810M -A2 NC-ON relay;;24V DC;safety;safety relay;;;new;"E-stop + door (=1FP1.M1) into a safety relay; its output drops A2.0 contactor and the drive enables"
 NEW_MACHINE_ON;safety;-;LinuxCNC machine-on / watchdog OK to safety relay;;;;24V DC;output;7i84;output-00;hm2_7i92.0.7i84.0.2.output-00;new;in series with the safety relay start/enable
-NEW_ATC_K1;tool changer;=1FD1.M1-K1;Momentenbegrenzung: spindle torque limit while the spindle turns the carousel;=1FD1.M1/1.6, =1FB1.M1/2.8;coil driven by the 810M (no PLC output in the I/O list);;24V DC;output;7i84;output-01;hm2_7i92.0.7i84.0.2.output-01;new;"[TBD-M] coil voltage and present driver; see hal/atc.hal"
+NEW_ATC_K1;tool changer;=1FD1.M1-K1;Momentenbegrenzung: spindle torque limit while the spindle turns the carousel;=1FD1.M1/1.6, =1FB1.M1/2.8;coil +24V via NC of +1FU1-S1 (X530 X0:9 -> S1 -> X0:8), A2 to GND X10:13;;24V DC;hardwired;;;;used;"stays hardwired - drops when the head actuates S1; state read on E0.3 (7i77 input-03)"
