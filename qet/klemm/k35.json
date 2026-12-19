@@ -1,20 +1,86 @@
 {
   "pdf_page": 35,
+  "scan2_page": 18,
   "strip": "=1FC3.U1-X0",
   "kind": "Anschlußleiste",
-  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "18", "of": "21",
-            "title_de": "KLEMMEN-PLAN Versorgung BUS Z-Achse", "title_en": "terminal strip supply BUS Z-axis",
-            "date": "07.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D",
-            "revisions": ["1 Ziel nach bei L+/L- 18.12.89 Nelwek"]},
+  "sheet": {
+    "plant": "=10",
+    "location": "+1FL1",
+    "blatt": "18",
+    "of": "21",
+    "title_de": "KLEMMEN-PLAN Versorgung BUS Z-Achse",
+    "title_en": "terminal strip supply BUS Z-axis",
+    "date": "07.03.89",
+    "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D",
+    "revisions": [
+      "1 Ziel nach bei L+/L- 18.12.89 Nelwek"
+    ]
+  },
   "rows": [
-    {"terminal": "A1", "from": "", "xref": "=1FC3.G1/1.2", "to": "=1FC3.G1+1FU1-X100:U", "bridge": false, "signal": "Versorgung Z-Achse"},
-    {"terminal": "A2", "from": "", "xref": "=1FC3.G1/1.2", "to": "=1FC3.G1+1FU1-X100:V", "bridge": false, "signal": "Versorgung Z-Achse"},
-    {"terminal": "A3", "from": "", "xref": "=1FC3.G1/1.3", "to": "=1FC3.G1+1FU1-X100:W", "bridge": false, "signal": "Versorgung Z-Achse"},
-    {"terminal": "L+", "from": "=1FC2.U1-X0:L+", "xref": "=1FC3.G1/1.2", "to": "=1FV2.U1-X0:L+", "bridge": false, "signal": "Zwischenkreisspannung"},
-    {"terminal": "L-", "from": "=1FC2.U1-X0:L-", "xref": "=1FC3.G1/1.3", "to": "=1FV2.U1-X0:L-", "bridge": false, "signal": "Zwischenkreisspannung"},
-    {"terminal": "PE", "from": "+1FL1-PE:2", "xref": "=1FC3.G1/1.3", "to": "", "bridge": true, "signal": "Schutzerdung Steller"},
-    {"terminal": "PE", "from": "", "xref": "=1FC3.G1/1.3", "to": "=1FC3.G1+1FU1-X100:PE", "bridge": false, "signal": "Schutzerdung Z-Achse"}
+    {
+      "terminal": "A1",
+      "from": "",
+      "xref": "=1FC3.G1/1.2",
+      "to": "=1FC3.G1+1FU1-X100:U",
+      "bridge": false,
+      "signal": "Versorgung Z-Achse"
+    },
+    {
+      "terminal": "A2",
+      "from": "",
+      "xref": "=1FC3.G1/1.2",
+      "to": "=1FC3.G1+1FU1-X100:V",
+      "bridge": false,
+      "signal": "Versorgung Z-Achse"
+    },
+    {
+      "terminal": "A3",
+      "from": "",
+      "xref": "=1FC3.G1/1.3",
+      "to": "=1FC3.G1+1FU1-X100:W",
+      "bridge": false,
+      "signal": "Versorgung Z-Achse"
+    },
+    {
+      "terminal": "L+",
+      "from": "=1FC2.U1-X0:L+",
+      "xref": "=1FC3.G1/1.2",
+      "to": "=1FV2.U1-X0:L+",
+      "bridge": false,
+      "signal": "Zwischenkreisspannung"
+    },
+    {
+      "terminal": "L-",
+      "from": "=1FC2.U1-X0:L-",
+      "xref": "=1FC3.G1/1.3",
+      "to": "=1FV2.U1-X0:L-",
+      "bridge": false,
+      "signal": "Zwischenkreisspannung"
+    },
+    {
+      "terminal": "PE",
+      "from": "+1FL1-PE:2",
+      "xref": "=1FC3.G1/1.3",
+      "to": "",
+      "bridge": true,
+      "signal": "Schutzerdung Steller"
+    },
+    {
+      "terminal": "PE",
+      "from": "",
+      "xref": "=1FC3.G1/1.3",
+      "to": "=1FC3.G1+1FU1-X100:PE",
+      "bridge": false,
+      "signal": "Schutzerdung Z-Achse"
+    }
   ],
-  "notes": ["Bemerkung: 'Versorgung Z-Achse' bracket spans A1-A3, 'Zwischenkreisspannung' bracket spans L+/L-"],
-  "uncertain": ["strip: printed '=1FC3.U1-XØ' read as X0", "A3 to: printed 'X100:N'-like, read as X100:W (U/V/W motor phases)", "xrefs: tiny font, 'G1' and '/1.2' vs '/1.3' per row read as best possible", "revision 1 date read as 18.12.89", "signal column is vertically offset from rows; assigned in printed order"]
+  "notes": [
+    "Bemerkung: 'Versorgung Z-Achse' bracket spans A1-A3, 'Zwischenkreisspannung' bracket spans L+/L-"
+  ],
+  "uncertain": [
+    "A3 to: printed X100:N-like, read as X100:W (U/V/W motor phases)",
+    "signal column printed one row below the table rows; assigned one row up as on Blatt 14/16",
+    "verified against scan 000748"
+  ]
 }

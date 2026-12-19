@@ -1,5 +1,6 @@
 {
  "pdf_page": 59,
+  "scan2_page": 30,
  "strip": "=1FA0.M1-X111.2",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -110,8 +111,5 @@
   "Signal names with leading '/' are printed with an overbar (inverted signal).",
   "'von' entries carry no pin number (connector X112.2 only)."
  ],
- "uncertain": [
-  "xref digits tiny: PE read /1.7, others /1.8",
-  "revision date read 18.12.89 (could be 16.12.89)"
- ]
+ "uncertain": ["xref digits tiny: PE read /1.7, others /1.8", "revision date read 18.12.89 (could be 16.12.89)", "verified against scan 000748 (page 30)"]
 }

@@ -1,5 +1,6 @@
 {
  "pdf_page": 69,
+ "scan2_page": 35,
  "strip": "=1FB1.G1-X51",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -113,6 +114,6 @@
   "first terminal read as '0' (glyph matches the 0 in '10', not the 8 of terminal 8); terminal 2 and 7 absent",
   "xref last digit /1.6 vs /1.8 on terminals 1, 9, 11, 12 (read as /1.6)",
   "X52 pins of terminals 5 (:8) and 9 (:6) - 6/8 glyphs ambiguous; chosen so pins 3-9 each appear once",
-  "date 06.03.89 vs 08.03.89"
+  "verified against scan 000748"
  ]
 }

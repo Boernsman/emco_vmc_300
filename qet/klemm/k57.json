@@ -1,5 +1,6 @@
 {
  "pdf_page": 57,
+  "scan2_page": 29,
  "strip": "=1FA0.M1-X131.1",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -107,9 +108,5 @@
  "notes": [
   "Signal names with leading '/' are printed with an overbar (inverted signal)."
  ],
- "uncertain": [
-  "xref column very small: read as =1FC1.G1/1.8 for all rows; terminal 1 looks like /1.5",
-  "terminal PE from pin read ':2', same as terminal 5 (':2') - one of them may be ':9' or ':7'",
-  "date printed 87.03.89 read as 07.03.89"
- ]
+ "uncertain": ["terminal PE from pin read ':2', same as terminal 5 (':2') - one of them may be ':9' or ':7'", "date printed 87.03.89 read as 07.03.89", "verified against scan 000748 (page 29)"]
 }

@@ -1,5 +1,6 @@
 {
   "pdf_page": 43,
+  "scan2_page": 22,
   "strip": "=1FA0.M1-X121",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=11", "location": "+1FP1", "blatt": "1", "of": "2",
@@ -11,5 +12,5 @@
     {"terminal": "0V", "from": "+1FL1-X10:13", "xref": "=1FA0.M1/5.3", "to": "", "bridge": false, "signal": "Steuerung SINUMERIK 810M GND"}
   ],
   "notes": [],
-  "uncertain": ["xrefs very blurred: first read /5.2 (could be /5.3), others /5.3; 'M1' assumed from strip designation", "date '08.03.89' (first digit 6 or 8)", "terminal '0V' printed as 'ØV'"]
+  "uncertain": ["xrefs very blurred: first read /5.2 (could be /5.3), others /5.3; 'M1' assumed from strip designation", "terminal '0V' printed as 'ØV'", "verified against scan 000748 (page 22)"]
 }

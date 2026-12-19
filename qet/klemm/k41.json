@@ -1,5 +1,6 @@
 {
   "pdf_page": 41,
+  "scan2_page": 21,
   "strip": "=1FV2.U1-X8",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "21", "of": "21",
@@ -14,5 +15,5 @@
     {"terminal": "10", "from": "", "xref": "=1FV2.M1/1.5", "to": "=1FA0.M1-X530:X0:39", "bridge": false, "signal": "Betriebsbereit"}
   ],
   "notes": ["Bemerkung: 'Teilapparat' bracket spans all rows"],
-  "uncertain": ["strip: header drawn '-X8' (pinched 8, as page 37), kept X8", "xref plant printed '=1FV2.M1' (page 37 uses '=1FC3.G1')", "terminal 9 to ':38' vs ':30' (read 38, consecutive with 39)", "revision row numbers cut off at left edge, assumed 1 (Blatt neu) and 2"]
+  "uncertain": ["xref plant printed '=1FV2.M1' (page 37 uses '=1FC3.G1')", "terminal 9 to ':38' vs ':30' (read 38, consecutive with 39)", "revision row numbers cut off at left edge, assumed 1 (Blatt neu) and 2", "verified against scan 000748 (page 21)"]
 }

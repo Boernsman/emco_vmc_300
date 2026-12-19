@@ -1,5 +1,6 @@
 {
  "pdf_page": 51,
+  "scan2_page": 26,
  "strip": "=1FA0.M1-X203",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -59,10 +60,5 @@
  "notes": [
   "Bemerkung: 'GND  Versorgung EMCO-Bedienteil' / 'Momentenanzeige HA' / '+24V Versorgung' / 'Momentenanzeige HA' / '(Pin frei)'; 'Versorgung EMCO-Bedienteil' is underlined with a vertical bar down to '(Pin frei)'"
  ],
- "uncertain": [
-  "xref 7.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
-  "'HA' could be 'HR' (plotter A/R); HA = Hauptantrieb assumed",
-  "'Versorgung EMCO-Bedienteil' appended to terminal 3 signal by bracket interpretation",
-  "sheet 'of' read 8"
- ]
+ "uncertain": ["xref 7.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)", "'HA' could be 'HR' (plotter A/R); HA = Hauptantrieb assumed", "'Versorgung EMCO-Bedienteil' appended to terminal 3 signal by bracket interpretation", "verified against scan 000748 (page 26)"]
 }

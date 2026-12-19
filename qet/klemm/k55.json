@@ -1,5 +1,6 @@
 {
  "pdf_page": 55,
+  "scan2_page": 28,
  "strip": "=1FA0.M1-X121.1",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -107,10 +108,5 @@
  "notes": [
   "Signal names with overbar (inverted) written with leading '/': /Ua2, /Ua1, /Ua0"
  ],
- "uncertain": [
-  "xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
-  "from pin of terminal 9 read ':6' (could be ':8'; 6 is the only unused pin 1-12 besides 7)",
-  "xref device tag in tiny font assumed =1FC3.G1 (same as von); rows 10 and 14 look like '=1FC2.G1' in the scan, possibly a drawing error — not adopted",
-  "von connector read X122.2 while strip is X121.1 (page 53 pairs X111.1 with X112.1)"
- ]
+ "uncertain": ["xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)", "xref device tag in tiny font assumed =1FC3.G1 (same as von); rows 10 and 14 look like '=1FC2.G1' in the scan, possibly a drawing error — not adopted", "von connector read X122.2 while strip is X121.1 (page 53 pairs X111.1 with X112.1)", "verified against scan 000748 (page 28)"]
 }

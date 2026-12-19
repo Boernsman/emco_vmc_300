@@ -1,5 +1,5 @@
 {
-  "pdf_page": 1,
+  "pdf_page": 1, "scan2_page": 1,
   "strip": "+1FL1-X1",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "1", "of": "21",
@@ -12,5 +12,5 @@
     {"terminal": "4", "from": "", "xref": "=1FA0.C0/1.3", "to": "+1FL1-PE:1", "bridge": false, "signal": "PE"}
   ],
   "notes": [],
-  "uncertain": ["xref of terminal 4 read as /1.3"]
+  "uncertain": ["verified against scan 000748"]
 }

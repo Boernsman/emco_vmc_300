@@ -1,5 +1,6 @@
 {
   "pdf_page": 45,
+  "scan2_page": 23,
   "strip": "=1FA0.M1-X131",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=11", "location": "+1FP1", "blatt": "2", "of": "2",
@@ -10,5 +11,5 @@
     {"terminal": "5", "from": "", "xref": "=1FA0.M1/5.2", "to": "", "bridge": false, "signal": "Steuerung SINUMERIK 810M NC-ON"}
   ],
   "notes": [],
-  "uncertain": ["xref plant blurred, 'M1' assumed from strip designation", "date '08.03.89' (first digit 6 or 8)"]
+  "uncertain": ["xref plant blurred, 'M1' assumed from strip designation", "verified against scan 000748 (page 23)"]
 }

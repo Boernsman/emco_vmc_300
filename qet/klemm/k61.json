@@ -1,5 +1,6 @@
 {
  "pdf_page": 61,
+ "scan2_page": 31,
  "strip": "=1FA0.M1-X131.2",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -110,6 +111,7 @@
  "uncertain": [
   "xref digits tiny: path after '/1.' read as 7/5/8 per row, 5 vs 6 vs 8 not reliably distinguishable",
   "xref plant read =1FB1.M1 (could be =1FB1.G1)",
-  "terminal PE and 5 both read from pin ':2'"
+  "terminal PE and 5 both read from pin ':2'",
+  "verified against scan 000748"
  ]
 }

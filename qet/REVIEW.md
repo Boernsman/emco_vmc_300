@@ -405,14 +405,14 @@ or a misread tag on one side):
 # Klemmenpläne / terminal plans
 
 ## +1FL1-X1 (Klemmenplan scan p.1)
-- xref of terminal 4 read as /1.3
+- verified against scan 000748
 
 ## +1FL1-X2 (Klemmenplan scan p.3)
 - xref column is a 1-bit 300 dpi scan with filled-in glyphs; xrefs of terminals 1-19 read from shape + context (=1FA0.E0, =1FA1.C1, =1FH1.E1, =1FN1.E3), digits after '/' fairly reliable
 - terminal 5 continuation lines: assignment of the three Bemerkung lines (Gerätelüfter 1/2, Überwachung) to the rows is approximate
 - terminal 17 to '=1FH1.A1-K1:A2' (A1 vs H1 unclear)
 - second 33/43/53 rows (=1FV1.D1-Q1) are not joined by the bridge bar; signal 1L1/1L2/1L3 applied because same terminal number
-- xref of 32/33 and 42/43, 52/53 read '=1FG0.D1/1.2' (G0 vs G1)
+- verified against scan 000748
 
 ## +1FL1-X10 (Klemmenplan scan p.5)
 - assignment of Bemerkung labels to individual rows is by vertical position (text sits ~half a row below its row); bracket ends approximate
@@ -420,182 +420,195 @@ or a misread tag on one side):
 - terminals 27/28 both from '=1FA0.M1+1FP1-X203:2' as printed (28 possibly X203:? different digit)
 - xref '/8.2' (rows to X530) could be /0.2 or /6.2; xrefs '/7.8' on 27/28 could be /7.0
 - terminal 12 to '=1FA0.M1+1FP1-X02403:3' read as printed
+- verified against scan 000748
 
 ## +1FL1-X11 (Klemmenplan scan p.7)
 - 13/17/21: one bridge bar joins only these shield terminals (skips 14-16, 18-20); cannot be expressed with per-row bridge flags, so bridge=false on all and described in notes
 - row between 25 and 26 (xref =1FV2.M1/1.3, no number, no from/to, signal 'Schirm Teilapparat TANI'): has a bridge dot with a faint bar possibly running down to 26-28; bridge left false
 - signal for terminal 20 printed '+24V X-Achse' (likely meant Z-Achse) - kept as printed
-- terminal 1 xref '=1FB1.M1/2.1' and terminal 4 xref '=1FC3.M1/1.2' faint
 - X141.1 vs X141.2 connector digit read from 300 dpi, mostly clear; terminal 25 from pin printed 'GD'
+- verified against scan 000748
 
 ## +1FL1-X12 (Klemmenplan scan p.9)
 - 'Thermo Z-Achse' label with short tick; applied to both terminals 1 and 2
 - revision date read 06.04.90 (last digit faint)
+- verified against scan 000748
 
 ## =1FA1.C1-X0 (Klemmenplan scan p.11)
 - voltage in signal L1-L3 read '(190V)' (plotter 0/8 ambiguity: could be 180V)
 - xref digits /1.3 vs /1.2 for L1-L3 vs L+/L-/PE are small; read as /1.3 and /1.2
-- from of L3 read '=1FA1.C1-L1:W2' (printed glyph looks like H/W)
+- verified against scan 000748
 
 ## =1FA1.C1-X1 (Klemmenplan scan p.13)
 - sheet.date: printed 06.04.90 (same as revision 1 date); plotter 0/8 ambiguity
 - signal column printed ~half/one row below table rows (same on all pages of this set); M assigned to terminal 3 (X0:PE), Bb to 7/8
+- verified against scan 000748
+
+## =1FA1.C1-X30 (Klemmenplan scan p.15)
+- verified against scan 000748
 
 ## =1FB1.U1-X0 (Klemmenplan scan p.17)
 - terminal W and to '...M1:W': plotter glyph looks like 'H'; read as W (motor U/V/W)
 - PE (row 3) xref read /1.5, PE (row 4) xref /1.3 — 3/5 ambiguous
-- von 'X0:L+'/'X0:L-' colon partly smeared
+- verified against scan 000748
 
 ## =1FB1.U1-X1 (Klemmenplan scan p.19)
 - signal column alignment: every signal is printed ~one row lower than the row it was assigned to here (nistC sits beside terminal 6, BSa beside 8, IF/RFg beside the second 11/12 rows, nSoll beside 19, SE/BSn beside 21/22). Assigned one row up for consistency with pages 7/9 and with X2:12 (nist) <- X1:5; if the literal geometric reading is right, shift all signals down by one row
 - signal 'I0-soll EXT 1/2': printed 'I8-soll' (plotter 0/8); could also be 'IB-soll'
+- verified against scan 000748
 
 ## =1FB1.U1-X2 (Klemmenplan scan p.21)
-- signal column printed ~one row below the table rows (e.g. nist beside 13, Bb beside 22); assigned one row up (nist->12 matches X1:5<->X2:12, contact pairs 14/16 and 21/22 -> +24V)
-- xref 14 read /2.5 (could be /2.9); xref 15/16 read /2.6 (could be /2.8)
-- revision text '14/16/21/22' — 16 could be 18
+- signal column printed ~one row below the table rows in both scans (nist beside 13, Bb beside 22, (frei) beside 21); assigned one row up (nist->12 matches X1:5<->X2:12, contact pairs 14/16 and 21/22 -> +24V)
+- xref 14 /2.5 vs /2.9 and xref 15/16 /2.6 vs /2.8 still ambiguous in scan 000748
+- verified against scan 000748
 
 ## =1FB1.U1-X11 (Klemmenplan scan p.23)
-- PE row from printed '=1FL1-PE:2' (with '=', page 9 prints '+1FL1-PE:2'); kept as printed
-- xrefs 1.7/1.8 small print, 7/8 read from glyph shape
+- PE row from printed =1FL1-PE:2 (with =, confirmed in scan 000748; page 9 prints +1FL1-PE:2); kept as printed
 - bracket span of 2L3 (1-2) and N (3-4) inferred
+- verified against scan 000748
 
 ## =1FB1.U1-X28 (Klemmenplan scan p.25)
-- xref =1FB1.G1/1.4 on both rows: small plotter text, 'G1' blurred
-- revision 1 date illegible (27.??.89)
+- xref =1FB1.G1/1.4 on both rows: small plotter text, G1 blurred in both scans
+- revision 1 date read 27.05.89 (month blurred in scan 000748; matches X2:5 NEU 27.05.89 on Blatt 2)
+- signals N/2L3 printed one row below the rows; assigned to terminals 1/2
+- verified against scan 000748
 
 ## =1FC1.U1-X0 (Klemmenplan scan p.27)
-- xref sheet/path digits (/1.2 vs /1.3) small and blurred
-- X100 read as 'X100' (plotter 0 vs 8)
-- A3 'to' terminal read as W (prints like H)
+- Bemerkung printed one row below the table rows (Schutzerdung Steller beside 2nd PE); assigned one row up, consistent with the other pages
+- A3 to-terminal printed like H, read as W (U/V/W)
+- verified against scan 000748
 
 ## =1FC1.U1-X8 (Klemmenplan scan p.29)
-- strip suffix read as X8 (no slash visible, unlike X0 on page 27); could be X0
-- sheet 'of' cut off at page edge, assumed 21
-- date fields read 06.04.90 (Datum and revision row); revision Mitteilungs-Nr. 014252 blurred
-- page scanned shifted/skewed; xref /1.3 vs /1.5 digits small
+- strip suffix X8 confirmed in scan 000748 (clearly differs from X0 on Blatt 14)
+- sheet of cut off at page edge in both scans, assumed 21
+- xref /1.3 vs /1.5 digits small
+- verified against scan 000748
 
 ## =1FC2.U1-X0 (Klemmenplan scan p.31)
-- xref plant tag on all rows heavily blurred: read =1FC2.G1 (matching strip/nach), but could be =1FC3.G1
-- xref path of L- read /1.2 (p27 had /1.3)
-- from of PE row printed only '-PE:2' (no +1FL1 prefix)
+- xref plant tag blurred in both scans: read =1FC2.G1 (matching strip/nach); in scan 000748 rows A1/A2 look like FC2 but A3..PE look more like FC3
+- from of PE row printed only -PE:2 (no +1FL1 prefix, confirmed)
 - A3 nach terminal read W (prints like H)
+- Bemerkung printed one row below the table rows; assigned one row up as on Blatt 14
+- verified against scan 000748
 
 ## =1FC2.U1-X8 (Klemmenplan scan p.33)
-- xref printed =1FC1.G1 on all rows although strip is =1FC2 (likely copied from X-axis sheet; maybe should be =1FC2.G1)
-- strip suffix read as X8 (could be X0)
-- revision row text small; read as on page 29
+- xref printed =1FC1.G1 on all rows although strip is =1FC2 (confirmed in scan 000748; likely copied from X-axis sheet)
+- strip suffix X8 confirmed in scan 000748
+- verified against scan 000748
 
 ## =1FC3.U1-X0 (Klemmenplan scan p.35)
-- strip: printed '=1FC3.U1-XØ' read as X0
-- A3 to: printed 'X100:N'-like, read as X100:W (U/V/W motor phases)
-- xrefs: tiny font, 'G1' and '/1.2' vs '/1.3' per row read as best possible
-- revision 1 date read as 18.12.89
-- signal column is vertically offset from rows; assigned in printed order
+- A3 to: printed X100:N-like, read as X100:W (U/V/W motor phases)
+- signal column printed one row below the table rows; assigned one row up as on Blatt 14/16
+- verified against scan 000748
 
 ## =1FC3.U1-X8 (Klemmenplan scan p.37)
-- strip: header clearly drawn '-X8' (pinched 8, unlike slashed Ø on page 35 '-X0'); kept X8 - separate signal connector of =1FC3.U1
-- terminal 10 to: '=1FA0.M1-X530:X0:46' (0 vs 8 ambiguous in small font)
-- xrefs /1.3 vs /1.9 and /1.5 small font
+- strip: header drawn -X8 (unlike slashed 0 on Blatt 18 -X0), confirmed in scan 000748
 - revision row number cut off, assumed 1
+- verified against scan 000748
 
 ## =1FV2.U1-X0 (Klemmenplan scan p.39)
-- L+/L- from printed '=1FC3.G1-X0:L+/-' (page 35 has =1FC3.U1-X0 -> =1FV2.U1-X0, so likely means =1FC3.U1-X0); copied as printed
-- A3 to printed 'X100:N'-like, read as X100:W
-- last PE to printed '...X100:P' (probably PE truncated)
-- PE row 1 from printed '-PE:2' (likely +1FL1-PE:2)
-- xref /1.4 on first PE row
-- revision 1 date read 18.12.89
+- L+/L- from printed =1FC3.G1-X0:L+/- (confirmed in scan 000748; Blatt 18 has =1FC3.U1-X0 -> =1FV2.U1-X0, so likely means =1FC3.U1-X0); copied as printed
+- A3 to printed X100:N-like, read as X100:W
+- last PE to printed ...X100:P (confirmed; probably PE truncated)
+- PE row 1 from printed -PE:2 (likely +1FL1-PE:2)
+- signal column printed one row below the table rows; assigned one row up as on Blatt 14/16/18
+- verified against scan 000748
 
 ## =1FV2.U1-X8 (Klemmenplan scan p.41)
-- strip: header drawn '-X8' (pinched 8, as page 37), kept X8
 - xref plant printed '=1FV2.M1' (page 37 uses '=1FC3.G1')
 - terminal 9 to ':38' vs ':30' (read 38, consecutive with 39)
 - revision row numbers cut off at left edge, assumed 1 (Blatt neu) and 2
+- verified against scan 000748 (page 21)
 
 ## =1FA0.M1-X121 (Klemmenplan scan p.43)
 - xrefs very blurred: first read /5.2 (could be /5.3), others /5.3; 'M1' assumed from strip designation
-- date '08.03.89' (first digit 6 or 8)
 - terminal '0V' printed as 'ØV'
+- verified against scan 000748 (page 22)
 
 ## =1FA0.M1-X131 (Klemmenplan scan p.45)
 - xref plant blurred, 'M1' assumed from strip designation
-- date '08.03.89' (first digit 6 or 8)
+- verified against scan 000748 (page 23)
 
 ## =1FA0.M1-X1 (Klemmenplan scan p.47)
-- xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)
+- xref 1.8 (terminals 12,18): 8/6-ambiguous; scan 000748 shows terminal 17 with an open-topped 6 -> 1.6 (was 1.8), 12/18 kept 1.8
 - signal group extents for +24V/GND (bracket ends ~ between rows); terminal 12 assigned no group; terminal 20 '+24V' assignment
 - xref printed as '1FA0.M1/x.y' (leading '=' not visible in tiny font), assumed '=1FA0.M1/'
 - terminals 14/15 both to +1FL1-X10:10 (read X1Ø:1Ø)
+- verified against scan 000748 (page 24)
 
 ## =1FA1.C1-X11 (Klemmenplan scan p.49)
 - xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)
 - signal column printed ~1 row below the table; mapped 1:1 to terminals 1-4
+- verified against scan 000748 (page 25)
 
 ## =1FA0.M1-X203 (Klemmenplan scan p.51)
 - xref 7.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)
 - 'HA' could be 'HR' (plotter A/R); HA = Hauptantrieb assumed
 - 'Versorgung EMCO-Bedienteil' appended to terminal 3 signal by bracket interpretation
-- sheet 'of' read 8
+- verified against scan 000748 (page 26)
 
 ## =1FA0.M1-X111.1 (Klemmenplan scan p.53)
 - xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)
-- from pin of terminal 9 read ':6' (could be ':8'; 6 is the only unused pin 1-12 besides 7)
 - xref device tag in tiny font assumed =1FC2.G1 (same as von)
+- verified against scan 000748 (page 27)
 
 ## =1FA0.M1-X121.1 (Klemmenplan scan p.55)
 - xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)
-- from pin of terminal 9 read ':6' (could be ':8'; 6 is the only unused pin 1-12 besides 7)
 - xref device tag in tiny font assumed =1FC3.G1 (same as von); rows 10 and 14 look like '=1FC2.G1' in the scan, possibly a drawing error — not adopted
 - von connector read X122.2 while strip is X121.1 (page 53 pairs X111.1 with X112.1)
+- verified against scan 000748 (page 28)
 
 ## =1FA0.M1-X131.1 (Klemmenplan scan p.57)
-- xref column very small: read as =1FC1.G1/1.8 for all rows; terminal 1 looks like /1.5
 - terminal PE from pin read ':2', same as terminal 5 (':2') - one of them may be ':9' or ':7'
 - date printed 87.03.89 read as 07.03.89
+- verified against scan 000748 (page 29)
 
 ## =1FA0.M1-X111.2 (Klemmenplan scan p.59)
 - xref digits tiny: PE read /1.7, others /1.8
 - revision date read 18.12.89 (could be 16.12.89)
+- verified against scan 000748 (page 30)
 
 ## =1FA0.M1-X131.2 (Klemmenplan scan p.61)
 - xref digits tiny: path after '/1.' read as 7/5/8 per row, 5 vs 6 vs 8 not reliably distinguishable
 - xref plant read =1FB1.M1 (could be =1FB1.G1)
 - terminal PE and 5 both read from pin ':2'
+- verified against scan 000748
 
 ## =1FA0.M1-X141.1 (Klemmenplan scan p.63)
 - xref digits tiny: /1.2 vs /1.3 per row as read (terminals 14 and 21 read /1.2)
 - to pins 10/18/20 printed with plotter 0 (looks like 8): read X11:10, X11:18, X11:20
-- date printed 88.03.89 read as 08.03.89
+- verified against scan 000748
 
 ## =1FA0.M1-X141.2 (Klemmenplan scan p.65)
 - xref digits tiny: /2.2 vs /2.3 and /1.2 vs /1.3 per row as read
 - xref device read =1FB1.M1 / =1FV2.M1
 - revision date read 18.12.89 (could be 16.12.89); title date printed 88.03.89 read 08.03.89
 - terminal 18 to pin read X11:28 (plotter 0/8 ambiguity -> could be 20, but 20 is used on X141.1)
+- verified against scan 000748
 
 ## =1FB1.G1-X50 (Klemmenplan scan p.67)
-- terminal 4 signal blotted, read 'm'; terminal 2 signal read 'Uklm' (could be 'Ukl m')
 - terminals 1 and 12 both read to X53:7
 - xref digits tiny: /1.3 vs /1.4 per row as read
 - to pin of terminal 9 read X53:10 (printed like 18)
-- date printed 86.03.89 read 06.03.89
+- terminal 2 signal read 'Uklm' (could be 'Ukl m')
+- verified against scan 000748
 
 ## =1FB1.G1-X51 (Klemmenplan scan p.69)
 - first terminal read as '0' (glyph matches the 0 in '10', not the 8 of terminal 8); terminal 2 and 7 absent
 - xref last digit /1.6 vs /1.8 on terminals 1, 9, 11, 12 (read as /1.6)
 - X52 pins of terminals 5 (:8) and 9 (:6) - 6/8 glyphs ambiguous; chosen so pins 3-9 each appear once
-- date 06.03.89 vs 08.03.89
+- verified against scan 000748
 
 ## =1FC1.G1-X50 (Klemmenplan scan p.71)
 - X7 pins of terminals 6, 8, 11 (BSn3/BSn1/BSn2): read as printed (9/9/9) but 9 vs 5/6/8 glyphs are ambiguous; pins 5, 6 and 9 would otherwise be missing/duplicated
 - xref /1.3 vs /1.2 on terminals 1-2
-- date 08.03.89 vs 06.03.89
+- verified against scan 000748
 
 ## =1FC2.G1-X50 (Klemmenplan scan p.73)
 - X7 pins of terminals 6, 8, 11 (BSn3/BSn1/BSn2): read as printed (9/8/9) but 9 vs 5/6/8 glyphs are ambiguous; pins 5, 6 and 9 would otherwise be missing/duplicated
 - xref /1.3 vs /1.2 on terminals 1-2
 - terminal 8 pin read :8 (would duplicate terminal 12's :8)
+- verified against scan 000748
 
 ## =1FC3.G1-X50 (Klemmenplan scan p.75)
 - X7 pins of terminals 6, 8, 11 (BSn3/BSn1/BSn2): read as printed (9/8/9) but 9 vs 5/6/8 glyphs are ambiguous; pins 5, 6 and 9 would otherwise be missing/duplicated
@@ -603,9 +616,11 @@ or a misread tag on one side):
 - terminal 8 pin read :8 (would duplicate terminal 12's :8)
 - xref of terminals 9 and 12 looks like =1FC2.G1/1.4 (2 vs 3 unclear), set to =1FC3.G1/1.4 by context
 - signal order k, l, m (differs from X/Y pages k, m, l) as printed
+- verified against scan 000748
 
 ## =1FV2.G1-X50 (Klemmenplan scan p.77)
 - X7 pins of terminals 6, 8, 11 (BSn3/BSn1/BSn2): read as printed (9/9/9) but 9 vs 5/6/8 glyphs are ambiguous; pins 5, 6 and 9 would otherwise be missing/duplicated
 - xref /1.3 vs /1.2 on terminals 1-2
 - signal order k, l, m as printed
 - English title printed 'indexing heat' (sic, head)
+- verified against scan 000748

@@ -1,5 +1,5 @@
 {
- "pdf_page": 13,
+ "pdf_page": 13, "scan2_page": 7,
  "strip": "=1FA1.C1-X1",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -83,8 +83,5 @@
   }
  ],
  "notes": [],
- "uncertain": [
-  "sheet.date: printed 06.04.90 (same as revision 1 date); plotter 0/8 ambiguity",
-  "signal column printed ~half/one row below table rows (same on all pages of this set); M assigned to terminal 3 (X0:PE), Bb to 7/8"
- ]
+ "uncertain": ["sheet.date: printed 06.04.90 (same as revision 1 date); plotter 0/8 ambiguity", "signal column printed ~half/one row below table rows (same on all pages of this set); M assigned to terminal 3 (X0:PE), Bb to 7/8", "verified against scan 000748"]
 }

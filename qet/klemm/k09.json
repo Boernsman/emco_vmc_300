@@ -1,5 +1,5 @@
 {
-  "pdf_page": 9,
+  "pdf_page": 9, "scan2_page": 5,
   "strip": "+1FL1-X12",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "5", "of": "21", "title_de": "HILFSKLEMMLEISTE", "title_en": "auxiliary terminal strip", "date": "06.04.90", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": ["1 Klemme 2 (nach) geändert 06.04.90 Nelwek 014232"]},
@@ -8,8 +8,5 @@
     {"terminal": "2", "from": "=1FC3.G1+1FU1-F1:2", "xref": "=1FC3.M1/1.5", "to": "=1FA0.M1-X530:X0:46", "bridge": false, "signal": "Thermo Z-Achse"}
   ],
   "notes": ["Rest of the strip (approx. 38 lines) has circles only, no content"],
-  "uncertain": [
-    "'Thermo Z-Achse' label with short tick; applied to both terminals 1 and 2",
-    "revision date read 06.04.90 (last digit faint)"
-]
+  "uncertain": ["'Thermo Z-Achse' label with short tick; applied to both terminals 1 and 2", "revision date read 06.04.90 (last digit faint)", "verified against scan 000748"]
 }

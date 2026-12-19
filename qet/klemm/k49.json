@@ -1,5 +1,6 @@
 {
  "pdf_page": 49,
+  "scan2_page": 25,
  "strip": "=1FA1.C1-X11",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -51,8 +52,5 @@
  "notes": [
   "Bemerkung: 'Versorgung Lüfter' heading with bracket over the four signal lines BUC (2L3), BUH (2L3), BUC (N), BUH (N)"
  ],
- "uncertain": [
-  "xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
-  "signal column printed ~1 row below the table; mapped 1:1 to terminals 1-4"
- ]
+ "uncertain": ["xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)", "signal column printed ~1 row below the table; mapped 1:1 to terminals 1-4", "verified against scan 000748 (page 25)"]
 }

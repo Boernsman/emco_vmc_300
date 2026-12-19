@@ -1,5 +1,5 @@
 {
-  "pdf_page": 5,
+  "pdf_page": 5, "scan2_page": 3,
   "strip": "+1FL1-X10",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "3", "of": "21", "title_de": "HILFSKLEMMLEISTE", "title_en": "auxiliary terminal strip", "date": "06.04.90", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": ["1 Klemme 1/13/21 geändert 06.04.90 Nelwek 014232"]},
@@ -38,11 +38,5 @@
     {"terminal": "30", "from": "", "xref": "", "to": "=1FA0.M1-S1:5", "bridge": false, "signal": "Not-Aus Kreis Reserve"}
   ],
   "notes": ["Bemerkung: '2L+ +24V' bracket over terminals 1-4 with labels Betriebsstd.-Zähler, KLU Eingänge, Maschinensteuertafel, Türautomatik (bracket over 2nd half)", "Bemerkung: 'GND' bracket over terminals 10-13 incl. continuation lines with labels Betriebsstd.-Zähler, KLU Ausgänge, Steuerung Sinumerik 810M, I/O - Board, Maschinensteuertafel, Bero Werkzeugwender, Türautomatik, KLU Eingänge", "Bemerkung: 'Not-Aus Kreis' (20-21), 'Türautomatik' (22-26), 'Anzeige Hauptantrieb' (27-28), 'Not-Aus Kreis Reserve' (29-30)"],
-  "uncertain": [
-    "assignment of Bemerkung labels to individual rows is by vertical position (text sits ~half a row below its row); bracket ends approximate",
-    "terminal 10 to printed '=1FA0.M1-P1::1' (double colon as printed, probably P1:1)",
-    "terminals 27/28 both from '=1FA0.M1+1FP1-X203:2' as printed (28 possibly X203:? different digit)",
-    "xref '/8.2' (rows to X530) could be /0.2 or /6.2; xrefs '/7.8' on 27/28 could be /7.0",
-    "terminal 12 to '=1FA0.M1+1FP1-X02403:3' read as printed"
-]
+  "uncertain": ["assignment of Bemerkung labels to individual rows is by vertical position (text sits ~half a row below its row); bracket ends approximate", "terminal 10 to printed '=1FA0.M1-P1::1' (double colon as printed, probably P1:1)", "terminals 27/28 both from '=1FA0.M1+1FP1-X203:2' as printed (28 possibly X203:? different digit)", "xref '/8.2' (rows to X530) could be /0.2 or /6.2; xrefs '/7.8' on 27/28 could be /7.0", "terminal 12 to '=1FA0.M1+1FP1-X02403:3' read as printed", "verified against scan 000748"]
 }

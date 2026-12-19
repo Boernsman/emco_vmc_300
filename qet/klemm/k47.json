@@ -1,5 +1,6 @@
 {
  "pdf_page": 47,
+ "scan2_page": 24,
  "strip": "=1FA0.M1-X1",
  "kind": "Anschlußleiste",
  "sheet": {
@@ -146,7 +147,7 @@
   {
    "terminal": "17",
    "from": "",
-   "xref": "=1FA0.M1/1.8",
+   "xref": "=1FA0.M1/1.6",
    "to": "",
    "bridge": false,
    "signal": "GND (Pin frei)"
@@ -180,9 +181,10 @@
   "Signal column brackets: 18V/1 (1-2), 18V/2 (3-4), 18V/3 (5-6), +24V bracket (7-11), GND bracket (13-19), '+24V' text at bottom (20); the whole Signal column is printed ~1.4 rows below the table rows, alignment derived from the 11 '(Pin frei)' marks matching the 11 unconnected terminals 2,4,6,11,12,13,16-20"
  ],
  "uncertain": [
-  "xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
+  "xref 1.8 (terminals 12,18): 8/6-ambiguous; scan 000748 shows terminal 17 with an open-topped 6 -> 1.6 (was 1.8), 12/18 kept 1.8",
   "signal group extents for +24V/GND (bracket ends ~ between rows); terminal 12 assigned no group; terminal 20 '+24V' assignment",
   "xref printed as '1FA0.M1/x.y' (leading '=' not visible in tiny font), assumed '=1FA0.M1/'",
-  "terminals 14/15 both to +1FL1-X10:10 (read X1Ø:1Ø)"
+  "terminals 14/15 both to +1FL1-X10:10 (read X1Ø:1Ø)",
+  "verified against scan 000748 (page 24)"
  ]
 }

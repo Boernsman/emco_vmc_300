@@ -1,5 +1,5 @@
 {
-  "pdf_page": 3,
+  "pdf_page": 3, "scan2_page": 2,
   "strip": "+1FL1-X2",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "2", "of": "21", "title_de": "KLEMMEN-PLAN (SCHRANK)", "title_en": "terminal strip (switch cabinet)", "date": "01.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": ["1 KLEMME +1FL1-X2:5 NEU 27.05.89 NELWEK", "2 KLEMME 33/43/53 Änderung 18.12.89 Nelwek"]},
@@ -39,11 +39,5 @@
     {"terminal": "53", "from": "", "xref": "=1FV1.D1/1.2", "to": "=1FV1.D1-Q1:5", "bridge": false, "signal": "1L3"}
   ],
   "notes": ["Bemerkung block 'Gerätelüfter 1 BUC / Gerätelüfter 2 BUC / Überwachung BUH' printed beside terminal 5 and its two continuation lines", "Signal brackets: 2L3 over terminals 1-4, N over 10-19, 1L1 over 30-33, 1L2 over 40-43, 1L3 over 50-53"],
-  "uncertain": [
-    "xref column is a 1-bit 300 dpi scan with filled-in glyphs; xrefs of terminals 1-19 read from shape + context (=1FA0.E0, =1FA1.C1, =1FH1.E1, =1FN1.E3), digits after '/' fairly reliable",
-    "terminal 5 continuation lines: assignment of the three Bemerkung lines (Gerätelüfter 1/2, Überwachung) to the rows is approximate",
-    "terminal 17 to '=1FH1.A1-K1:A2' (A1 vs H1 unclear)",
-    "second 33/43/53 rows (=1FV1.D1-Q1) are not joined by the bridge bar; signal 1L1/1L2/1L3 applied because same terminal number",
-    "xref of 32/33 and 42/43, 52/53 read '=1FG0.D1/1.2' (G0 vs G1)"
-]
+  "uncertain": ["xref column is a 1-bit 300 dpi scan with filled-in glyphs; xrefs of terminals 1-19 read from shape + context (=1FA0.E0, =1FA1.C1, =1FH1.E1, =1FN1.E3), digits after '/' fairly reliable", "terminal 5 continuation lines: assignment of the three Bemerkung lines (Gerätelüfter 1/2, Überwachung) to the rows is approximate", "terminal 17 to '=1FH1.A1-K1:A2' (A1 vs H1 unclear)", "second 33/43/53 rows (=1FV1.D1-Q1) are not joined by the bridge bar; signal 1L1/1L2/1L3 applied because same terminal number", "verified against scan 000748"]
 }

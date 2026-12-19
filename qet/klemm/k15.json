@@ -1,5 +1,5 @@
 {
-  "pdf_page": 15,
+  "pdf_page": 15, "scan2_page": 8,
   "strip": "=1FA1.C1-X30",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "8", "of": "21",
@@ -10,5 +10,5 @@
     {"terminal": "L2", "from": "=1FA1.C1-F2", "xref": "=1FA1.C1/1.4", "to": "", "bridge": false, "signal": "380V BUC Sync."}
   ],
   "notes": [],
-  "uncertain": []
+  "uncertain": ["verified against scan 000748"]
 }

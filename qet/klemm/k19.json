@@ -1,5 +1,5 @@
 {
-  "pdf_page": 19,
+  "pdf_page": 19, "scan2_page": 10,
   "strip": "=1FB1.U1-X1",
   "kind": "Anschlußleiste",
   "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "10", "of": "21",
@@ -37,8 +37,5 @@
     {"terminal": "24", "from": "", "xref": "=1FB1.M1/2.2", "to": "", "bridge": false, "signal": ""}
   ],
   "notes": [],
-  "uncertain": [
-    "signal column alignment: every signal is printed ~one row lower than the row it was assigned to here (nistC sits beside terminal 6, BSa beside 8, IF/RFg beside the second 11/12 rows, nSoll beside 19, SE/BSn beside 21/22). Assigned one row up for consistency with pages 7/9 and with X2:12 (nist) <- X1:5; if the literal geometric reading is right, shift all signals down by one row",
-    "signal 'I0-soll EXT 1/2': printed 'I8-soll' (plotter 0/8); could also be 'IB-soll'"
-  ]
+  "uncertain": ["signal column alignment: every signal is printed ~one row lower than the row it was assigned to here (nistC sits beside terminal 6, BSa beside 8, IF/RFg beside the second 11/12 rows, nSoll beside 19, SE/BSn beside 21/22). Assigned one row up for consistency with pages 7/9 and with X2:12 (nist) <- X1:5; if the literal geometric reading is right, shift all signals down by one row", "signal 'I0-soll EXT 1/2': printed 'I8-soll' (plotter 0/8); could also be 'IB-soll'", "verified against scan 000748"]
 }

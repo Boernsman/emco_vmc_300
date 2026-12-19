@@ -1,70 +1,70 @@
 {
- "pdf_page": 37,
- "strip": "=1FC3.U1-X8",
- "kind": "Anschlußleiste",
- "sheet": {
-  "plant": "=10",
-  "location": "+1FL1",
-  "blatt": "19",
-  "of": "21",
-  "title_de": "KLEMMEN-PLAN Signale BUS Z-Achse",
-  "title_en": "terminal strip signals BUS Z-axis",
-  "date": "06.04.90",
-  "drawn_by": "Nelwek",
-  "drawing_no": "VMC300/810M/ST/D",
-  "revisions": [
-   "1 KL (nach) 10 geändert 06.04.90 Nelwek 014232"
+  "pdf_page": 37,
+  "scan2_page": 19,
+  "strip": "=1FC3.U1-X8",
+  "kind": "Anschlußleiste",
+  "sheet": {
+    "plant": "=10",
+    "location": "+1FL1",
+    "blatt": "19",
+    "of": "21",
+    "title_de": "KLEMMEN-PLAN Signale BUS Z-Achse",
+    "title_en": "terminal strip signals BUS Z-axis",
+    "date": "06.04.90",
+    "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D",
+    "revisions": [
+      "1 KL (nach) 10 geändert 06.04.90 Nelwek 014232"
+    ]
+  },
+  "rows": [
+    {
+      "terminal": "2",
+      "from": "+1FL1-X11:18",
+      "xref": "=1FC3.G1/1.3",
+      "to": "",
+      "bridge": false,
+      "signal": "Drehzahlsollwert -"
+    },
+    {
+      "terminal": "3",
+      "from": "+1FL1-X11:19",
+      "xref": "=1FC3.G1/1.3",
+      "to": "",
+      "bridge": false,
+      "signal": "Drehzahlsollwert +"
+    },
+    {
+      "terminal": "5",
+      "from": "+1FL1-X11:20",
+      "xref": "=1FC3.G1/1.3",
+      "to": "",
+      "bridge": false,
+      "signal": "RFG"
+    },
+    {
+      "terminal": "9",
+      "from": "",
+      "xref": "=1FC3.G1/1.5",
+      "to": "+1FL1-X12:1",
+      "bridge": false,
+      "signal": "Betriebsbereit"
+    },
+    {
+      "terminal": "10",
+      "from": "",
+      "xref": "=1FC3.G1/1.5",
+      "to": "=1FA0.M1-X530:X0:46",
+      "bridge": false,
+      "signal": "Betriebsbereit"
+    }
+  ],
+  "notes": [
+    "Bemerkung: 'Z-Achse' bracket spans all rows"
+  ],
+  "uncertain": [
+    "strip: header drawn -X8 (unlike slashed 0 on Blatt 18 -X0), confirmed in scan 000748",
+    "revision row number cut off, assumed 1",
+    "verified against scan 000748"
   ]
- },
- "rows": [
-  {
-   "terminal": "2",
-   "from": "+1FL1-X11:18",
-   "xref": "=1FC3.G1/1.3",
-   "to": "",
-   "bridge": false,
-   "signal": "Drehzahlsollwert -"
-  },
-  {
-   "terminal": "3",
-   "from": "+1FL1-X11:19",
-   "xref": "=1FC3.G1/1.3",
-   "to": "",
-   "bridge": false,
-   "signal": "Drehzahlsollwert +"
-  },
-  {
-   "terminal": "5",
-   "from": "+1FL1-X11:20",
-   "xref": "=1FC3.G1/1.3",
-   "to": "",
-   "bridge": false,
-   "signal": "RFG"
-  },
-  {
-   "terminal": "9",
-   "from": "",
-   "xref": "=1FC3.G1/1.5",
-   "to": "+1FL1-X12:1",
-   "bridge": false,
-   "signal": "Betriebsbereit"
-  },
-  {
-   "terminal": "10",
-   "from": "",
-   "xref": "=1FC3.G1/1.5",
-   "to": "=1FA0.M1-X530:X0:46",
-   "bridge": false,
-   "signal": "Betriebsbereit"
-  }
- ],
- "notes": [
-  "Bemerkung: 'Z-Achse' bracket spans all rows"
- ],
- "uncertain": [
-  "strip: header clearly drawn '-X8' (pinched 8, unlike slashed Ø on page 35 '-X0'); kept X8 - separate signal connector of =1FC3.U1",
-  "terminal 10 to: '=1FA0.M1-X530:X0:46' (0 vs 8 ambiguous in small font)",
-  "xrefs /1.3 vs /1.9 and /1.5 small font",
-  "revision row number cut off, assumed 1"
- ]
 }
