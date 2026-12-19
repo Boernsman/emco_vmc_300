@@ -1,0 +1,21 @@
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="100" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{4da30edc-b2d4-43f4-bb2e-43abdcfaf3a4}"/>
+<names><name lang="en">Device p46_psu</name><name lang="de">Gerät p46_psu</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="50" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="7" text="GND" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="-10" y1="10" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="2" y="12" text="GND2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="-10" y1="30" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="2" y="32" text="+12V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="GND" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="35" text="+12V" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ce597d61-31c3-e8d3-12f9-b6782030be2c}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{e8ba04b7-1316-4224-b169-160f4536415a}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{9e9f5359-e992-5455-2cc2-a6a061ede2e4}" name="GND" x="40" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{b746117b-1f07-4e9d-3272-8a74b1e314c8}" name="GND2" x="-10" y="10" orientation="w" type="Generic"/>
+<terminal uuid="{649a4b27-f32a-b621-7201-f9cff4023bfe}" name="+12V" x="-10" y="30" orientation="w" type="Generic"/>
+</description>
+</definition>

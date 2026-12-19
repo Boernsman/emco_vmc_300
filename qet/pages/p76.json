@@ -1,0 +1,509 @@
+{
+ "pdf_page": 76,
+ "sheet": {
+  "plant": "=1FV2.M1",
+  "location": "+1FL1",
+  "blatt": "2",
+  "of": "2",
+  "title_de": "TEILAPPARAT STEUERUNG WALTER TANI 125 (ältere Ausgabe 06.04.90, ÜBERHOLT – siehe vorheriges Blatt)",
+  "title_en": "control indexing head WALTER TANI 125 (superseded issue)",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "06.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Blatt neu 18.12.89 Nelwek",
+   "2 Belegung Stecker +1DU1-X1 22.02.90 Nelwek",
+   "3 1FV2.M1-B1 war Schließer 05.04.90 Nelwek",
+   "4 X511/X512 entf. X530 neu 05.04.90 Nelwek 014232"
+  ]
+ },
+ "frame": {
+  "x1": 24,
+  "x8": 1439,
+  "ytop": 97,
+  "ybottom": 1097
+ },
+ "elements": [
+  {
+   "id": "b1",
+   "type": "ps_nc",
+   "x": 229,
+   "y": 420,
+   "label": "+1FU1-B1",
+   "comment": ""
+  },
+  {
+   "id": "p36",
+   "type": "pin",
+   "x": 229,
+   "y": 720,
+   "label": "X0:36"
+  },
+  {
+   "id": "p37",
+   "type": "pin",
+   "x": 308,
+   "y": 720,
+   "label": "X0:37"
+  },
+  {
+   "id": "v37",
+   "type": "ref",
+   "x": 292,
+   "y": 756,
+   "rot": 180,
+   "label": "+24V"
+  },
+  {
+   "id": "p120",
+   "type": "pin",
+   "x": 229,
+   "y": 812,
+   "label": "X1:20"
+  },
+  {
+   "id": "s420",
+   "type": "pin",
+   "x": 229,
+   "y": 845,
+   "label": "X02404:20"
+  },
+  {
+   "id": "a50a",
+   "type": "box",
+   "x": 172,
+   "y": 878,
+   "w": 118,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E2.1",
+     "side": "n",
+     "x": 229,
+     "y": 878
+    }
+   ]
+  },
+  {
+   "id": "a1c",
+   "type": "co",
+   "x": 560,
+   "y": 405,
+   "label": "=1FV2.G1+1FU1-A1",
+   "comment": ""
+  },
+  {
+   "id": "x1_2",
+   "type": "pin",
+   "x": 491,
+   "y": 472,
+   "label": "+1DU1-X1:2"
+  },
+  {
+   "id": "x1_4",
+   "type": "pin",
+   "x": 532,
+   "y": 472,
+   "label": "+1DU1-X1:4"
+  },
+  {
+   "id": "x1_1",
+   "type": "pin",
+   "x": 572,
+   "y": 472,
+   "label": "+1DU1-X1:1"
+  },
+  {
+   "id": "p34",
+   "type": "pin",
+   "x": 491,
+   "y": 720,
+   "label": "X0:34"
+  },
+  {
+   "id": "p35",
+   "type": "pin",
+   "x": 572,
+   "y": 720,
+   "label": "X0:35"
+  },
+  {
+   "id": "v35",
+   "type": "ref",
+   "x": 556,
+   "y": 756,
+   "rot": 180,
+   "label": "+24V"
+  },
+  {
+   "id": "p119",
+   "type": "pin",
+   "x": 491,
+   "y": 810,
+   "label": "X1:19"
+  },
+  {
+   "id": "s419",
+   "type": "pin",
+   "x": 491,
+   "y": 842,
+   "label": "X02404:19"
+  },
+  {
+   "id": "a50b",
+   "type": "box",
+   "x": 432,
+   "y": 877,
+   "w": 120,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E2.0",
+     "side": "n",
+     "x": 491,
+     "y": 877
+    }
+   ]
+  },
+  {
+   "id": "a52",
+   "type": "box",
+   "x": 1097,
+   "y": 275,
+   "w": 121,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A52",
+   "comment": "/4.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "A2.5",
+     "side": "s",
+     "x": 1158,
+     "y": 315
+    }
+   ]
+  },
+  {
+   "id": "s224",
+   "type": "pin",
+   "x": 1158,
+   "y": 350,
+   "label": "X02402:24"
+  },
+  {
+   "id": "p124",
+   "type": "pin",
+   "x": 1158,
+   "y": 420,
+   "label": "X1:24"
+  },
+  {
+   "id": "opto",
+   "type": "box",
+   "x": 1038,
+   "y": 465,
+   "w": 160,
+   "h": 60,
+   "label": "",
+   "comment": "",
+   "text": "Optokoppler\noptocoupler",
+   "pins": [
+    {
+     "name": "+24V",
+     "side": "n",
+     "x": 1078,
+     "y": 465
+    },
+    {
+     "name": "IN",
+     "side": "n",
+     "x": 1158,
+     "y": 465
+    },
+    {
+     "name": "OUT",
+     "side": "s",
+     "x": 1078,
+     "y": 525
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 1158,
+     "y": 525
+    }
+   ]
+  },
+  {
+   "id": "v24",
+   "type": "ref",
+   "x": 1045,
+   "y": 445,
+   "rot": 180,
+   "label": "+24V"
+  },
+  {
+   "id": "gnd",
+   "type": "ref",
+   "x": 1198,
+   "y": 545,
+   "label": "GND"
+  },
+  {
+   "id": "p017",
+   "type": "pin",
+   "x": 1078,
+   "y": 570,
+   "label": "X0:17"
+  },
+  {
+   "id": "p019",
+   "type": "pin",
+   "x": 1160,
+   "y": 570,
+   "label": "X0:19"
+  },
+  {
+   "id": "y1",
+   "type": "coil_valve",
+   "x": 1080,
+   "y": 866,
+   "label": "-Y1",
+   "comment": ""
+  }
+ ],
+ "outlines": [
+  {
+   "x": 200,
+   "y": 723,
+   "w": 140,
+   "h": 87,
+   "label": "=1FA0.M1-X530 /2.4",
+   "dashed": true
+  },
+  {
+   "x": 461,
+   "y": 723,
+   "w": 143,
+   "h": 85,
+   "label": "=1FA0.M1-X530 /2.4",
+   "dashed": true
+  },
+  {
+   "x": 450,
+   "y": 337,
+   "w": 163,
+   "h": 130,
+   "label": "=1FV2.G1+1FU1-A1",
+   "dashed": true
+  },
+  {
+   "x": 1018,
+   "y": 424,
+   "w": 202,
+   "h": 142,
+   "label": "=1FA0.M1-X502 /4.5",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "p37:1",
+    "b1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "b1:2",
+    "p36:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p37:2",
+    "v37:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "p36:2",
+    "p120:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p120:2",
+    "s420:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s420:2",
+    "a50a:E2.1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1c:NC",
+    "x1_2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1c:NO",
+    "x1_4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1c:C",
+    "x1_1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x1_2:2",
+    "p34:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x1_1:2",
+    "p35:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p35:2",
+    "v35:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "p34:2",
+    "p119:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p119:2",
+    "s419:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s419:2",
+    "a50b:E2.0"
+   ]
+  },
+  {
+   "nodes": [
+    "a52:A2.5",
+    "s224:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s224:2",
+    "p124:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p124:2",
+    "opto:IN"
+   ]
+  },
+  {
+   "nodes": [
+    "opto:+24V",
+    "v24:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "opto:GND",
+    "gnd:1",
+    "p019:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "opto:OUT",
+    "p017:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p017:2",
+    "y1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p019:2",
+    "y1:2"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 1145,
+   "y": 127,
+   "text": "<3>"
+  },
+  {
+   "x": 220,
+   "y": 1032,
+   "text": "<1>"
+  },
+  {
+   "x": 481,
+   "y": 1032,
+   "text": "<2>"
+  },
+  {
+   "x": 1068,
+   "y": 1070,
+   "text": "<100>"
+  },
+  {
+   "x": 1358,
+   "y": 1115,
+   "text": "OP. F5Z 150"
+  },
+  {
+   "x": 1488,
+   "y": 155,
+   "text": "1 Druckschalter Klemmung TANI 125 / pressure switch indexing head clamping TANI 125"
+  },
+  {
+   "x": 1488,
+   "y": 195,
+   "text": "2 Referenzpunkt TANI 125 / reference point TANI 125"
+  },
+  {
+   "x": 1488,
+   "y": 297,
+   "text": "3 Klemmung TANI 125 / clamping TANI 125"
+  }
+ ],
+ "uncertain": [
+  "this sheet is an older issue of =1FV2.M1 Blatt 2 (same as p75 without E3.1 / rev 'E3.1 neu'); +1DU1-X1:4 (open side of A1 changeover) has no outgoing wire",
+  "-X502 drawn as dashed outline with internal optocoupler block; internal wiring simplified to IN/OUT/+24V/GND",
+  "X530 / X02404 pin numbers small but consistent with p75 (X1:20/X02404:20, X1:19/X02404:19)"
+ ]
+}

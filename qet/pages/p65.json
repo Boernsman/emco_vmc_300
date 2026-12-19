@@ -1,0 +1,166 @@
+{
+ "pdf_page": 65,
+ "sheet": {
+  "plant": "=1FN1.E3",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "RUNDUMWARNLEUCHTE",
+  "title_en": "warning light",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "16.12.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Signalquerv. PE2 ab neu 16.12.89 Nelwek"
+  ]
+ },
+ "frame": {
+  "x1": 56,
+  "x8": 1410,
+  "ytop": 75,
+  "ybottom": 1047
+ },
+ "elements": [
+  {
+   "id": "rl3",
+   "type": "ref",
+   "x": 305,
+   "y": 172,
+   "rot": 180,
+   "label": "2L3/=1FH1.E1/1.6"
+  },
+  {
+   "id": "rn",
+   "type": "ref",
+   "x": 305,
+   "y": 190,
+   "rot": 180,
+   "label": "N/=1FH1.E1/1.6"
+  },
+  {
+   "id": "rpe",
+   "type": "ref",
+   "x": 305,
+   "y": 210,
+   "rot": 180,
+   "label": "PE2/=1FH1.E1/1.6"
+  },
+  {
+   "id": "rper",
+   "type": "ref",
+   "x": 555,
+   "y": 210,
+   "label": "PE2/=1FV1.D1/1.2"
+  },
+  {
+   "id": "t4",
+   "type": "terminal",
+   "x": 421,
+   "y": 172,
+   "label": "+1FL1-X2:4"
+  },
+  {
+   "id": "t19",
+   "type": "terminal",
+   "x": 440,
+   "y": 190,
+   "label": "+1FL1-X2:19"
+  },
+  {
+   "id": "k1c",
+   "type": "co",
+   "x": 410,
+   "y": 463,
+   "label": "-K1",
+   "comment": "12/14/11 =1FN1.M1/1.2"
+  },
+  {
+   "id": "h1",
+   "type": "lamp",
+   "x": 408,
+   "y": 830,
+   "label": "+1FU1-H1",
+   "comment": "Rundumwarnleuchte"
+  },
+  {
+   "id": "pe1",
+   "type": "pe",
+   "x": 487,
+   "y": 845,
+   "label": ""
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "rl3:1",
+    "t4:1"
+   ],
+   "name": "2L3"
+  },
+  {
+   "nodes": [
+    "rn:1",
+    "t19:1"
+   ],
+   "name": "N"
+  },
+  {
+   "nodes": [
+    "rpe:1",
+    "pe1:PE",
+    "rper:1"
+   ],
+   "name": "PE"
+  },
+  {
+   "nodes": [
+    "t4:2",
+    "k1c:NO"
+   ]
+  },
+  {
+   "nodes": [
+    "k1c:C",
+    "h1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "h1:2",
+    "t19:2"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 332,
+   "y": 157,
+   "text": "2L3"
+  },
+  {
+   "x": 338,
+   "y": 176,
+   "text": "N"
+  },
+  {
+   "x": 336,
+   "y": 195,
+   "text": "PE"
+  },
+  {
+   "x": 1050,
+   "y": 1020,
+   "text": "<100>"
+  }
+ ],
+ "uncertain": [
+  "N terminal read as +1FL1-X2:19 (could be 18)",
+  "lamp housing wire to PE line (junction at x 480) modelled as a pe element pe1 on the PE net",
+  "left refs page/column '/1.6' hard to read (1.6 or 1.8)",
+  "revision text '1 Signalquerv. PE2 ab neu' barely legible",
+  "legend column 8 has only empty entry 1"
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "pdf_page": 19,
+ "list_page": "10",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FC2.G1",
+   "location": "+1FU1",
+   "bmk": "-B1",
+   "path": "1.3",
+   "part_no": "ZME290336",
+   "description": "Ersatzteil TACHOGENERATOR f. ACHSANTRIEBSMOTOR",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "eingebaut in Achstantriebsmotor^(=1DC2.G1-M1)"
+  },
+  {
+   "plant": "=1FC2.G1",
+   "location": "+1FU1",
+   "bmk": "-B2",
+   "path": "1.5",
+   "part_no": "ZME290335",
+   "description": "Ersatzteil DREHGEBER f. ACHSANTRIEBSMOTOR",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "eingebaut in Achstantriebsmotor^(=1DC2.G1-M1)"
+  },
+  {
+   "plant": "=1FC2.G1",
+   "location": "+1FU1",
+   "bmk": "-M1",
+   "path": "1.2",
+   "part_no": "ZM0910346",
+   "description": "AC-VORSCHUBMOTOR DSF 45M",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC2.M1",
+   "location": "+1FU1",
+   "bmk": "-S1",
+   "path": "1.7",
+   "part_no": "ZEL450070",
+   "description": "GRENZTASTER SL1-A MIT ROLLENSTÖSSEL 1XEPU/IP67",
+   "order_no": "",
+   "manufacturer": "HONEYWELL",
+   "function": ""
+  },
+  {
+   "plant": "=1FC2.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM510103",
+   "description": "3BUS 21-7.5/15-30-001 SERVOEINHEIT Nennstrom 7.5 A",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC2.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM550211",
+   "description": "BEDAS FÜR BUS 21-7.5/15-30-001 DS45M",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC3.G1",
+   "location": "+1FU1",
+   "bmk": "-B1",
+   "path": "1.3",
+   "part_no": "",
+   "description": "eingebaut in Achstantriebsmotor^(=1DC3.G1-M1)",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FC3.G1",
+   "location": "+1FU1",
+   "bmk": "-B2",
+   "path": "1.5",
+   "part_no": "",
+   "description": "eingebaut in Achstantriebsmotor^(=1DC3.G1-M1)",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FC3.G1",
+   "location": "+1FU1",
+   "bmk": "-F1",
+   "path": "1.5",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FC3.G1",
+   "location": "+1FU1",
+   "bmk": "-M1",
+   "path": "1.2",
+   "part_no": "ZM0910347",
+   "description": "AC-VORSCHUBMOTOR DSF 45L",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC3.M1",
+   "location": "+1FU1",
+   "bmk": "-S1",
+   "path": "1.7",
+   "part_no": "ZEL450070",
+   "description": "GRENZTASTER SL1-A MIT ROLLENSTÖSSEL 1XEPU/IP67",
+   "order_no": "",
+   "manufacturer": "HONEYWELL",
+   "function": ""
+  },
+  {
+   "plant": "=1FC3.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM510103",
+   "description": "3BUS 21-7.5/15-30-001 SERVOEINHEIT Nennstrom 7.5 A",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC3.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM550212",
+   "description": "BEDAS FÜR BUS 21-7.5/15-30-001 DS45L",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FD1.M1",
+   "location": "+1FL1",
+   "bmk": "-K1",
+   "path": "1.4",
+   "part_no": "ZER702026",
+   "description": "MINIATURRELAIS 5534 9/24V  PRÜFTASTE 4WECHSLER 250V/5",
+   "order_no": "",
+   "manufacturer": "FINDER",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "Rows whose only text is an 'eingebaut/angebaut in^...' line (printed on the Funktionstext line) keep it in description so the row has one; where a real description exists it goes to function.",
+  "=1FC3.G1 -F1: no part number and no text printed; description left empty.",
+  "=1FD1.M1 -K1: description runs to page edge ('250V/5', probably 5A truncated)."
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "pdf_page": 55,
+ "strip": "=1FA0.M1-X121.1",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=21",
+  "location": "+1FP1",
+  "blatt": "3",
+  "of": "8",
+  "title_de": "STECKERLEISTE Drehgeber Z-Achse",
+  "title_en": "frame connector rotary encoder Z-axis",
+  "date": "07.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "rows": [
+  {
+   "terminal": "PE",
+   "from": "=1FC3.G1+1FU1-X122.2:9",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "Sh"
+  },
+  {
+   "terminal": "1",
+   "from": "=1FC3.G1+1FU1-X122.2:5",
+   "xref": "=1FC3.G1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua1"
+  },
+  {
+   "terminal": "2",
+   "from": "=1FC3.G1+1FU1-X122.2:11",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "0V"
+  },
+  {
+   "terminal": "3",
+   "from": "=1FC3.G1+1FU1-X122.2:1",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua2"
+  },
+  {
+   "terminal": "4",
+   "from": "=1FC3.G1+1FU1-X122.2:3",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua0"
+  },
+  {
+   "terminal": "5",
+   "from": "=1FC3.G1+1FU1-X122.2:2",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "+5V"
+  },
+  {
+   "terminal": "9",
+   "from": "=1FC3.G1+1FU1-X122.2:6",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua1"
+  },
+  {
+   "terminal": "10",
+   "from": "=1FC3.G1+1FU1-X122.2:8",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua2"
+  },
+  {
+   "terminal": "11",
+   "from": "=1FC3.G1+1FU1-X122.2:10",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "0V"
+  },
+  {
+   "terminal": "12",
+   "from": "=1FC3.G1+1FU1-X122.2:4",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua0"
+  },
+  {
+   "terminal": "14",
+   "from": "=1FC3.G1+1FU1-X122.2:12",
+   "xref": "=1FC3.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "+5V"
+  }
+ ],
+ "notes": [
+  "Signal names with overbar (inverted) written with leading '/': /Ua2, /Ua1, /Ua0"
+ ],
+ "uncertain": [
+  "xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
+  "from pin of terminal 9 read ':6' (could be ':8'; 6 is the only unused pin 1-12 besides 7)",
+  "xref device tag in tiny font assumed =1FC3.G1 (same as von); rows 10 and 14 look like '=1FC2.G1' in the scan, possibly a drawing error — not adopted",
+  "von connector read X122.2 while strip is X121.1 (page 53 pairs X111.1 with X112.1)"
+ ]
+}

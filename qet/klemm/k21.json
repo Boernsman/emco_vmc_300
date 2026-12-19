@@ -1,0 +1,33 @@
+{
+  "pdf_page": 21,
+  "strip": "=1FB1.U1-X2",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "11", "of": "21",
+            "title_de": "KLEMMEN-PLAN Signale BUH 2-60/60-34", "title_en": "terminal strip signals BUH 2-60/60-34",
+            "date": "06.04.90", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D",
+            "revisions": ["1 Kl. (nach) 14/16/21/22 geänd 06.04.90 Nelwek 014232"]},
+  "rows": [
+    {"terminal": "10", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "11", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "12", "from": "=1FB1.U1-X1:5", "xref": "=1FB1.U1/2.4", "to": "", "bridge": false, "signal": "nist"},
+    {"terminal": "13", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "14", "from": "", "xref": "=1FB1.U1/2.5", "to": "=1FA0.M1-X530:X0:51", "bridge": false, "signal": "Stillstandsmeldung n=0"},
+    {"terminal": "15", "from": "", "xref": "=1FB1.U1/2.6", "to": "=1FA1.C1-K1:13", "bridge": false, "signal": "Stillstandsmeldung n≠0"},
+    {"terminal": "16", "from": "", "xref": "=1FB1.U1/2.6", "to": "=1FA0.M1-X530:X0:52", "bridge": false, "signal": "Stillstandsmeldung +24V"},
+    {"terminal": "17", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "18", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "19", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "20", "from": "", "xref": "=1FB1.U1/2.7", "to": "", "bridge": false, "signal": "(frei)"},
+    {"terminal": "21", "from": "", "xref": "=1FB1.U1/2.7", "to": "=1FA0.M1-X530:X0:48", "bridge": false, "signal": "Betriebsbereit Bb"},
+    {"terminal": "22", "from": "", "xref": "=1FB1.U1/2.7", "to": "=1FA0.M1-X530:X0:49", "bridge": false, "signal": "Betriebsbereit +24V"},
+    {"terminal": "23", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "24", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""},
+    {"terminal": "25", "from": "", "xref": "", "to": "", "bridge": false, "signal": ""}
+  ],
+  "notes": ["Bemerkung brackets: 'Stillstandsmeldung' heads n=0 / n≠0 / +24V (terminals 14-16); 'Betriebsbereit' heads Bb / +24V (terminals 21-22)"],
+  "uncertain": [
+    "signal column printed ~one row below the table rows (e.g. nist beside 13, Bb beside 22); assigned one row up (nist->12 matches X1:5<->X2:12, contact pairs 14/16 and 21/22 -> +24V)",
+    "xref 14 read /2.5 (could be /2.9); xref 15/16 read /2.6 (could be /2.8)",
+    "revision text '14/16/21/22' — 16 could be 18"
+  ]
+}

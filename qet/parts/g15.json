@@ -1,0 +1,175 @@
+{
+ "pdf_page": 15,
+ "list_page": "6",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S203",
+   "path": "7.3",
+   "part_no": "ZEE010003",
+   "description": "TASTKNOPFKAPPE",
+   "order_no": "628-0253",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S204",
+   "path": "7.3",
+   "part_no": "ZEE010002",
+   "description": "TASTKNOPF WEISS 628-0248 OHNE AUFDRUCK",
+   "order_no": "628-0248",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S204",
+   "path": "7.3",
+   "part_no": "ZEE010001",
+   "description": "EINGABETASTE",
+   "order_no": "M84E-0600",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S204",
+   "path": "7.3",
+   "part_no": "ZEE010003",
+   "description": "TASTKNOPFKAPPE",
+   "order_no": "628-0253",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S205",
+   "path": "7.3",
+   "part_no": "ZEE010002",
+   "description": "TASTKNOPF WEISS 628-0248 OHNE AUFDRUCK",
+   "order_no": "628-0248",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S205",
+   "path": "7.3",
+   "part_no": "ZEE010001",
+   "description": "EINGABETASTE",
+   "order_no": "M84E-0600",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S205",
+   "path": "7.3",
+   "part_no": "ZEE010003",
+   "description": "TASTKNOPFKAPPE",
+   "order_no": "628-0253",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S206",
+   "path": "7.4",
+   "part_no": "ZEE010052",
+   "description": "TASTKNOPF MIT AUFDRUCK (WZW)",
+   "order_no": "6288214",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S206",
+   "path": "7.4",
+   "part_no": "ZEE010002",
+   "description": "TASTKNOPF WEISS 628-0248 OHNE AUFDRUCK",
+   "order_no": "628-0248",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S206",
+   "path": "7.4",
+   "part_no": "ZEE010003",
+   "description": "TASTKNOPFKAPPE",
+   "order_no": "628-0253",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S207",
+   "path": "7.4",
+   "part_no": "ZEE010051",
+   "description": "TASTKNOPF MIT AUFDRUCK (KÜHLMITTEL)",
+   "order_no": "6288218",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S207",
+   "path": "7.4",
+   "part_no": "ZEE010001",
+   "description": "EINGABETASTE",
+   "order_no": "M84E-0600",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S207",
+   "path": "7.4",
+   "part_no": "ZEE010003",
+   "description": "TASTKNOPFKAPPE",
+   "order_no": "628-0253",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S208",
+   "path": "7.5",
+   "part_no": "ZEE010002",
+   "description": "TASTKNOPF WEISS 628-0248 OHNE AUFDRUCK",
+   "order_no": "628-0248",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S208",
+   "path": "7.5",
+   "part_no": "ZEE010001",
+   "description": "EINGABETASTE",
+   "order_no": "M84E-0600",
+   "manufacturer": "CHERRY",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "Header says VMC301."
+ ]
+}

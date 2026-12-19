@@ -1,0 +1,16 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="40" hotspot_x="20" hotspot_y="20">
+<uuid uuid="{90c8c68d-4624-a1d8-ba4d-32b0a4d7affb}"/>
+<names><name lang="en">Indicator lamp</name><name lang="de">Meldeleuchte</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-20" x2="0" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="8" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<ellipse x="-8.0" y="-8.0" width="16" height="16" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-6" y1="-6" x2="6" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-6" y1="6" x2="6" y2="-6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="12" y="-12" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{18ddc994-dd39-cdab-b727-3bd1d0087e72}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="12" y="-3" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3e0edee4-cabe-2bcb-155d-bafcec7886ae}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{88bfaf35-fbd1-a12e-dff9-aeef4b377419}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{fc302b78-e6d8-f9b2-a67c-f0adf05453a6}" name="2" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

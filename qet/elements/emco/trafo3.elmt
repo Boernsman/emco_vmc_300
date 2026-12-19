@@ -1,0 +1,31 @@
+<definition version="0.100.0" type="element" link_type="simple" width="120" height="60" hotspot_x="30" hotspot_y="30">
+<uuid uuid="{4d5a0876-f67f-6d92-a4d0-dc9fc4bc90a2}"/>
+<names><name lang="en">Transformer 3-phase</name><name lang="de">Transformator 3-phasig</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<ellipse x="-11.0" y="-19.0" width="22" height="22" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<ellipse x="-11.0" y="-3.0" width="22" height="22" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="-4" y="-5" text="3" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="-20" y1="-30" x2="-20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-20" y1="-20" x2="-6.666666666666667" y2="-17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="-20" x2="0.0" y2="-17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="-30" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="-20" x2="6.666666666666667" y2="-17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-20" y1="30" x2="-20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-20" y1="20" x2="-6.666666666666667" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="30" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="20" x2="0.0" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="30" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="20" x2="6.666666666666667" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-20" y1="-20" x2="-20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="26" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{30f897c5-11d2-b678-9950-6071a1cd56a2}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="26" y="-15" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{f539b21c-23fd-204e-65c7-4db547b28982}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{066681c6-e4a0-124f-ea1b-cb72fe661f1b}" name="U1" x="-20" y="-30" orientation="n" type="Generic"/>
+<terminal uuid="{74a1f621-77ac-b3a5-baee-9d0031265714}" name="V1" x="0" y="-30" orientation="n" type="Generic"/>
+<terminal uuid="{8dbc3764-7315-04c5-5b64-8aaaca967568}" name="W1" x="20" y="-30" orientation="n" type="Generic"/>
+<terminal uuid="{f63c7f60-abb5-74d5-3fb2-9f91b5bc0eb8}" name="U2" x="-20" y="30" orientation="s" type="Generic"/>
+<terminal uuid="{e9d240fe-3925-d6fc-6333-92b3d2216655}" name="V2" x="0" y="30" orientation="s" type="Generic"/>
+<terminal uuid="{cf2efb21-3937-f333-ea3a-98b96c4228e9}" name="W2" x="20" y="30" orientation="s" type="Generic"/>
+</description>
+</definition>

@@ -1,0 +1,649 @@
+{
+ "pdf_page": 41,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FL1",
+  "blatt": "4",
+  "of": "9",
+  "title_de": "STEUERSPANNUNGSVERSORGUNG CNC AB0 - AB3 (KLU X502,X503)",
+  "title_en": "control voltage supply CNC AB0 - AB3 (KLU X502,X503)",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "02.02.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 A 2.5 neu 18.12.89 Nelwek"
+  ]
+ },
+ "frame": {
+  "x1": 60,
+  "x8": 1418,
+  "ytop": 72,
+  "ybottom": 1043
+ },
+ "elements": [],
+ "outlines": [
+  {
+   "x": 183,
+   "y": 130,
+   "w": 888,
+   "h": 836,
+   "label": "",
+   "dashed": false
+  }
+ ],
+ "nets": [],
+ "texts": [
+  {
+   "x": 183,
+   "y": 150,
+   "text": "Ausgänge"
+  },
+  {
+   "x": 400,
+   "y": 163,
+   "text": "+1FP1"
+  },
+  {
+   "x": 410,
+   "y": 184,
+   "text": "-A52"
+  },
+  {
+   "x": 288,
+   "y": 203,
+   "text": "Funktionserklärung"
+  },
+  {
+   "x": 618,
+   "y": 148,
+   "text": "Blatt"
+  },
+  {
+   "x": 598,
+   "y": 178,
+   "text": "Strompfad"
+  },
+  {
+   "x": 760,
+   "y": 198,
+   "text": "X02402"
+  },
+  {
+   "x": 843,
+   "y": 160,
+   "text": "Klemmleistenumsetzer AB2"
+  },
+  {
+   "x": 920,
+   "y": 198,
+   "text": "-X502"
+  },
+  {
+   "x": 853,
+   "y": 590,
+   "text": "STECKER X0"
+  },
+  {
+   "x": 195,
+   "y": 258,
+   "text": "A0.0"
+  },
+  {
+   "x": 282,
+   "y": 258,
+   "text": "BEDIENFELD LED Hauptantrieb EIN"
+  },
+  {
+   "x": 618,
+   "y": 258,
+   "text": "9.2"
+  },
+  {
+   "x": 766,
+   "y": 258,
+   "text": "PIN 3"
+  },
+  {
+   "x": 195,
+   "y": 277,
+   "text": "A0.1"
+  },
+  {
+   "x": 282,
+   "y": 277,
+   "text": "BEDIENFELD LED Späneförderer   (FREI)"
+  },
+  {
+   "x": 618,
+   "y": 277,
+   "text": "9.3"
+  },
+  {
+   "x": 766,
+   "y": 277,
+   "text": "PIN 4"
+  },
+  {
+   "x": 195,
+   "y": 297,
+   "text": "A0.2"
+  },
+  {
+   "x": 282,
+   "y": 297,
+   "text": "BEDIENFELD LED Kühlmittel"
+  },
+  {
+   "x": 618,
+   "y": 297,
+   "text": "9.3"
+  },
+  {
+   "x": 766,
+   "y": 297,
+   "text": "PIN 5"
+  },
+  {
+   "x": 195,
+   "y": 316,
+   "text": "A0.3"
+  },
+  {
+   "x": 282,
+   "y": 316,
+   "text": "BEDIENFELD LED Einzelstück   (FREI)"
+  },
+  {
+   "x": 618,
+   "y": 316,
+   "text": "9.4"
+  },
+  {
+   "x": 766,
+   "y": 316,
+   "text": "PIN 6"
+  },
+  {
+   "x": 195,
+   "y": 336,
+   "text": "A0.4"
+  },
+  {
+   "x": 282,
+   "y": 336,
+   "text": "BEDIENFELD LED Beladestart   (FREI)"
+  },
+  {
+   "x": 618,
+   "y": 336,
+   "text": "9.4"
+  },
+  {
+   "x": 766,
+   "y": 336,
+   "text": "PIN 7"
+  },
+  {
+   "x": 195,
+   "y": 355,
+   "text": "A0.5"
+  },
+  {
+   "x": 282,
+   "y": 355,
+   "text": "BEDIENFELD   (FREI)"
+  },
+  {
+   "x": 618,
+   "y": 355,
+   "text": "9.5"
+  },
+  {
+   "x": 766,
+   "y": 355,
+   "text": "PIN 8"
+  },
+  {
+   "x": 195,
+   "y": 374,
+   "text": "A0.6"
+  },
+  {
+   "x": 282,
+   "y": 374,
+   "text": "BEDIENFELD   (FREI)"
+  },
+  {
+   "x": 618,
+   "y": 374,
+   "text": "9.6"
+  },
+  {
+   "x": 766,
+   "y": 374,
+   "text": "PIN 9"
+  },
+  {
+   "x": 195,
+   "y": 394,
+   "text": "A0.7"
+  },
+  {
+   "x": 282,
+   "y": 394,
+   "text": "BEDIENFELD   (FREI)"
+  },
+  {
+   "x": 618,
+   "y": 394,
+   "text": "9.6"
+  },
+  {
+   "x": 766,
+   "y": 394,
+   "text": "PIN 10"
+  },
+  {
+   "x": 195,
+   "y": 433,
+   "text": "A1.0"
+  },
+  {
+   "x": 766,
+   "y": 433,
+   "text": "PIN 11"
+  },
+  {
+   "x": 195,
+   "y": 452,
+   "text": "A1.1"
+  },
+  {
+   "x": 766,
+   "y": 452,
+   "text": "PIN 12"
+  },
+  {
+   "x": 195,
+   "y": 471,
+   "text": "A1.2"
+  },
+  {
+   "x": 766,
+   "y": 471,
+   "text": "PIN 13"
+  },
+  {
+   "x": 195,
+   "y": 491,
+   "text": "A1.3"
+  },
+  {
+   "x": 766,
+   "y": 491,
+   "text": "PIN 14"
+  },
+  {
+   "x": 195,
+   "y": 510,
+   "text": "A1.4"
+  },
+  {
+   "x": 766,
+   "y": 510,
+   "text": "PIN 15"
+  },
+  {
+   "x": 195,
+   "y": 530,
+   "text": "A1.5"
+  },
+  {
+   "x": 766,
+   "y": 530,
+   "text": "PIN 16"
+  },
+  {
+   "x": 195,
+   "y": 549,
+   "text": "A1.6"
+  },
+  {
+   "x": 766,
+   "y": 549,
+   "text": "PIN 17"
+  },
+  {
+   "x": 195,
+   "y": 568,
+   "text": "A1.7"
+  },
+  {
+   "x": 766,
+   "y": 568,
+   "text": "PIN 18"
+  },
+  {
+   "x": 195,
+   "y": 607,
+   "text": "A2.0"
+  },
+  {
+   "x": 282,
+   "y": 607,
+   "text": "Stromversorgung Antriebe EIN"
+  },
+  {
+   "x": 618,
+   "y": 607,
+   "text": "=1FA1.M1/1.4"
+  },
+  {
+   "x": 766,
+   "y": 607,
+   "text": "PIN 19"
+  },
+  {
+   "x": 865,
+   "y": 607,
+   "text": "PIN 2"
+  },
+  {
+   "x": 960,
+   "y": 607,
+   "text": "GND PIN 4"
+  },
+  {
+   "x": 195,
+   "y": 627,
+   "text": "A2.1"
+  },
+  {
+   "x": 282,
+   "y": 627,
+   "text": "Leistung Kühlmittelpumpe 1"
+  },
+  {
+   "x": 618,
+   "y": 627,
+   "text": "=1FG0.M1/1.2"
+  },
+  {
+   "x": 766,
+   "y": 627,
+   "text": "PIN 20"
+  },
+  {
+   "x": 865,
+   "y": 627,
+   "text": "PIN 5"
+  },
+  {
+   "x": 960,
+   "y": 627,
+   "text": "GND PIN 7"
+  },
+  {
+   "x": 195,
+   "y": 646,
+   "text": "A2.2"
+  },
+  {
+   "x": 282,
+   "y": 646,
+   "text": "Leistung Schmiermittelpumpe"
+  },
+  {
+   "x": 618,
+   "y": 646,
+   "text": "=1FH1.M1/1.2"
+  },
+  {
+   "x": 766,
+   "y": 646,
+   "text": "PIN 21"
+  },
+  {
+   "x": 865,
+   "y": 646,
+   "text": "PIN 8"
+  },
+  {
+   "x": 960,
+   "y": 646,
+   "text": "GND PIN 10"
+  },
+  {
+   "x": 195,
+   "y": 665,
+   "text": "A2.3"
+  },
+  {
+   "x": 282,
+   "y": 665,
+   "text": "Leistung Kühlmittelpumpe 2"
+  },
+  {
+   "x": 618,
+   "y": 665,
+   "text": "=1FG0.M1/1.4"
+  },
+  {
+   "x": 766,
+   "y": 665,
+   "text": "PIN 22"
+  },
+  {
+   "x": 865,
+   "y": 665,
+   "text": "PIN 11"
+  },
+  {
+   "x": 960,
+   "y": 665,
+   "text": "GND PIN 13"
+  },
+  {
+   "x": 195,
+   "y": 685,
+   "text": "A2.4"
+  },
+  {
+   "x": 282,
+   "y": 685,
+   "text": "Werkzeugwender-Reinigung"
+  },
+  {
+   "x": 618,
+   "y": 685,
+   "text": "=1FD1.M1/1.6"
+  },
+  {
+   "x": 766,
+   "y": 685,
+   "text": "PIN 23"
+  },
+  {
+   "x": 865,
+   "y": 685,
+   "text": "PIN 14"
+  },
+  {
+   "x": 960,
+   "y": 685,
+   "text": "GND PIN 16"
+  },
+  {
+   "x": 195,
+   "y": 704,
+   "text": "A2.5"
+  },
+  {
+   "x": 282,
+   "y": 704,
+   "text": "Teilapp. Klemm. TANI 125/ Start TARM 125"
+  },
+  {
+   "x": 618,
+   "y": 704,
+   "text": "=1FV1.M0/1.6"
+  },
+  {
+   "x": 766,
+   "y": 704,
+   "text": "PIN 24"
+  },
+  {
+   "x": 865,
+   "y": 704,
+   "text": "PIN 17"
+  },
+  {
+   "x": 960,
+   "y": 704,
+   "text": "GND PIN 19"
+  },
+  {
+   "x": 195,
+   "y": 724,
+   "text": "A2.6"
+  },
+  {
+   "x": 282,
+   "y": 724,
+   "text": "Rundumwarnleuchte ein/aus"
+  },
+  {
+   "x": 618,
+   "y": 724,
+   "text": "=1FN1.M1/1.2"
+  },
+  {
+   "x": 766,
+   "y": 724,
+   "text": "PIN 25"
+  },
+  {
+   "x": 865,
+   "y": 724,
+   "text": "PIN 20"
+  },
+  {
+   "x": 960,
+   "y": 724,
+   "text": "GND PIN 22"
+  },
+  {
+   "x": 195,
+   "y": 743,
+   "text": "A2.7"
+  },
+  {
+   "x": 766,
+   "y": 743,
+   "text": "PIN 26"
+  },
+  {
+   "x": 865,
+   "y": 743,
+   "text": "PIN 23"
+  },
+  {
+   "x": 960,
+   "y": 743,
+   "text": "GND PIN 25"
+  },
+  {
+   "x": 195,
+   "y": 782,
+   "text": "A3.0"
+  },
+  {
+   "x": 766,
+   "y": 782,
+   "text": "PIN 27"
+  },
+  {
+   "x": 195,
+   "y": 801,
+   "text": "A3.1"
+  },
+  {
+   "x": 766,
+   "y": 801,
+   "text": "PIN 28"
+  },
+  {
+   "x": 195,
+   "y": 821,
+   "text": "A3.2"
+  },
+  {
+   "x": 766,
+   "y": 821,
+   "text": "PIN 29"
+  },
+  {
+   "x": 195,
+   "y": 840,
+   "text": "A3.3"
+  },
+  {
+   "x": 766,
+   "y": 840,
+   "text": "PIN 30"
+  },
+  {
+   "x": 195,
+   "y": 859,
+   "text": "A3.4"
+  },
+  {
+   "x": 766,
+   "y": 859,
+   "text": "PIN 31"
+  },
+  {
+   "x": 195,
+   "y": 879,
+   "text": "A3.5"
+  },
+  {
+   "x": 766,
+   "y": 879,
+   "text": "PIN 32"
+  },
+  {
+   "x": 195,
+   "y": 898,
+   "text": "A3.6"
+  },
+  {
+   "x": 766,
+   "y": 898,
+   "text": "PIN 33"
+  },
+  {
+   "x": 195,
+   "y": 918,
+   "text": "A3.7"
+  },
+  {
+   "x": 766,
+   "y": 918,
+   "text": "PIN 34"
+  },
+  {
+   "x": 1055,
+   "y": 1017,
+   "text": "<100>"
+  }
+ ],
+ "uncertain": [
+  "sheet is a table only (CNC outputs A0.0-A3.7 of +1FP1-A52 on X02402 pins 3-34, A2.x also via terminal converter -X502 connector X0); no wiring, transcribed as texts",
+  "A2.5 reference read '=1FV1.M0/1.6' (plant suffix M0 vs M8/MB and /1.6 vs /1.8 unclear)",
+  "A0.x Strompfad digits 9.6 vs 9.8 ambiguous (A0.6, A0.7)",
+  "plotter font A drawn like R: '=1FR1' read as =1FA1; column 8 legend empty"
+ ]
+}

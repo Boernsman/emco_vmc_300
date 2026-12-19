@@ -1,0 +1,115 @@
+{
+ "pdf_page": 61,
+ "strip": "=1FA0.M1-X131.2",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=21",
+  "location": "+1FP1",
+  "blatt": "6",
+  "of": "8",
+  "title_de": "STECKERLEISTE Drehgeber Hauptantrieb",
+  "title_en": "frame connector rotary encoder main drive",
+  "date": "07.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "rows": [
+  {
+   "terminal": "PE",
+   "from": "=1FB1.G1+1FU1-X132.2:2",
+   "xref": "=1FB1.M1/1.7",
+   "to": "",
+   "bridge": false,
+   "signal": "Sh"
+  },
+  {
+   "terminal": "1",
+   "from": "=1FB1.G1+1FU1-X132.2:5",
+   "xref": "=1FB1.M1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua1"
+  },
+  {
+   "terminal": "2",
+   "from": "=1FB1.G1+1FU1-X132.2:11",
+   "xref": "=1FB1.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "0V"
+  },
+  {
+   "terminal": "3",
+   "from": "=1FB1.G1+1FU1-X132.2:1",
+   "xref": "=1FB1.M1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua2"
+  },
+  {
+   "terminal": "4",
+   "from": "=1FB1.G1+1FU1-X132.2:3",
+   "xref": "=1FB1.M1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua0"
+  },
+  {
+   "terminal": "5",
+   "from": "=1FB1.G1+1FU1-X132.2:2",
+   "xref": "=1FB1.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "+5V"
+  },
+  {
+   "terminal": "9",
+   "from": "=1FB1.G1+1FU1-X132.2:6",
+   "xref": "=1FB1.M1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua1"
+  },
+  {
+   "terminal": "10",
+   "from": "=1FB1.G1+1FU1-X132.2:8",
+   "xref": "=1FB1.M1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua2"
+  },
+  {
+   "terminal": "11",
+   "from": "=1FB1.G1+1FU1-X132.2:10",
+   "xref": "=1FB1.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "0V"
+  },
+  {
+   "terminal": "12",
+   "from": "=1FB1.G1+1FU1-X132.2:4",
+   "xref": "=1FB1.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua0"
+  },
+  {
+   "terminal": "14",
+   "from": "=1FB1.G1+1FU1-X132.2:12",
+   "xref": "=1FB1.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "+5V"
+  }
+ ],
+ "notes": [
+  "Signal names with leading '/' are printed with an overbar (inverted signal)."
+ ],
+ "uncertain": [
+  "xref digits tiny: path after '/1.' read as 7/5/8 per row, 5 vs 6 vs 8 not reliably distinguishable",
+  "xref plant read =1FB1.M1 (could be =1FB1.G1)",
+  "terminal PE and 5 both read from pin ':2'"
+ ]
+}

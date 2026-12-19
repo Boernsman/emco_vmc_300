@@ -1,0 +1,23 @@
+<definition version="0.100.0" type="element" link_type="simple" width="290" height="140" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{6409df29-7a4c-f75e-5418-c8a922375a39}"/>
+<names><name lang="en">Device p55_a20</name><name lang="de">Gerät p55_a20</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="270" height="120" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="60" y1="120" x2="60" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="118" text="X141.1:1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="140" y1="120" x2="140" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="141" y="118" text="X141.1:14" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="180" y1="120" x2="180" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="181" y="118" text="X141.1:4" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="210" y1="120" x2="210" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="211" y="118" text="X141.1:17" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="12" text="MESZKREISBAUGRUPPE I" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c9e74ede-6423-1704-7960-bf87803affc8}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="132" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b5a64cd8-ebcb-8a82-59d4-afeba26defa3}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{ead88cb0-1725-e7d9-91d1-21e8303db5ed}" name="X141.1:1" x="60" y="130" orientation="s" type="Generic"/>
+<terminal uuid="{d2bb7de8-2f26-22c3-ec19-25d4b84d6ce8}" name="X141.1:14" x="140" y="130" orientation="s" type="Generic"/>
+<terminal uuid="{e99cf772-42e3-856f-bb4c-06c85b8f01d4}" name="X141.1:4" x="180" y="130" orientation="s" type="Generic"/>
+<terminal uuid="{42471480-578c-af76-34df-58b702a131c2}" name="X141.1:17" x="210" y="130" orientation="s" type="Generic"/>
+</description>
+</definition>

@@ -1,0 +1,19 @@
+<definition version="0.100.0" type="element" link_type="simple" width="150" height="100" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{db908e04-8227-dc28-6dbb-1550d9812be1}"/>
+<names><name lang="en">Device p57_x530b</name><name lang="de">Gerät p57_x530b</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="130" height="80" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="30" y1="-10" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="31" y="7" text="X0:63" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="100" y1="-10" x2="100" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="101" y="7" text="X0:64" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="30" y1="80" x2="30" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="31" y="78" text="X1:33" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{6a049470-f516-e0ed-ef7f-549f2c0adaf2}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{bb6cf3e9-f9fb-e325-2e6a-0c837521d995}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{be629407-b6d6-5e04-a5a0-6cd9faa162b2}" name="X0:63" x="30" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{06d067f5-070e-cbb1-2222-c821196d03c6}" name="X0:64" x="100" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{04497264-e627-72d4-7c92-5d3b93ff8375}" name="X1:33" x="30" y="90" orientation="s" type="Generic"/>
+</description>
+</definition>

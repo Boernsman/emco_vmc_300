@@ -1,0 +1,107 @@
+{
+  "pdf_page": 68,
+  "sheet": {
+    "plant": "=1FR1.M1", "location": "+1FL1", "blatt": "1", "of": "2",
+    "title_de": "AUTOMATISCHES SPANNMITTEL", "title_en": "automatic chuck",
+    "kind": "Stromlaufplan / circuit diagram", "date": "11.04.90", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D",
+    "revisions": ["1 Blatt neu (X530) 05.04.90 Nelwek 014252"]
+  },
+  "frame": {"x1": 35, "x8": 1450, "ytop": 97, "ybottom": 1100},
+  "elements": [
+    {"id": "a52a", "type": "box", "x": 295, "y": 297, "w": 120, "h": 42, "label": "=1FA0.M1+1FP1-A52",
+     "comment": "/4.1", "text": "", "pins": [{"name": "A3.2", "side": "s", "x": 357, "y": 339}]},
+    {"id": "s29", "type": "pin", "x": 357, "y": 372, "label": "X02402:29"},
+    {"id": "x502a", "type": "box", "x": 317, "y": 425, "w": 80, "h": 90, "label": "=1FA0.M1-X502",
+     "comment": "/4.5", "text": "", "dashed": true, "pins": [
+       {"name": "X1:29", "side": "n", "x": 357, "y": 425}, {"name": "X2:6", "side": "s", "x": 357, "y": 515}]},
+    {"id": "x503a", "type": "box", "x": 217, "y": 565, "w": 200, "h": 145, "label": "=1FA0.M1-X503",
+     "comment": "/4.6?", "text": "amplifier + LED\n+24V / GND", "dashed": true, "pins": [
+       {"name": "X1:29", "side": "n", "x": 357, "y": 565},
+       {"name": "X0:8", "side": "s", "x": 278, "y": 710},
+       {"name": "X0:10", "side": "s", "x": 357, "y": 710}]},
+    {"id": "y1p1", "type": "pin", "x": 278, "y": 945, "label": "-Y1:1"},
+    {"id": "y1", "type": "coil_valve", "x": 278, "y": 990, "label": "+1FU1-Y1", "comment": ""},
+    {"id": "y1p2", "type": "pin", "x": 278, "y": 1032, "rot": 180, "label": "-Y1:2"},
+
+    {"id": "a52b", "type": "box", "x": 617, "y": 295, "w": 123, "h": 42, "label": "=1FA0.M1+1FP1-A52",
+     "comment": "/4.1", "text": "", "pins": [{"name": "A3.1", "side": "s", "x": 680, "y": 337}]},
+    {"id": "s28", "type": "pin", "x": 680, "y": 372, "label": "X02402:28"},
+    {"id": "x502b", "type": "box", "x": 640, "y": 425, "w": 80, "h": 90, "label": "=1FA0.M1-X502",
+     "comment": "/4.5", "text": "", "dashed": true, "pins": [
+       {"name": "X1:28", "side": "n", "x": 680, "y": 425}, {"name": "X2:7", "side": "s", "x": 680, "y": 515}]},
+    {"id": "x503b", "type": "box", "x": 540, "y": 565, "w": 200, "h": 145, "label": "=1FA0.M1-X503",
+     "comment": "/4.6?", "text": "amplifier + LED\n+24V / GND", "dashed": true, "pins": [
+       {"name": "X1:28", "side": "n", "x": 680, "y": 565},
+       {"name": "X0:5", "side": "s", "x": 598, "y": 710},
+       {"name": "X0:7", "side": "s", "x": 680, "y": 710}]},
+    {"id": "y2p1", "type": "pin", "x": 598, "y": 945, "label": "-Y2:1"},
+    {"id": "y2", "type": "coil_valve", "x": 598, "y": 990, "label": "+1FU1-Y2", "comment": ""},
+    {"id": "y2p2", "type": "pin", "x": 598, "y": 1032, "rot": 180, "label": "-Y2:2"},
+
+    {"id": "b1", "type": "ps_no", "x": 940, "y": 378, "label": "+1FU1-B1", "comment": ""},
+    {"id": "x530a", "type": "box", "x": 915, "y": 722, "w": 140, "h": 85, "label": "=1FA0.M1-X530.",
+     "comment": "/2.4", "text": "+24V", "dashed": true, "pins": [
+       {"name": "X0:30", "side": "n", "x": 943, "y": 722}, {"name": "X0:31", "side": "n", "x": 1025, "y": 722},
+       {"name": "X1:17", "side": "s", "x": 943, "y": 807}]},
+    {"id": "e17", "type": "pin", "x": 943, "y": 845, "label": "X02404:17"},
+    {"id": "a50a", "type": "box", "x": 882, "y": 877, "w": 120, "h": 40, "label": "=1FA0.M1+1FP1-A50",
+     "comment": "/2.1", "text": "", "pins": [{"name": "E1.6", "side": "n", "x": 943, "y": 877}]},
+
+    {"id": "b2", "type": "ps_no", "x": 1225, "y": 378, "label": "+1FU1-B2", "comment": ""},
+    {"id": "x530b", "type": "box", "x": 1197, "y": 722, "w": 140, "h": 85, "label": "=1FA0.M1-X530.",
+     "comment": "/2.4", "text": "+24V", "dashed": true, "pins": [
+       {"name": "X0:28", "side": "n", "x": 1225, "y": 722}, {"name": "X0:29", "side": "n", "x": 1307, "y": 722},
+       {"name": "X1:16", "side": "s", "x": 1225, "y": 807}]},
+    {"id": "e16", "type": "pin", "x": 1225, "y": 845, "label": "X02404:16"},
+    {"id": "a50b", "type": "box", "x": 1165, "y": 877, "w": 120, "h": 40, "label": "=1FA0.M1+1FP1-A50",
+     "comment": "/2.1", "text": "", "pins": [{"name": "E1.5", "side": "n", "x": 1225, "y": 877}]}
+  ],
+  "outlines": [],
+  "nets": [
+    {"nodes": ["a52a:A3.2", "s29:1"]},
+    {"nodes": ["s29:2", "x502a:X1:29"]},
+    {"nodes": ["x502a:X2:6", "x503a:X1:29"]},
+    {"nodes": ["x503a:X0:8", "y1p1:1"]},
+    {"nodes": ["y1p1:2", "y1:1"]},
+    {"nodes": ["y1:2", "y1p2:1"]},
+    {"nodes": ["y1p2:2", "x503a:X0:10"], "name": "GND"},
+
+    {"nodes": ["a52b:A3.1", "s28:1"]},
+    {"nodes": ["s28:2", "x502b:X1:28"]},
+    {"nodes": ["x502b:X2:7", "x503b:X1:28"]},
+    {"nodes": ["x503b:X0:5", "y2p1:1"]},
+    {"nodes": ["y2p1:2", "y2:1"]},
+    {"nodes": ["y2:2", "y2p2:1"]},
+    {"nodes": ["y2p2:2", "x503b:X0:7"], "name": "GND"},
+
+    {"nodes": ["x530a:X0:31", "b1:1"], "name": "+24V"},
+    {"nodes": ["b1:2", "x530a:X0:30"]},
+    {"nodes": ["x530a:X1:17", "e17:1"]},
+    {"nodes": ["e17:2", "a50a:E1.6"]},
+
+    {"nodes": ["x530b:X0:29", "b2:1"], "name": "+24V"},
+    {"nodes": ["b2:2", "x530b:X0:28"]},
+    {"nodes": ["x530b:X1:16", "e16:1"]},
+    {"nodes": ["e16:2", "a50b:E1.5"]}
+  ],
+  "texts": [
+    {"x": 345, "y": 150, "text": "<1>"},
+    {"x": 668, "y": 150, "text": "<2>"},
+    {"x": 932, "y": 188, "text": "<3>"},
+    {"x": 1217, "y": 188, "text": "<4>"},
+    {"x": 1068, "y": 1072, "text": "<100>"},
+    {"x": 1340, "y": 1118, "text": "OP. F5Z 170"},
+    {"x": 1497, "y": 158, "text": "1 Magnetventil Spannmittel auf / solenoid valve chuck open"},
+    {"x": 1497, "y": 198, "text": "2 Magnetventil Spannmittel zu / solenoid valve chuck close"},
+    {"x": 1497, "y": 278, "text": "3 Druckschalter Spannmittel Zange / pressure switch collet"},
+    {"x": 1497, "y": 338, "text": "4 Druckschalter Spannmittel Futter / pressure switch chuck"}
+  ],
+  "uncertain": [
+    "X503 cross reference read /4.6 (glyph could be /4.8)",
+    "X503 output pin of path 1 read X0:8 (could be X0:6); return pins X0:10 / X0:7 carry GND back from the valve",
+    "Valve plug contacts 1/2 labelled -Y1:1/-Y1:2 (only '1','2' printed)",
+    "A50 input of B1 read E1.6 (6 vs 8 glyph ambiguity)",
+    "Internal X503 circuit (amplifier from +24V, LED to GND) simplified into the box"
+  ]
+}

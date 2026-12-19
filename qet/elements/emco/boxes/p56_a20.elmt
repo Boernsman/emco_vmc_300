@@ -1,0 +1,44 @@
+<definition version="0.100.0" type="element" link_type="simple" width="290" height="100" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{7ecbe947-c286-823d-0ddd-4ecfe26f6e1c}"/>
+<names><name lang="en">Device p56_a20</name><name lang="de">Gerät p56_a20</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="270" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="7" text="1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="50" y1="-10" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="7" text="9" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="70" y1="-10" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="71" y="7" text="10" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="90" y1="-10" x2="90" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="91" y="7" text="3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="110" y1="-10" x2="110" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="111" y="7" text="4" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="131" y="7" text="12" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="150" y1="-10" x2="150" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="151" y="7" text="5" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="170" y1="-10" x2="170" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="171" y="7" text="14" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="190" y1="-10" x2="190" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="191" y="7" text="2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="210" y1="-10" x2="210" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="211" y="7" text="11" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="230" y1="-10" x2="230" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="231" y="7" text="PE" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="MESZKREISBAUGRUPPE I" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b37fa126-baf7-ddff-3c51-9c0b36d3396f}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{4f90c014-c8ac-cc19-4dce-b0ade3de5f32}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{96e8da8e-5bef-be56-7665-2d57d65d7603}" name="1" x="40" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{3263f19f-5186-c587-c763-eb833f3bfed2}" name="9" x="50" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{d7ad1c2e-d8ae-b1c1-5a41-3f4827a0fb35}" name="10" x="70" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{7062c7a2-d55b-799d-1b5a-b851cac13a82}" name="3" x="90" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{d983cb64-c57b-fdc2-e891-9f9dd2cbca39}" name="4" x="110" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{17546efd-2337-6d50-1c4b-1825b71b0034}" name="12" x="130" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{f3e69b43-eb09-532c-63d9-b803bd5f655c}" name="5" x="150" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{85a357bc-15f8-603e-bcb7-46efa177c201}" name="14" x="170" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{d6f52b43-f698-4a62-1eab-04293b636857}" name="2" x="190" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{ae35c929-26f4-70bf-30ce-c600af150fed}" name="11" x="210" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{def6dbe5-7697-0bca-bfb5-006ff34a0a07}" name="PE" x="230" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

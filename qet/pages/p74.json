@@ -1,0 +1,769 @@
+{
+ "pdf_page": 74,
+ "sheet": {
+  "plant": "=1FV2.M1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "2",
+  "title_de": "TEILAPPARAT STEUERUNG WALTER TANI 125",
+  "title_en": "indexing head WALTER TANI 125",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Blatt neu 18.12.89 Nelwek",
+   "2 X511/X512 entf. X530 neu 05.04.90 Nelwek 014232"
+  ]
+ },
+ "frame": {
+  "x1": 22,
+  "x8": 1436,
+  "ytop": 72,
+  "ybottom": 1073
+ },
+ "elements": [
+  {
+   "id": "a21",
+   "type": "box",
+   "x": 298,
+   "y": 213,
+   "w": 282,
+   "h": 125,
+   "label": "=1FA0.M1+1FP1-A21",
+   "comment": "",
+   "text": "MESZKREISBAUGRUPPE II",
+   "pins": [
+    {
+     "name": "X141.2:21",
+     "side": "s",
+     "x": 356,
+     "y": 338
+    },
+    {
+     "name": "X141.2:8",
+     "side": "s",
+     "x": 434,
+     "y": 338
+    },
+    {
+     "name": "X141.2:10",
+     "side": "s",
+     "x": 473,
+     "y": 338
+    },
+    {
+     "name": "X141.2:5",
+     "side": "s",
+     "x": 515,
+     "y": 338
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "type": "pin",
+   "x": 356,
+   "y": 345,
+   "label": "=1FA0.M1+1FP1-X141.2:21",
+   "comment": "rt"
+  },
+  {
+   "id": "p8",
+   "type": "pin",
+   "x": 434,
+   "y": 345,
+   "label": "=1FA0.M1+1FP1-X141.2:8?",
+   "comment": "bl"
+  },
+  {
+   "id": "p10",
+   "type": "pin",
+   "x": 473,
+   "y": 345,
+   "label": "=1FA0.M1+1FP1-X141.2:10?",
+   "comment": "rs"
+  },
+  {
+   "id": "p5",
+   "type": "pin",
+   "x": 515,
+   "y": 345,
+   "label": "=1FA0.M1+1FP1-X141.2:5?",
+   "comment": "gr"
+  },
+  {
+   "id": "t4",
+   "type": "terminal",
+   "x": 132,
+   "y": 512,
+   "rot": 90,
+   "label": "+1FL1-X11:4",
+   "comment": "RFG +24V"
+  },
+  {
+   "id": "rrfg",
+   "type": "ref",
+   "x": 132,
+   "y": 470,
+   "rot": 270,
+   "label": "RFG/=1FC3.M1/L1"
+  },
+  {
+   "id": "a1a",
+   "type": "box",
+   "x": 290,
+   "y": 676,
+   "w": 292,
+   "h": 119,
+   "label": "=1FV2.U1-A1",
+   "comment": "",
+   "text": "BUS 21-7.5/15-30-001\nDrehzahlsollwert (RFG, +, -)",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X8:5",
+     "side": "n",
+     "x": 434,
+     "y": 676
+    },
+    {
+     "name": "X8:3",
+     "side": "n",
+     "x": 473,
+     "y": 676
+    },
+    {
+     "name": "X8:2",
+     "side": "n",
+     "x": 515,
+     "y": 676
+    }
+   ]
+  },
+  {
+   "id": "t28",
+   "type": "terminal",
+   "x": 434,
+   "y": 502,
+   "label": "+1FL1-X11:28?",
+   "comment": "gn"
+  },
+  {
+   "id": "t27",
+   "type": "terminal",
+   "x": 473,
+   "y": 502,
+   "label": "+1FL1-X11:27?",
+   "comment": "ws"
+  },
+  {
+   "id": "t26",
+   "type": "terminal",
+   "x": 515,
+   "y": 502,
+   "label": "+1FL1-X11:26?",
+   "comment": "br"
+  },
+  {
+   "id": "rsh0",
+   "type": "ref",
+   "x": 300,
+   "y": 442,
+   "rot": 180,
+   "label": "Sh0/=1FB1.M1/2.3"
+  },
+  {
+   "id": "rsh1",
+   "type": "ref",
+   "x": 300,
+   "y": 472,
+   "rot": 180,
+   "label": "Sh1/=1FB1.M1/2.3"
+  },
+  {
+   "id": "shu",
+   "type": "ref",
+   "x": 330,
+   "y": 447,
+   "label": "shield X141.2 cable"
+  },
+  {
+   "id": "shl",
+   "type": "ref",
+   "x": 405,
+   "y": 535,
+   "label": "shield"
+  },
+  {
+   "id": "a1b",
+   "type": "box",
+   "x": 802,
+   "y": 190,
+   "w": 571,
+   "h": 172,
+   "label": "=1FV2.U1-A1",
+   "comment": "",
+   "text": "BUS 21-7.5/15-30-001",
+   "symbol": "drive",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X9:1.1",
+     "side": "n",
+     "x": 886,
+     "y": 190
+    },
+    {
+     "name": "X9:1.2",
+     "side": "n",
+     "x": 1132,
+     "y": 190
+    },
+    {
+     "name": "X9:2.1",
+     "side": "n",
+     "x": 907,
+     "y": 190
+    },
+    {
+     "name": "X9:2.2",
+     "side": "n",
+     "x": 1152,
+     "y": 190
+    },
+    {
+     "name": "X9:3.1",
+     "side": "n",
+     "x": 928,
+     "y": 190
+    },
+    {
+     "name": "X9:3.2",
+     "side": "n",
+     "x": 1172,
+     "y": 190
+    },
+    {
+     "name": "X9:4.1",
+     "side": "n",
+     "x": 949,
+     "y": 190
+    },
+    {
+     "name": "X9:4.2",
+     "side": "n",
+     "x": 1192,
+     "y": 190
+    },
+    {
+     "name": "X9:5.1",
+     "side": "n",
+     "x": 969,
+     "y": 190
+    },
+    {
+     "name": "X9:5.2",
+     "side": "n",
+     "x": 1212,
+     "y": 190
+    },
+    {
+     "name": "X9:6.1",
+     "side": "n",
+     "x": 989,
+     "y": 190
+    },
+    {
+     "name": "X9:6.2",
+     "side": "n",
+     "x": 1232,
+     "y": 190
+    },
+    {
+     "name": "X9:7.1",
+     "side": "n",
+     "x": 1010,
+     "y": 190
+    },
+    {
+     "name": "X9:7.2",
+     "side": "n",
+     "x": 1252,
+     "y": 190
+    },
+    {
+     "name": "X9:8.1",
+     "side": "n",
+     "x": 1030,
+     "y": 190
+    },
+    {
+     "name": "X9:8.2",
+     "side": "n",
+     "x": 1272,
+     "y": 190
+    },
+    {
+     "name": "X9:9.1",
+     "side": "n",
+     "x": 1051,
+     "y": 190
+    },
+    {
+     "name": "X9:9.2",
+     "side": "n",
+     "x": 1292,
+     "y": 190
+    },
+    {
+     "name": "X9:10.1",
+     "side": "n",
+     "x": 1071,
+     "y": 190
+    },
+    {
+     "name": "X9:10.2",
+     "side": "n",
+     "x": 1312,
+     "y": 190
+    },
+    {
+     "name": "X8:9",
+     "side": "s",
+     "x": 920,
+     "y": 362
+    },
+    {
+     "name": "X8:10",
+     "side": "s",
+     "x": 1002,
+     "y": 362
+    }
+   ]
+  },
+  {
+   "id": "bus1",
+   "type": "ref",
+   "x": 886,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus2",
+   "type": "ref",
+   "x": 907,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus3",
+   "type": "ref",
+   "x": 928,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus4",
+   "type": "ref",
+   "x": 949,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus5",
+   "type": "ref",
+   "x": 969,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus6",
+   "type": "ref",
+   "x": 989,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus7",
+   "type": "ref",
+   "x": 1010,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus8",
+   "type": "ref",
+   "x": 1030,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus9",
+   "type": "ref",
+   "x": 1051,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bus10",
+   "type": "ref",
+   "x": 1071,
+   "y": 160,
+   "rot": 270,
+   "label": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "id": "bb",
+   "type": "no",
+   "x": 961,
+   "y": 345,
+   "rot": 90,
+   "label": "",
+   "comment": "Betriebsbereit"
+  },
+  {
+   "id": "p38",
+   "type": "pin",
+   "x": 920,
+   "y": 720,
+   "label": "X0:38"
+  },
+  {
+   "id": "p39",
+   "type": "pin",
+   "x": 1002,
+   "y": 720,
+   "label": "X0:39"
+  },
+  {
+   "id": "v24",
+   "type": "ref",
+   "x": 985,
+   "y": 765,
+   "rot": 180,
+   "label": "+24V"
+  },
+  {
+   "id": "p121",
+   "type": "pin",
+   "x": 920,
+   "y": 820,
+   "label": "X1:21"
+  },
+  {
+   "id": "s421",
+   "type": "pin",
+   "x": 920,
+   "y": 848,
+   "label": "X02404:21"
+  },
+  {
+   "id": "a50",
+   "type": "box",
+   "x": 872,
+   "y": 884,
+   "w": 96,
+   "h": 38,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E2.2",
+     "side": "n",
+     "x": 920,
+     "y": 884
+    }
+   ]
+  }
+ ],
+ "outlines": [
+  {
+   "x": 300,
+   "y": 437,
+   "w": 280,
+   "h": 20,
+   "label": "",
+   "dashed": true
+  },
+  {
+   "x": 405,
+   "y": 525,
+   "w": 130,
+   "h": 20,
+   "label": "",
+   "dashed": true
+  },
+  {
+   "x": 886,
+   "y": 731,
+   "w": 144,
+   "h": 87,
+   "label": "=1FA0.M1-X530 /2.4",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "a21:X141.2:21",
+    "p21:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a21:X141.2:8",
+    "p8:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a21:X141.2:10",
+    "p10:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a21:X141.2:5",
+    "p5:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p21:2",
+    "t4:1"
+   ],
+   "name": "RFG +24V"
+  },
+  {
+   "nodes": [
+    "t4:2",
+    "rrfg:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p8:2",
+    "t28:1"
+   ]
+  },
+  {
+   "nodes": [
+    "t28:2",
+    "a1a:X8:5"
+   ]
+  },
+  {
+   "nodes": [
+    "p10:2",
+    "t27:1"
+   ]
+  },
+  {
+   "nodes": [
+    "t27:2",
+    "a1a:X8:3"
+   ]
+  },
+  {
+   "nodes": [
+    "p5:2",
+    "t26:1"
+   ]
+  },
+  {
+   "nodes": [
+    "t26:2",
+    "a1a:X8:2"
+   ]
+  },
+  {
+   "nodes": [
+    "rsh0:1",
+    "shu:1"
+   ],
+   "name": "Sh"
+  },
+  {
+   "nodes": [
+    "rsh1:1",
+    "shl:1"
+   ],
+   "name": "Sh"
+  },
+  {
+   "nodes": [
+    "bus1:1",
+    "a1b:X9:1.1",
+    "a1b:X9:1.2"
+   ],
+   "name": "M"
+  },
+  {
+   "nodes": [
+    "bus2:1",
+    "a1b:X9:2.1",
+    "a1b:X9:2.2"
+   ],
+   "name": "-15V"
+  },
+  {
+   "nodes": [
+    "bus3:1",
+    "a1b:X9:3.1",
+    "a1b:X9:3.2"
+   ],
+   "name": "-15V"
+  },
+  {
+   "nodes": [
+    "bus4:1",
+    "a1b:X9:4.1",
+    "a1b:X9:4.2"
+   ],
+   "name": "+15V"
+  },
+  {
+   "nodes": [
+    "bus5:1",
+    "a1b:X9:5.1",
+    "a1b:X9:5.2"
+   ],
+   "name": "+15V"
+  },
+  {
+   "nodes": [
+    "bus6:1",
+    "a1b:X9:6.1",
+    "a1b:X9:6.2"
+   ],
+   "name": "+10V"
+  },
+  {
+   "nodes": [
+    "bus7:1",
+    "a1b:X9:7.1",
+    "a1b:X9:7.2"
+   ],
+   "name": "-10V"
+  },
+  {
+   "nodes": [
+    "bus8:1",
+    "a1b:X9:8.1",
+    "a1b:X9:8.2"
+   ],
+   "name": "IF"
+  },
+  {
+   "nodes": [
+    "bus9:1",
+    "a1b:X9:9.1",
+    "a1b:X9:9.2"
+   ],
+   "name": "Bb"
+  },
+  {
+   "nodes": [
+    "bus10:1",
+    "a1b:X9:10.1",
+    "a1b:X9:10.2"
+   ],
+   "name": "F1"
+  },
+  {
+   "nodes": [
+    "a1b:X8:9",
+    "bb:2"
+   ]
+  },
+  {
+   "nodes": [
+    "bb:1",
+    "a1b:X8:10"
+   ]
+  },
+  {
+   "nodes": [
+    "a1b:X8:9",
+    "p38:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p38:2",
+    "p121:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p121:2",
+    "s421:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s421:2",
+    "a50:E2.2"
+   ]
+  },
+  {
+   "nodes": [
+    "a1b:X8:10",
+    "p39:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p39:2",
+    "v24:1"
+   ],
+   "name": "+24V"
+  }
+ ],
+ "texts": [
+  {
+   "x": 900,
+   "y": 1035,
+   "text": "<1>"
+  },
+  {
+   "x": 1040,
+   "y": 1060,
+   "text": "<100>"
+  },
+  {
+   "x": 920,
+   "y": 115,
+   "text": "BUS/=1FC3.M1/1.7"
+  },
+  {
+   "x": 1330,
+   "y": 1113,
+   "text": "OP. F5Z 150"
+  },
+  {
+   "x": 1485,
+   "y": 163,
+   "text": "1 Ready Bb Teilapparat / indexing head ready Bb"
+  }
+ ],
+ "uncertain": [
+  "-X141.2 pin numbers of bl/rs/gr wires read as 8, 10, 5 (poorly legible); 21 is clear",
+  "terminals 28/27/26 carry no strip name; assumed +1FL1-X11 like terminal 4",
+  "upper shield ref read 'Sh0/=1FB1.M1/2.3' (may be Sh1); upper shield shown dashed from the ref, its connection unclear",
+  "X9 bus: each n.1 pin internally bridged to n.2; the .1 pins fed from BUS/=1FC3.M1/1.7 - modelled with one ref per pin",
+  "-X530 +24V printed like '+21V', taken as +24V",
+  "two drawings of the same drive =1FV2.U1-A1 kept as separate boxes (a1a, a1b)"
+ ]
+}

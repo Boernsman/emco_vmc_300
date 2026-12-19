@@ -1,0 +1,439 @@
+{
+ "pdf_page": 72,
+ "sheet": {
+  "plant": "=1FV1.M1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "TEILAPPARAT STEUERUNG TARM 125",
+  "title_en": "control indexing head TARM 125",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Blatt neu 18.12.89 Nelwek",
+   "2 Belegung Stecker +1DU1-X1 22.02.90 Nelwek",
+   "3 1FV2.M1-B1 war Schließer 05.04.90 Nelwek",
+   "4 X511/X512 entf. X530 neu 05.04.90 Nelwek 014232"
+  ]
+ },
+ "frame": {
+  "x1": 22,
+  "x8": 1437,
+  "ytop": 95,
+  "ybottom": 1097
+ },
+ "elements": [
+  {
+   "id": "k1c",
+   "type": "co",
+   "x": 495,
+   "y": 252,
+   "label": "-K1",
+   "comment": "/6"
+  },
+  {
+   "id": "a1",
+   "type": "box",
+   "x": 424,
+   "y": 332,
+   "w": 202,
+   "h": 132,
+   "label": "=1FV1.D1+1FU1-A1",
+   "comment": "",
+   "text": "",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X31:1",
+     "side": "n",
+     "x": 444,
+     "y": 332
+    },
+    {
+     "name": "X31:2",
+     "side": "n",
+     "x": 485,
+     "y": 332
+    },
+    {
+     "name": "X31:3",
+     "side": "n",
+     "x": 525,
+     "y": 332
+    },
+    {
+     "name": "X31:4",
+     "side": "n",
+     "x": 565,
+     "y": 332
+    },
+    {
+     "name": "X32:4",
+     "side": "s",
+     "x": 444,
+     "y": 464
+    },
+    {
+     "name": "X32:1",
+     "side": "s",
+     "x": 485,
+     "y": 464
+    },
+    {
+     "name": "X32:2",
+     "side": "s",
+     "x": 565,
+     "y": 464
+    },
+    {
+     "name": "X32:3",
+     "side": "s",
+     "x": 606,
+     "y": 464
+    }
+   ]
+  },
+  {
+   "id": "p34",
+   "type": "pin",
+   "x": 485,
+   "y": 720,
+   "label": "X0:34"
+  },
+  {
+   "id": "p35",
+   "type": "pin",
+   "x": 564,
+   "y": 720,
+   "label": "X0:35"
+  },
+  {
+   "id": "v24a",
+   "type": "ref",
+   "x": 548,
+   "y": 754,
+   "rot": 180,
+   "label": "+24V"
+  },
+  {
+   "id": "p110",
+   "type": "pin",
+   "x": 485,
+   "y": 806,
+   "label": "X1:19"
+  },
+  {
+   "id": "s419",
+   "type": "pin",
+   "x": 485,
+   "y": 836,
+   "label": "X02404:19"
+  },
+  {
+   "id": "a50",
+   "type": "box",
+   "x": 420,
+   "y": 872,
+   "w": 123,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "",
+   "text": "",
+   "pins": [
+    {
+     "name": "E2.0",
+     "side": "n",
+     "x": 485,
+     "y": 872
+    }
+   ]
+  },
+  {
+   "id": "a52",
+   "type": "box",
+   "x": 1092,
+   "y": 275,
+   "w": 123,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A52",
+   "comment": "",
+   "text": "",
+   "pins": [
+    {
+     "name": "A2.5",
+     "side": "s",
+     "x": 1152,
+     "y": 315
+    }
+   ]
+  },
+  {
+   "id": "s224",
+   "type": "pin",
+   "x": 1152,
+   "y": 350,
+   "label": "X02402:24"
+  },
+  {
+   "id": "p124",
+   "type": "pin",
+   "x": 1152,
+   "y": 420,
+   "label": "X1:24"
+  },
+  {
+   "id": "opto",
+   "type": "box",
+   "x": 1031,
+   "y": 466,
+   "w": 163,
+   "h": 62,
+   "label": "",
+   "comment": "",
+   "text": "Optokoppler\noptocoupler",
+   "pins": [
+    {
+     "name": "+24V",
+     "side": "n",
+     "x": 1072,
+     "y": 466
+    },
+    {
+     "name": "IN",
+     "side": "n",
+     "x": 1152,
+     "y": 466
+    },
+    {
+     "name": "OUT",
+     "side": "s",
+     "x": 1072,
+     "y": 528
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 1152,
+     "y": 528
+    }
+   ]
+  },
+  {
+   "id": "v24b",
+   "type": "ref",
+   "x": 1040,
+   "y": 445,
+   "rot": 180,
+   "label": "+24V"
+  },
+  {
+   "id": "gnd1",
+   "type": "ref",
+   "x": 1190,
+   "y": 548,
+   "label": "GND"
+  },
+  {
+   "id": "p017",
+   "type": "pin",
+   "x": 1072,
+   "y": 572,
+   "label": "X0:17"
+  },
+  {
+   "id": "p019",
+   "type": "pin",
+   "x": 1152,
+   "y": 572,
+   "label": "X0:19"
+  },
+  {
+   "id": "k1",
+   "type": "coil",
+   "x": 1068,
+   "y": 866,
+   "label": "-K1",
+   "comment": ""
+  }
+ ],
+ "outlines": [
+  {
+   "x": 451,
+   "y": 721,
+   "w": 145,
+   "h": 84,
+   "label": "=1FA0.M1-X530",
+   "dashed": true
+  },
+  {
+   "x": 1012,
+   "y": 424,
+   "w": 202,
+   "h": 144,
+   "label": "=1FA0.M1-X502",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "k1c:C",
+    "a1:X31:2"
+   ]
+  },
+  {
+   "nodes": [
+    "k1c:NO",
+    "a1:X31:3"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X32:1",
+    "p34:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p34:2",
+    "p110:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p110:2",
+    "s419:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s419:2",
+    "a50:E2.0"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X32:2",
+    "p35:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p35:2",
+    "v24a:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "a52:A2.5",
+    "s224:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s224:2",
+    "p124:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p124:2",
+    "opto:IN"
+   ]
+  },
+  {
+   "nodes": [
+    "opto:+24V",
+    "v24b:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "opto:GND",
+    "gnd1:1",
+    "p019:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "opto:OUT",
+    "p017:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p017:2",
+    "k1:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "p019:2",
+    "k1:A2"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 1140,
+   "y": 128,
+   "text": "<2>"
+  },
+  {
+   "x": 468,
+   "y": 1027,
+   "text": "<1>"
+  },
+  {
+   "x": 455,
+   "y": 427,
+   "text": "(2)"
+  },
+  {
+   "x": 1050,
+   "y": 1073,
+   "text": "<100>"
+  },
+  {
+   "x": 1035,
+   "y": 932,
+   "text": "14/11 .3"
+  },
+  {
+   "x": 1035,
+   "y": 975,
+   "text": "24/21"
+  },
+  {
+   "x": 1035,
+   "y": 1025,
+   "text": "34/31"
+  },
+  {
+   "x": 1330,
+   "y": 1135,
+   "text": "OP. F5Z 160"
+  },
+  {
+   "x": 1487,
+   "y": 163,
+   "text": "1 Teilapparat fertig TARM 125 / indexing head ready TARM 125"
+  },
+  {
+   "x": 1487,
+   "y": 202,
+   "text": "2 Teilapparat Start TARM 125 / indexing head start TARM 125"
+  }
+ ],
+ "uncertain": [
+  "-X530 lower pin X1:19 / plug X02404:19 poorly legible here; confirmed by sheet p75 (same E2.0 / X0:34 path)",
+  "'(2)' inside -A1 outline: meaning unclear",
+  "-X502 drawn as dashed outline with internal optocoupler block (amplifier + LED); internal wiring simplified to IN/OUT/+24V/GND",
+  "K1 NC contact 12 unconnected"
+ ]
+}

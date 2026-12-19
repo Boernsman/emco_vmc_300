@@ -1,0 +1,19 @@
+{
+  "pdf_page": 17,
+  "strip": "=1FB1.U1-X0",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "9", "of": "21",
+            "title_de": "KLEMMEN-PLAN Versorgung BUH 2-60/60-34", "title_en": "terminal strip supply BUH 2-60/60-34",
+            "date": "06.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": []},
+  "rows": [
+    {"terminal": "L+", "from": "=1FA1.C1-X0:L+", "xref": "=1FB1.G1/1.2", "to": "=1FC2.U1-X0:L+", "bridge": false, "signal": "Zwischenkreisspannung"},
+    {"terminal": "L-", "from": "=1FA1.C1-X0:L-", "xref": "=1FB1.G1/1.2", "to": "=1FC2.U1-X0:L-", "bridge": false, "signal": "Zwischenkreisspannung"},
+    {"terminal": "PE", "from": "+1FL1-PE:2", "xref": "=1FB1.G1/1.5", "to": "", "bridge": false, "signal": "Schutzerdung Steller"},
+    {"terminal": "PE", "from": "", "xref": "=1FB1.G1/1.3", "to": "=1FB1.G1+1FU1-M1:PE", "bridge": false, "signal": "Schutzerdung Hauptantrieb"},
+    {"terminal": "U", "from": "", "xref": "=1FB1.G1/1.2", "to": "=1FB1.G1+1FU1-M1:U", "bridge": false, "signal": "Versorgung Hauptantrieb"},
+    {"terminal": "V", "from": "", "xref": "=1FB1.G1/1.2", "to": "=1FB1.G1+1FU1-M1:V", "bridge": false, "signal": "Versorgung Hauptantrieb"},
+    {"terminal": "W", "from": "", "xref": "=1FB1.G1/1.2", "to": "=1FB1.G1+1FU1-M1:W", "bridge": false, "signal": "Versorgung Hauptantrieb"}
+  ],
+  "notes": ["Bemerkung brackets: 'Zwischenkreisspannung' spans L+/L-, 'Versorgung Hauptantrieb' spans U/V/W"],
+  "uncertain": ["terminal W and to '...M1:W': plotter glyph looks like 'H'; read as W (motor U/V/W)", "PE (row 3) xref read /1.5, PE (row 4) xref /1.3 — 3/5 ambiguous", "von 'X0:L+'/'X0:L-' colon partly smeared"]
+}

@@ -1,0 +1,893 @@
+{
+ "pdf_page": 45,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FP1",
+  "blatt": "8",
+  "of": "9",
+  "title_de": "EMCO - MASCHINENSTEUERTAFEL",
+  "title_en": "EMCO - operating panel",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "06.02.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "frame": {
+  "x1": 53,
+  "x8": 1413,
+  "ytop": 61,
+  "ybottom": 1032
+ },
+ "elements": [
+  {
+   "id": "s4a",
+   "type": "pb_no",
+   "x": 302,
+   "y": 355,
+   "label": "-S4",
+   "comment": "wahlweise <1>"
+  },
+  {
+   "id": "aS2",
+   "type": "ref",
+   "x": 302,
+   "y": 398,
+   "rot": 90,
+   "label": "S2",
+   "comment": ""
+  },
+  {
+   "id": "aU2",
+   "type": "ref",
+   "x": 343,
+   "y": 398,
+   "rot": 90,
+   "label": "U2",
+   "comment": ""
+  },
+  {
+   "id": "bU1",
+   "type": "ref",
+   "x": 495,
+   "y": 205,
+   "rot": 270,
+   "label": "U1",
+   "comment": ""
+  },
+  {
+   "id": "bU2",
+   "type": "ref",
+   "x": 538,
+   "y": 205,
+   "rot": 270,
+   "label": "U2",
+   "comment": ""
+  },
+  {
+   "id": "bS1",
+   "type": "ref",
+   "x": 495,
+   "y": 398,
+   "rot": 90,
+   "label": "S1",
+   "comment": ""
+  },
+  {
+   "id": "bS2",
+   "type": "ref",
+   "x": 538,
+   "y": 398,
+   "rot": 90,
+   "label": "S2",
+   "comment": ""
+  },
+  {
+   "id": "s3no",
+   "type": "pb_no",
+   "x": 495,
+   "y": 275,
+   "label": "=1FP1.M1-S3",
+   "comment": "4 / 3"
+  },
+  {
+   "id": "s3nc",
+   "type": "pb_nc",
+   "x": 538,
+   "y": 275,
+   "label": "=1FP1.M1-S3",
+   "comment": "2 / 1"
+  },
+  {
+   "id": "s4no",
+   "type": "pb_no",
+   "x": 495,
+   "y": 355,
+   "label": "=1FP1.M1-S4",
+   "comment": "4 / 3"
+  },
+  {
+   "id": "s4nc",
+   "type": "pb_nc",
+   "x": 538,
+   "y": 355,
+   "label": "=1FP1.M1-S4",
+   "comment": "2 / 1"
+  },
+  {
+   "id": "cS1",
+   "type": "ref",
+   "x": 499,
+   "y": 479,
+   "rot": 270,
+   "label": "S1",
+   "comment": ""
+  },
+  {
+   "id": "cU1",
+   "type": "ref",
+   "x": 539,
+   "y": 479,
+   "rot": 270,
+   "label": "U1",
+   "comment": ""
+  },
+  {
+   "id": "cS2",
+   "type": "ref",
+   "x": 616,
+   "y": 479,
+   "rot": 270,
+   "label": "S2",
+   "comment": ""
+  },
+  {
+   "id": "cU2",
+   "type": "ref",
+   "x": 657,
+   "y": 479,
+   "rot": 270,
+   "label": "U2",
+   "comment": ""
+  },
+  {
+   "id": "x205_6",
+   "type": "pin",
+   "x": 385,
+   "y": 570,
+   "label": "-X205:6"
+  },
+  {
+   "id": "x205_5",
+   "type": "pin",
+   "x": 424,
+   "y": 570,
+   "label": "-X205:5"
+  },
+  {
+   "id": "x205_4",
+   "type": "pin",
+   "x": 499,
+   "y": 570,
+   "label": "-X205:4"
+  },
+  {
+   "id": "x205_3",
+   "type": "pin",
+   "x": 539,
+   "y": 570,
+   "label": "-X205:3"
+  },
+  {
+   "id": "x205_2",
+   "type": "pin",
+   "x": 616,
+   "y": 570,
+   "label": "-X205:2"
+  },
+  {
+   "id": "x205_1",
+   "type": "pin",
+   "x": 657,
+   "y": 570,
+   "label": "-X205:1"
+  },
+  {
+   "id": "x204_24",
+   "type": "pin",
+   "x": 732,
+   "y": 570,
+   "label": "-X204:24"
+  },
+  {
+   "id": "x204_20",
+   "type": "pin",
+   "x": 848,
+   "y": 570,
+   "label": "-X204:20"
+  },
+  {
+   "id": "x204_8",
+   "type": "pin",
+   "x": 965,
+   "y": 570,
+   "label": "-X204:8"
+  },
+  {
+   "id": "x204_16",
+   "type": "pin",
+   "x": 1082,
+   "y": 570,
+   "label": "-X204:16"
+  },
+  {
+   "id": "x204_12",
+   "type": "pin",
+   "x": 1196,
+   "y": 570,
+   "label": "-X204:12"
+  },
+  {
+   "id": "x204_4",
+   "type": "pin",
+   "x": 1235,
+   "y": 570,
+   "label": "-X204:4"
+  },
+  {
+   "id": "psu",
+   "type": "box",
+   "x": 270,
+   "y": 581,
+   "w": 76,
+   "h": 100,
+   "label": "",
+   "comment": "",
+   "text": "+24V",
+   "pins": [
+    {
+     "name": "+24V",
+     "side": "e",
+     "x": 346,
+     "y": 643
+    },
+    {
+     "name": "+24Vb",
+     "side": "e",
+     "x": 346,
+     "y": 662
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "box",
+   "x": 904,
+   "y": 372,
+   "w": 137,
+   "h": 88,
+   "label": "-S21",
+   "comment": "",
+   "text": "GRAY",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "A",
+     "side": "s",
+     "x": 924,
+     "y": 460
+    },
+    {
+     "name": "B",
+     "side": "s",
+     "x": 944,
+     "y": 460
+    },
+    {
+     "name": "C",
+     "side": "s",
+     "x": 964,
+     "y": 460
+    },
+    {
+     "name": "D",
+     "side": "s",
+     "x": 984,
+     "y": 460
+    },
+    {
+     "name": "E",
+     "side": "s",
+     "x": 1002,
+     "y": 460
+    },
+    {
+     "name": "+24V",
+     "side": "s",
+     "x": 1021,
+     "y": 460
+    }
+   ]
+  },
+  {
+   "id": "k24",
+   "type": "pin",
+   "x": 924,
+   "y": 472,
+   "label": "24"
+  },
+  {
+   "id": "k20",
+   "type": "pin",
+   "x": 944,
+   "y": 472,
+   "label": "20"
+  },
+  {
+   "id": "k8",
+   "type": "pin",
+   "x": 964,
+   "y": 472,
+   "label": "8"
+  },
+  {
+   "id": "k16",
+   "type": "pin",
+   "x": 984,
+   "y": 472,
+   "label": "16"
+  },
+  {
+   "id": "k12",
+   "type": "pin",
+   "x": 1002,
+   "y": 472,
+   "label": "12"
+  },
+  {
+   "id": "k4",
+   "type": "pin",
+   "x": 1021,
+   "y": 472,
+   "label": "4"
+  },
+  {
+   "id": "x11",
+   "type": "pin",
+   "x": 385,
+   "y": 770,
+   "label": "-X201:11"
+  },
+  {
+   "id": "p11",
+   "type": "pin",
+   "x": 385,
+   "y": 805,
+   "label": "X02405:11"
+  },
+  {
+   "id": "x12",
+   "type": "pin",
+   "x": 499,
+   "y": 770,
+   "label": "-X201:12"
+  },
+  {
+   "id": "p12",
+   "type": "pin",
+   "x": 499,
+   "y": 805,
+   "label": "X02405:12"
+  },
+  {
+   "id": "x13",
+   "type": "pin",
+   "x": 616,
+   "y": 770,
+   "label": "-X201:13"
+  },
+  {
+   "id": "p13",
+   "type": "pin",
+   "x": 616,
+   "y": 805,
+   "label": "X02405:13"
+  },
+  {
+   "id": "x14",
+   "type": "pin",
+   "x": 732,
+   "y": 770,
+   "label": "-X201:14"
+  },
+  {
+   "id": "p14",
+   "type": "pin",
+   "x": 732,
+   "y": 805,
+   "label": "X02405:14"
+  },
+  {
+   "id": "x15",
+   "type": "pin",
+   "x": 848,
+   "y": 770,
+   "label": "-X201:15"
+  },
+  {
+   "id": "p15",
+   "type": "pin",
+   "x": 848,
+   "y": 805,
+   "label": "X02405:15"
+  },
+  {
+   "id": "x16",
+   "type": "pin",
+   "x": 965,
+   "y": 770,
+   "label": "-X201:16"
+  },
+  {
+   "id": "p16",
+   "type": "pin",
+   "x": 965,
+   "y": 805,
+   "label": "X02405:16"
+  },
+  {
+   "id": "x17",
+   "type": "pin",
+   "x": 1082,
+   "y": 770,
+   "label": "-X201:17"
+  },
+  {
+   "id": "p17",
+   "type": "pin",
+   "x": 1082,
+   "y": 805,
+   "label": "X02405:17"
+  },
+  {
+   "id": "x18",
+   "type": "pin",
+   "x": 1196,
+   "y": 770,
+   "label": "-X201:18"
+  },
+  {
+   "id": "p18",
+   "type": "pin",
+   "x": 1196,
+   "y": 805,
+   "label": "X02405:18"
+  },
+  {
+   "id": "a51",
+   "type": "box",
+   "x": 328,
+   "y": 838,
+   "w": 932,
+   "h": 40,
+   "label": "-A51",
+   "comment": "/3.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E5.0",
+     "side": "n",
+     "x": 385,
+     "y": 838
+    },
+    {
+     "name": "E5.1",
+     "side": "n",
+     "x": 499,
+     "y": 838
+    },
+    {
+     "name": "E5.2",
+     "side": "n",
+     "x": 616,
+     "y": 838
+    },
+    {
+     "name": "E5.3",
+     "side": "n",
+     "x": 732,
+     "y": 838
+    },
+    {
+     "name": "E5.4",
+     "side": "n",
+     "x": 848,
+     "y": 838
+    },
+    {
+     "name": "E5.5",
+     "side": "n",
+     "x": 965,
+     "y": 838
+    },
+    {
+     "name": "E5.6",
+     "side": "n",
+     "x": 1082,
+     "y": 838
+    },
+    {
+     "name": "E5.7",
+     "side": "n",
+     "x": 1196,
+     "y": 838
+    }
+   ]
+  }
+ ],
+ "outlines": [
+  {
+   "x": 252,
+   "y": 574,
+   "w": 1024,
+   "h": 198,
+   "label": "-A7",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "aU2:1",
+    "s4a:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s4a:2",
+    "aS2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "bU1:1",
+    "s3no:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s3no:2",
+    "s4no:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s4no:2",
+    "bS1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "bU2:1",
+    "s3nc:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s3nc:2",
+    "s4nc:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s4nc:2",
+    "bS2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "cS1:1",
+    "x205_4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "cU1:1",
+    "x205_3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "cS2:1",
+    "x205_2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "cU2:1",
+    "x205_1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "psu:+24V",
+    "x205_5:2",
+    "x205_3:2",
+    "x205_1:2"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "psu:+24Vb",
+    "x204_4:2"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "s21:A",
+    "k24:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k24:2",
+    "x204_24:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s21:B",
+    "k20:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k20:2",
+    "x204_20:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s21:C",
+    "k8:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k8:2",
+    "x204_8:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s21:D",
+    "k16:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k16:2",
+    "x204_16:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s21:E",
+    "k12:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k12:2",
+    "x204_12:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s21:+24V",
+    "k4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k4:2",
+    "x204_4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x205_6:2",
+    "x11:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x11:2",
+    "p11:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p11:2",
+    "a51:E5.0"
+   ]
+  },
+  {
+   "nodes": [
+    "x205_4:2",
+    "x12:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x12:2",
+    "p12:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p12:2",
+    "a51:E5.1"
+   ]
+  },
+  {
+   "nodes": [
+    "x205_2:2",
+    "x13:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x13:2",
+    "p13:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p13:2",
+    "a51:E5.2"
+   ]
+  },
+  {
+   "nodes": [
+    "x204_24:2",
+    "x14:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x14:2",
+    "p14:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p14:2",
+    "a51:E5.3"
+   ]
+  },
+  {
+   "nodes": [
+    "x204_20:2",
+    "x15:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x15:2",
+    "p15:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p15:2",
+    "a51:E5.4"
+   ]
+  },
+  {
+   "nodes": [
+    "x204_8:2",
+    "x16:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x16:2",
+    "p16:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p16:2",
+    "a51:E5.5"
+   ]
+  },
+  {
+   "nodes": [
+    "x204_16:2",
+    "x17:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x17:2",
+    "p17:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p17:2",
+    "a51:E5.6"
+   ]
+  },
+  {
+   "nodes": [
+    "x204_12:2",
+    "x18:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x18:2",
+    "p18:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p18:2",
+    "a51:E5.7"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 310,
+   "y": 110,
+   "text": "<1>"
+  },
+  {
+   "x": 503,
+   "y": 110,
+   "text": "<2>"
+  },
+  {
+   "x": 947,
+   "y": 110,
+   "text": "<3>"
+  },
+  {
+   "x": 1066,
+   "y": 1006,
+   "text": "<100>"
+  },
+  {
+   "x": 1462,
+   "y": 122,
+   "text": "wahlweise / optional"
+  },
+  {
+   "x": 1425,
+   "y": 140,
+   "text": "1 Cycle Start Taste oder / cycle start button or"
+  },
+  {
+   "x": 1425,
+   "y": 179,
+   "text": "2 Tasten Türautomatik / automatic door button"
+  },
+  {
+   "x": 1425,
+   "y": 218,
+   "text": "3 Vorschub- u. Eilgangkorr. Stufenschalter / override switch feedrate"
+  }
+ ],
+ "uncertain": [
+  "circled letters S1/U1/S2/U2 are wire-link markers between the alternative button wiring (<1> or <2>) and -X205; modelled as ref elements with the letter as label",
+  "-S3/-S4 contact numbering: left contact 4(top)/3, right contact 2(top)/1; right contact assumed NC (pb_nc), left NO",
+  "first input plug printed 'X20405:11' (apparent typo), transcribed as X02405:11",
+  "-S21 plug pins 24/20/8/16/12/4 (same numbers as -X204) carry no connector tag; mapping A->24, B->20, C->8, D->16, E->12, +24V->4 read from routing",
+  "-X205:6 and -X205:5 have no outside connection (open stubs)"
+ ]
+}

@@ -1,0 +1,33 @@
+# EMCO VMC 300 – post-GUI HAL for the QtVCP screen bitcrush_mill (qtvcp/screens/bitcrush_mill).
+# The pins bitcrush_mill.* are created by the screen handler; every other signal comes from
+# io.hal / spindle.hal / lube.hal / main.hal. Polarity of the [POL] inputs is still unverified.
+
+# ---------------------------------------------------------------- machine status grid (Settings page)
+net estop-ok           => bitcrush_mill.estop-ok
+net safety-ok          => bitcrush_mill.safety-ok
+net drv-supply-ok      => bitcrush_mill.drive-supply-ok
+net door-closed        => bitcrush_mill.door-closed
+net x-ready            => bitcrush_mill.x-ready
+net y-ready            => bitcrush_mill.y-ready
+net z-ready            => bitcrush_mill.z-ready
+net spindle-ready      => bitcrush_mill.spindle-ready
+net spindle-zero-speed => bitcrush_mill.spindle-zero-speed
+net x-home-sw          => bitcrush_mill.x-home
+net y-home-sw          => bitcrush_mill.y-home
+net z-home-sw          => bitcrush_mill.z-home
+# lube.hal only nets the inverted float switch (lube-level-low); the screen wants "level ok"
+net lube-level-ok      <= [HMOT](CARD0).7i77.0.0.input-27 => bitcrush_mill.lube-level-ok   # E3.3 [POL]
+net lube-pressure      => bitcrush_mill.lube-pressure
+net therm-spindle      => bitcrush_mill.therm-spindle
+net therm-fan          => bitcrush_mill.therm-fan
+net therm-coolant      => bitcrush_mill.therm-coolant
+net therm-lube         => bitcrush_mill.therm-lube
+
+# ---------------------------------------------------------------- tool changer indicators (tool card)
+net atc-strobe         => bitcrush_mill.atc-strobe
+net atc-pos1           => bitcrush_mill.atc-pos1
+net atc-zpos           => bitcrush_mill.atc-zpos
+net atc-precontrol     => bitcrush_mill.atc-precontrol
+
+# ---------------------------------------------------------------- Lube button (OR is in lube.hal)
+net lube-manual   <= bitcrush_mill.lube-manual

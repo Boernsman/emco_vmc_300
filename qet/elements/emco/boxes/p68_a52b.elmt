@@ -1,0 +1,13 @@
+<definition version="0.100.0" type="element" link_type="simple" width="140" height="60" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{aa89b1b0-3e96-f7e6-8f9c-9f25de105943}"/>
+<names><name lang="en">Device p68_a52b</name><name lang="de">Gerät p68_a52b</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="120" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="60" y1="40" x2="60" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="38" text="A3.1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3348d052-dc4d-9c66-33b0-fb64993dedb0}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{a6556570-29b0-6dc7-01d1-641719cee853}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{e7dd4ad4-4153-449e-8d42-4ec52ac49fc2}" name="A3.1" x="60" y="50" orientation="s" type="Generic"/>
+</description>
+</definition>

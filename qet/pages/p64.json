@@ -1,0 +1,476 @@
+{
+ "pdf_page": 64,
+ "sheet": {
+  "plant": "=1FH1.M1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "SCHMIERMITTELPUMPE STEUERUNG",
+  "title_en": "control lubrication pump",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 X511/X512 entf. X530 neu 05.04.90 Nelwek 014232"
+  ]
+ },
+ "frame": {
+  "x1": 44,
+  "x8": 1457,
+  "ytop": 98,
+  "ybottom": 1100
+ },
+ "elements": [
+  {
+   "id": "a52",
+   "type": "box",
+   "x": 343,
+   "y": 280,
+   "w": 122,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A52",
+   "comment": "/4.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "A2.2",
+     "side": "s",
+     "x": 405,
+     "y": 320
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "pin",
+   "x": 405,
+   "y": 350,
+   "label": "X02402:21"
+  },
+  {
+   "id": "x502",
+   "type": "box",
+   "x": 263,
+   "y": 388,
+   "w": 202,
+   "h": 144,
+   "label": "=1FA0.M1-X502",
+   "comment": "/4.5",
+   "text": "Verstärker / amplifier\n+24V  LED  GND",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X1:21",
+     "side": "n",
+     "x": 405,
+     "y": 388
+    },
+    {
+     "name": "X0:9",
+     "side": "s",
+     "x": 323,
+     "y": 532
+    },
+    {
+     "name": "X0:10",
+     "side": "s",
+     "x": 405,
+     "y": 532
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "type": "coil",
+   "x": 325,
+   "y": 812,
+   "label": "=1FH1.E1-K1",
+   "comment": ""
+  },
+  {
+   "id": "k1c",
+   "type": "co",
+   "x": 683,
+   "y": 375,
+   "label": "-K1",
+   "comment": "12/14/11 =1FH1.E1/1.5"
+  },
+  {
+   "id": "x530a",
+   "type": "box",
+   "x": 660,
+   "y": 748,
+   "w": 142,
+   "h": 84,
+   "label": "=1FA0.M1-X530",
+   "comment": "/2.4",
+   "text": "+24V",
+   "pins": [
+    {
+     "name": "X0:57",
+     "side": "n",
+     "x": 690,
+     "y": 748
+    },
+    {
+     "name": "X0:58",
+     "side": "n",
+     "x": 770,
+     "y": 748
+    },
+    {
+     "name": "X1:30",
+     "side": "s",
+     "x": 690,
+     "y": 832
+    }
+   ]
+  },
+  {
+   "id": "sa",
+   "type": "pin",
+   "x": 690,
+   "y": 865,
+   "label": "X02404:30"
+  },
+  {
+   "id": "a50a",
+   "type": "box",
+   "x": 628,
+   "y": 900,
+   "w": 124,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E3.3",
+     "side": "n",
+     "x": 690,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "type": "ps_no",
+   "x": 972,
+   "y": 360,
+   "label": "+1FU1-B1",
+   "comment": ""
+  },
+  {
+   "id": "x530b",
+   "type": "box",
+   "x": 945,
+   "y": 748,
+   "w": 142,
+   "h": 84,
+   "label": "=1FA0.M1-X530",
+   "comment": "/2.4",
+   "text": "+24V",
+   "pins": [
+    {
+     "name": "X0:59",
+     "side": "n",
+     "x": 972,
+     "y": 748
+    },
+    {
+     "name": "X0:60",
+     "side": "n",
+     "x": 1052,
+     "y": 748
+    },
+    {
+     "name": "X1:31",
+     "side": "s",
+     "x": 972,
+     "y": 832
+    }
+   ]
+  },
+  {
+   "id": "sb",
+   "type": "pin",
+   "x": 972,
+   "y": 865,
+   "label": "X02404:31"
+  },
+  {
+   "id": "a50b",
+   "type": "box",
+   "x": 912,
+   "y": 900,
+   "w": 124,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E3.4",
+     "side": "n",
+     "x": 972,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "type": "no",
+   "x": 1253,
+   "y": 365,
+   "label": "=1FH1.E1-Q1",
+   "comment": "13/14 /1.2"
+  },
+  {
+   "id": "x530c",
+   "type": "box",
+   "x": 1225,
+   "y": 748,
+   "w": 142,
+   "h": 84,
+   "label": "=1FA0.M1-X530",
+   "comment": "/2.4",
+   "text": "+24V",
+   "pins": [
+    {
+     "name": "X0:26",
+     "side": "n",
+     "x": 1253,
+     "y": 748
+    },
+    {
+     "name": "X0:27",
+     "side": "n",
+     "x": 1335,
+     "y": 748
+    },
+    {
+     "name": "X1:15",
+     "side": "s",
+     "x": 1253,
+     "y": 832
+    }
+   ]
+  },
+  {
+   "id": "sc",
+   "type": "pin",
+   "x": 1253,
+   "y": 865,
+   "label": "X02404:15"
+  },
+  {
+   "id": "a50c",
+   "type": "box",
+   "x": 1195,
+   "y": 900,
+   "w": 124,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E1.4",
+     "side": "n",
+     "x": 1253,
+     "y": 900
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "a52:A2.2",
+    "s21:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s21:2",
+    "x502:X1:21"
+   ]
+  },
+  {
+   "nodes": [
+    "x502:X0:9",
+    "k1:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "k1:A2",
+    "x502:X0:10"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X0:58",
+    "k1c:NC"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "k1c:C",
+    "x530a:X0:57"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X0:57",
+    "x530a:X1:30"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X1:30",
+    "sa:1"
+   ]
+  },
+  {
+   "nodes": [
+    "sa:2",
+    "a50a:E3.3"
+   ]
+  },
+  {
+   "nodes": [
+    "x530b:X0:60",
+    "b1:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "b1:2",
+    "x530b:X0:59"
+   ]
+  },
+  {
+   "nodes": [
+    "x530b:X0:59",
+    "x530b:X1:31"
+   ]
+  },
+  {
+   "nodes": [
+    "x530b:X1:31",
+    "sb:1"
+   ]
+  },
+  {
+   "nodes": [
+    "sb:2",
+    "a50b:E3.4"
+   ]
+  },
+  {
+   "nodes": [
+    "x530c:X0:27",
+    "q1:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "q1:2",
+    "x530c:X0:26"
+   ]
+  },
+  {
+   "nodes": [
+    "x530c:X0:26",
+    "x530c:X1:15"
+   ]
+  },
+  {
+   "nodes": [
+    "x530c:X1:15",
+    "sc:1"
+   ]
+  },
+  {
+   "nodes": [
+    "sc:2",
+    "a50c:E1.4"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 395,
+   "y": 152,
+   "text": "<1>"
+  },
+  {
+   "x": 676,
+   "y": 152,
+   "text": "<2>"
+  },
+  {
+   "x": 960,
+   "y": 152,
+   "text": "<3>"
+  },
+  {
+   "x": 1242,
+   "y": 152,
+   "text": "<4>"
+  },
+  {
+   "x": 1078,
+   "y": 1074,
+   "text": "<100>"
+  },
+  {
+   "x": 300,
+   "y": 875,
+   "text": "K1: 14/12/11 =1FH1.E1/1.2"
+  },
+  {
+   "x": 295,
+   "y": 927,
+   "text": "24/22/21"
+  },
+  {
+   "x": 295,
+   "y": 975,
+   "text": "34/32/31"
+  },
+  {
+   "x": 1505,
+   "y": 162,
+   "text": "1 Schmiermittelpumpe Leistung / power lubrication pump"
+  },
+  {
+   "x": 1505,
+   "y": 201,
+   "text": "2 Schwimmerschalter / floating switch"
+  },
+  {
+   "x": 1505,
+   "y": 241,
+   "text": "3 Druckschalter Zentralschmierung / pressure switch lubrication"
+  },
+  {
+   "x": 1505,
+   "y": 301,
+   "text": "4 Thermische Störung Schmiermittelpumpe / therm. overload lubrication pump"
+  }
+ ],
+ "uncertain": [
+  "-X502 left output pin read as X0:9 (scan could also be X0:8)",
+  "-X502 / -X530 internals simplified (amplifier, LED, +24V); X530 through-line X0:n -> X1:n given as a net",
+  "=1FH1.E1-K1 changeover: wire uses NC 12 -> 11, NO 14 not wired",
+  "pressure switch +1FU1-B1 drawn as NO",
+  "date / revision row low resolution: 05.04.90, '1 X511/X512 entf. X530 neu'"
+ ]
+}

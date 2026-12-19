@@ -1,0 +1,13 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="40" hotspot_x="20" hotspot_y="20">
+<uuid uuid="{a59abcc1-4911-a34d-d607-b2a9d5d278f1}"/>
+<names><name lang="en">Fuse</name><name lang="de">Sicherung</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-20" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="-4" y="-10" width="8" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<dynamic_text x="8" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{5e48b433-b7de-c310-973a-1178b24e914f}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="8" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ec8d8588-a6e2-9591-ef71-c8ae20fbc5ee}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{ff3be67d-22f4-daa8-008e-49cb4df41145}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{a201c23f-455f-f653-1d48-6bb95074d95c}" name="2" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

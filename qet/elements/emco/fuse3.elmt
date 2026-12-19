@@ -1,0 +1,21 @@
+<definition version="0.100.0" type="element" link_type="simple" width="110" height="40" hotspot_x="30" hotspot_y="20">
+<uuid uuid="{f02c39a2-446d-1425-4c43-81d4898cfe98}"/>
+<names><name lang="en">Fuses 3-pole</name><name lang="de">Sicherungen 3-polig</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="-20" y1="-20" x2="-20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="-24" y="-10" width="8" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="0" y1="-20" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="-4" y="-10" width="8" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="20" y1="-20" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="16" y="-10" width="8" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<dynamic_text x="28" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{017aec73-87b9-8085-7c8b-ca478467cfe9}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="28" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{f375f7e4-e230-9213-6956-6e156091aa6a}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{012fdcfe-0be5-dd3d-5189-8af970a1fb04}" name="1" x="-20" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{5c87f217-2356-364d-816d-a92d27642d93}" name="3" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{8f81fcab-1702-749f-cc78-d9ae7396b92f}" name="5" x="20" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{d32658f6-4f10-78ce-f1bf-93018afe696b}" name="2" x="-20" y="20" orientation="s" type="Generic"/>
+<terminal uuid="{88387954-9e7e-76b9-1e73-25867695317c}" name="4" x="0" y="20" orientation="s" type="Generic"/>
+<terminal uuid="{2cc67131-3114-5da9-86d4-22b4de077fd2}" name="6" x="20" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

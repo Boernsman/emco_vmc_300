@@ -1,0 +1,13 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="60" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{bd8ecb82-6d3f-fb3e-e53f-b9fab7594f87}"/>
+<names><name lang="en">Device p75_a50b</name><name lang="de">Gerät p75_a50b</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="70" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="7" text="E2.0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{bc51857a-ee14-fc5c-a0af-1bf5f26888d1}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{24956d92-d9a5-89af-2771-0302d1a0d998}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{bf48f90f-defd-600a-7a01-8e16e441265e}" name="E2.0" x="40" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

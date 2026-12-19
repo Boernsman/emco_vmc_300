@@ -1,0 +1,14 @@
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="80" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{1b9c371c-5b26-c6eb-a2ed-b182ccd9255c}"/>
+<names><name lang="en">Device p35_l1</name><name lang="de">Gerät p35_l1</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="50" height="60" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="30" y1="-10" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="31" y="7" text="PE" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="L" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{f99afd14-4758-5185-ca41-3a8f1f77c5c9}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="72" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{5a421bf7-71a8-fa11-0da2-441941cd33d6}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{945e2eb3-cc95-1599-d68f-a50bb3427348}" name="PE" x="30" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

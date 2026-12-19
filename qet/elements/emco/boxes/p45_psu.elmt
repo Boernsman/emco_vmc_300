@@ -1,0 +1,17 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="120" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{a67cd92b-f04d-05fa-80b4-6db0839fbee7}"/>
+<names><name lang="en">Device p45_psu</name><name lang="de">Gerät p45_psu</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="70" height="100" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="70" y1="70" x2="80" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="56" y="72" text="+24V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="70" y1="80" x2="80" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="53" y="82" text="+24Vb" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="12" text="+24V" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{21c089f2-953e-c76e-06dd-23adf8a7972d}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="112" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{7918aac8-bb78-112f-ee56-dc84ff6f4b38}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{e24f7aac-a75d-7928-5895-ba54293d9c6c}" name="+24V" x="80" y="70" orientation="e" type="Generic"/>
+<terminal uuid="{a55982ea-2ce3-a2be-aa50-2ad9aee98832}" name="+24Vb" x="80" y="80" orientation="e" type="Generic"/>
+</description>
+</definition>

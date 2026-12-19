@@ -1,0 +1,20 @@
+<definition version="0.100.0" type="element" link_type="simple" width="100" height="140" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{45d51377-ed08-ad40-b4b9-81d7a18dce53}"/>
+<names><name lang="en">Device p31_uc1</name><name lang="de">Gerät p31_uc1</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="80" height="120" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="50" y1="-10" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="7" text="DC" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="50" y1="120" x2="50" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="118" text="M" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<rect x="28.0" y="50.0" width="24" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="28.0" y1="70.0" x2="52.0" y2="50.0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="30.0" y="59.0" text="~" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="43.0" y="68.0" text="=" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{1cff2cf5-d7ce-bf95-4592-258df205e841}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="132" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{82b4e046-9b6e-6c6d-1ea2-df3fae7b7d42}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{cbbfdc14-c654-e8db-87d5-3276d604703b}" name="DC" x="50" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{c287fe1e-e314-1247-0e1d-8d8bcccc6e35}" name="M" x="50" y="130" orientation="s" type="Generic"/>
+</description>
+</definition>

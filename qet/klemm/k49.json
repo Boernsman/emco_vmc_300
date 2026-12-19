@@ -1,0 +1,58 @@
+{
+ "pdf_page": 49,
+ "strip": "=1FA1.C1-X11",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=20",
+  "location": "+1FL1",
+  "blatt": "2",
+  "of": "2",
+  "title_de": "STECKERLEISTE Versorgung Lüfter (BUC,BUH)",
+  "title_en": "frame connector fan supply (BUC,BUH)",
+  "date": "07.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "rows": [
+  {
+   "terminal": "1",
+   "from": "=1FA0.E3-F2",
+   "xref": "=1FA1.C1/1.8",
+   "to": "=1FA1.E3-E1",
+   "bridge": false,
+   "signal": "BUC (2L3)"
+  },
+  {
+   "terminal": "2",
+   "from": "",
+   "xref": "=1FA1.C1/1.8",
+   "to": "=1FB1.U1-X11:1",
+   "bridge": false,
+   "signal": "BUH (2L3)"
+  },
+  {
+   "terminal": "3",
+   "from": "+1FL1-X2:15",
+   "xref": "=1FA1.C1/1.8",
+   "to": "=1FA1.E3-E1",
+   "bridge": false,
+   "signal": "BUC (N)"
+  },
+  {
+   "terminal": "4",
+   "from": "",
+   "xref": "=1FA1.C1/1.8",
+   "to": "=1FB1.U1-X11:3",
+   "bridge": false,
+   "signal": "BUH (N)"
+  }
+ ],
+ "notes": [
+  "Bemerkung: 'Versorgung Lüfter' heading with bracket over the four signal lines BUC (2L3), BUH (2L3), BUC (N), BUH (N)"
+ ],
+ "uncertain": [
+  "xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
+  "signal column printed ~1 row below the table; mapped 1:1 to terminals 1-4"
+ ]
+}

@@ -1,0 +1,815 @@
+{
+ "pdf_page": 42,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FL1",
+  "blatt": "5",
+  "of": "9",
+  "title_de": "SPANNUNGSVERSORGUNG 24V Steuerung 810 M (Not-Aus)",
+  "title_en": "voltage supply 24V control 810M (emergency stop)",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 X511 entf. X530 neu 05.04.90 Nelwek 014252"
+  ]
+ },
+ "frame": {
+  "x1": 32,
+  "x8": 1445,
+  "ytop": 83,
+  "ybottom": 1083
+ },
+ "elements": [
+  {
+   "id": "rpel",
+   "type": "ref",
+   "x": 245,
+   "y": 160,
+   "rot": 180,
+   "label": "PE1/1.3"
+  },
+  {
+   "id": "rper",
+   "type": "ref",
+   "x": 790,
+   "y": 160,
+   "label": "PE1/6.2"
+  },
+  {
+   "id": "r24",
+   "type": "ref",
+   "x": 497,
+   "y": 262,
+   "rot": 270,
+   "label": "+24V 51L+/1.5"
+  },
+  {
+   "id": "r0v",
+   "type": "ref",
+   "x": 537,
+   "y": 262,
+   "rot": 270,
+   "label": "GND 51L+/1.5"
+  },
+  {
+   "id": "x4",
+   "type": "pin",
+   "x": 354,
+   "y": 341,
+   "label": "+1FP1-X131:4"
+  },
+  {
+   "id": "x9",
+   "type": "pin",
+   "x": 416,
+   "y": 341,
+   "label": "+1FP1-X131:9"
+  },
+  {
+   "id": "xp24",
+   "type": "pin",
+   "x": 497,
+   "y": 341,
+   "label": "+1FP1-X121:+24V"
+  },
+  {
+   "id": "x0v",
+   "type": "pin",
+   "x": 537,
+   "y": 341,
+   "label": "+1FP1-X121:0V"
+  },
+  {
+   "id": "xpe",
+   "type": "pin",
+   "x": 578,
+   "y": 341,
+   "label": "+1FP1-X121:PE"
+  },
+  {
+   "id": "sw",
+   "type": "mech_no",
+   "x": 354,
+   "y": 412,
+   "label": "",
+   "comment": "NC-ON contact"
+  },
+  {
+   "id": "ncon",
+   "type": "box",
+   "x": 340,
+   "y": 440,
+   "w": 90,
+   "h": 12,
+   "label": "",
+   "comment": "",
+   "text": "NC-ON",
+   "pins": [
+    {
+     "name": "a",
+     "side": "n",
+     "x": 354,
+     "y": 440
+    },
+    {
+     "name": "b",
+     "side": "n",
+     "x": 375,
+     "y": 440
+    },
+    {
+     "name": "c",
+     "side": "n",
+     "x": 416,
+     "y": 440
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "type": "ref",
+   "x": 497,
+   "y": 420,
+   "rot": 90,
+   "label": "+24V 5L+",
+   "comment": "internal +24V bus of -A2"
+  },
+  {
+   "id": "bgnd",
+   "type": "ref",
+   "x": 537,
+   "y": 389,
+   "rot": 90,
+   "label": "GND",
+   "comment": "internal GND bus of -A2"
+  },
+  {
+   "id": "gnd1",
+   "type": "gnd",
+   "x": 578,
+   "y": 378,
+   "label": "GND"
+  },
+  {
+   "id": "r3l",
+   "type": "ref",
+   "x": 921,
+   "y": 255,
+   "rot": 270,
+   "label": "3L+/1.5"
+  },
+  {
+   "id": "t20",
+   "type": "terminal",
+   "x": 921,
+   "y": 382,
+   "label": "-X10:20"
+  },
+  {
+   "id": "t29",
+   "type": "terminal",
+   "x": 962,
+   "y": 414,
+   "label": "-X10:29"
+  },
+  {
+   "id": "s1a",
+   "type": "estop",
+   "x": 921,
+   "y": 460,
+   "label": "+1FP1-S1",
+   "comment": "1-4"
+  },
+  {
+   "id": "s1b",
+   "type": "estop",
+   "x": 962,
+   "y": 460,
+   "label": "+1FP1-S1",
+   "comment": "2-5"
+  },
+  {
+   "id": "s1c",
+   "type": "estop",
+   "x": 1004,
+   "y": 460,
+   "label": "+1FP1-S1",
+   "comment": "3-6"
+  },
+  {
+   "id": "t21",
+   "type": "terminal",
+   "x": 921,
+   "y": 555,
+   "label": "-X10:21"
+  },
+  {
+   "id": "t30",
+   "type": "terminal",
+   "x": 962,
+   "y": 555,
+   "label": "-X10:30"
+  },
+  {
+   "id": "rrfg",
+   "type": "ref",
+   "x": 1004,
+   "y": 555,
+   "rot": 90,
+   "label": "RFG/=1FB1.M1/2.1"
+  },
+  {
+   "id": "x530",
+   "type": "box",
+   "x": 889,
+   "y": 733,
+   "w": 143,
+   "h": 86,
+   "label": "-X530",
+   "comment": "/2.4",
+   "text": "",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X0:2",
+     "side": "n",
+     "x": 921,
+     "y": 733
+    },
+    {
+     "name": "X0:3",
+     "side": "n",
+     "x": 1000,
+     "y": 733
+    },
+    {
+     "name": "X1:3",
+     "side": "s",
+     "x": 921,
+     "y": 819
+    }
+   ]
+  },
+  {
+   "id": "r24i",
+   "type": "ref",
+   "x": 1000,
+   "y": 762,
+   "rot": 90,
+   "label": "+24V",
+   "comment": "internal +24V of -X530"
+  },
+  {
+   "id": "p3",
+   "type": "pin",
+   "x": 921,
+   "y": 848,
+   "label": "X02404:3"
+  },
+  {
+   "id": "a50",
+   "type": "box",
+   "x": 857,
+   "y": 884,
+   "w": 122,
+   "h": 42,
+   "label": "+1FP1-A50",
+   "comment": "/2.1",
+   "text": "E0.0",
+   "pins": [
+    {
+     "name": "E0.0",
+     "side": "n",
+     "x": 921,
+     "y": 884
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "type": "box",
+   "x": 1143,
+   "y": 345,
+   "w": 202,
+   "h": 112,
+   "label": "-A10",
+   "comment": "",
+   "text": "Handradmodul\nhandwheel unit",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "1",
+     "side": "s",
+     "x": 1185,
+     "y": 457
+    },
+    {
+     "name": "2",
+     "side": "s",
+     "x": 1224,
+     "y": 457
+    },
+    {
+     "name": "3",
+     "side": "s",
+     "x": 1265,
+     "y": 457
+    },
+    {
+     "name": "4",
+     "side": "s",
+     "x": 1306,
+     "y": 457
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "pin",
+   "x": 1185,
+   "y": 465,
+   "label": "-XMPG1:1"
+  },
+  {
+   "id": "m2",
+   "type": "pin",
+   "x": 1224,
+   "y": 465,
+   "label": "-XMPG1:2"
+  },
+  {
+   "id": "m3",
+   "type": "pin",
+   "x": 1265,
+   "y": 465,
+   "label": "-XMPG1:3"
+  },
+  {
+   "id": "m4",
+   "type": "pin",
+   "x": 1306,
+   "y": 465,
+   "label": "-XMPG1:4"
+  },
+  {
+   "id": "b1",
+   "type": "box",
+   "x": 1143,
+   "y": 650,
+   "w": 202,
+   "h": 115,
+   "label": "-B1",
+   "comment": "",
+   "text": "Handrad\nhandwheel (pulse generator)",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "+1",
+     "side": "n",
+     "x": 1185,
+     "y": 650
+    },
+    {
+     "name": "2",
+     "side": "n",
+     "x": 1224,
+     "y": 650
+    },
+    {
+     "name": "B1",
+     "side": "n",
+     "x": 1265,
+     "y": 650
+    },
+    {
+     "name": "A1",
+     "side": "n",
+     "x": 1306,
+     "y": 650
+    }
+   ]
+  }
+ ],
+ "outlines": [
+  {
+   "x": 310,
+   "y": 341,
+   "w": 305,
+   "h": 141,
+   "label": "+1FP1-A2",
+   "dashed": true
+  },
+  {
+   "x": 310,
+   "y": 482,
+   "w": 305,
+   "h": 60,
+   "label": "+1FP1-A20",
+   "dashed": true
+  },
+  {
+   "x": 310,
+   "y": 542,
+   "w": 305,
+   "h": 60,
+   "label": "+1FP1-A21",
+   "dashed": true
+  },
+  {
+   "x": 310,
+   "y": 602,
+   "w": 305,
+   "h": 60,
+   "label": "+1FP1-A22",
+   "dashed": true
+  },
+  {
+   "x": 310,
+   "y": 662,
+   "w": 305,
+   "h": 60,
+   "label": "+1FP1-A23",
+   "dashed": true
+  },
+  {
+   "x": 310,
+   "y": 722,
+   "w": 305,
+   "h": 60,
+   "label": "+1FP1-A24",
+   "dashed": true
+  },
+  {
+   "x": 310,
+   "y": 782,
+   "w": 305,
+   "h": 60,
+   "label": "+1FP1-A25",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "x4:1",
+    "x9:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x4:2",
+    "sw:1",
+    "ncon:b"
+   ]
+  },
+  {
+   "nodes": [
+    "sw:2",
+    "ncon:a"
+   ]
+  },
+  {
+   "nodes": [
+    "x9:2",
+    "ncon:c"
+   ]
+  },
+  {
+   "nodes": [
+    "r24:1",
+    "xp24:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "xp24:2",
+    "b24:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "r0v:1",
+    "x0v:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "x0v:2",
+    "bgnd:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "rpel:1",
+    "xpe:1",
+    "rper:1"
+   ],
+   "name": "PE"
+  },
+  {
+   "nodes": [
+    "xpe:2",
+    "gnd1:GND"
+   ]
+  },
+  {
+   "nodes": [
+    "r3l:1",
+    "t20:1"
+   ],
+   "name": "3L+"
+  },
+  {
+   "nodes": [
+    "t20:2",
+    "s1a:1",
+    "s1c:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s1a:2",
+    "t21:1"
+   ]
+  },
+  {
+   "nodes": [
+    "t29:2",
+    "s1b:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s1b:2",
+    "t30:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s1c:2",
+    "rrfg:1"
+   ]
+  },
+  {
+   "nodes": [
+    "t21:2",
+    "x530:X0:2"
+   ]
+  },
+  {
+   "nodes": [
+    "x530:X0:2",
+    "x530:X1:3"
+   ]
+  },
+  {
+   "nodes": [
+    "x530:X0:3",
+    "r24i:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x530:X1:3",
+    "p3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p3:2",
+    "a50:E0.0"
+   ]
+  },
+  {
+   "nodes": [
+    "a10:1",
+    "m1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:2",
+    "b1:+1"
+   ]
+  },
+  {
+   "nodes": [
+    "a10:2",
+    "m2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:2",
+    "b1:2"
+   ]
+  },
+  {
+   "nodes": [
+    "a10:3",
+    "m3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:2",
+    "b1:B1"
+   ]
+  },
+  {
+   "nodes": [
+    "a10:4",
+    "m4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:2",
+    "b1:A1"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 265,
+   "y": 146,
+   "text": "PE"
+  },
+  {
+   "x": 750,
+   "y": 146,
+   "text": "PE"
+  },
+  {
+   "x": 605,
+   "y": 322,
+   "text": "PE"
+  },
+  {
+   "x": 478,
+   "y": 322,
+   "text": "+24V"
+  },
+  {
+   "x": 520,
+   "y": 322,
+   "text": "0V"
+  },
+  {
+   "x": 475,
+   "y": 430,
+   "text": "5L+"
+  },
+  {
+   "x": 365,
+   "y": 460,
+   "text": "NC-ON"
+  },
+  {
+   "x": 332,
+   "y": 493,
+   "text": "STECKERLEISTE"
+  },
+  {
+   "x": 332,
+   "y": 514,
+   "text": "-X111.1 / -X121.1 / -X131.1 / -X141.1"
+  },
+  {
+   "x": 332,
+   "y": 553,
+   "text": "STECKERLEISTE"
+  },
+  {
+   "x": 332,
+   "y": 574,
+   "text": "-X111.2 /          -X131.2 / -X141.2"
+  },
+  {
+   "x": 650,
+   "y": 415,
+   "text": "<1>"
+  },
+  {
+   "x": 650,
+   "y": 515,
+   "text": "<2>"
+  },
+  {
+   "x": 650,
+   "y": 575,
+   "text": "<3>"
+  },
+  {
+   "x": 650,
+   "y": 635,
+   "text": "<4>"
+  },
+  {
+   "x": 650,
+   "y": 696,
+   "text": "<5>"
+  },
+  {
+   "x": 650,
+   "y": 756,
+   "text": "<6>"
+  },
+  {
+   "x": 650,
+   "y": 816,
+   "text": "<7>"
+  },
+  {
+   "x": 905,
+   "y": 1017,
+   "text": "<8>"
+  },
+  {
+   "x": 1376,
+   "y": 376,
+   "text": "<9>"
+  },
+  {
+   "x": 1376,
+   "y": 679,
+   "text": "<10>"
+  },
+  {
+   "x": 1176,
+   "y": 265,
+   "text": "OP. R3Y 610"
+  },
+  {
+   "x": 1067,
+   "y": 1060,
+   "text": "<100>"
+  },
+  {
+   "x": 1460,
+   "y": 146,
+   "text": "1 Spannungsversorgung Steuerung SIN 810M / Voltage supply control SIN 810M"
+  },
+  {
+   "x": 1460,
+   "y": 186,
+   "text": "2 Meßkreisbaugruppe I / measuring board I"
+  },
+  {
+   "x": 1460,
+   "y": 206,
+   "text": "3 Meßkreisbaugruppe II / measuring board II"
+  },
+  {
+   "x": 1460,
+   "y": 226,
+   "text": "4 Speicherbaugruppe / mem-board"
+  },
+  {
+   "x": 1460,
+   "y": 246,
+   "text": "5 Schnittstellenbaugruppe / interface"
+  },
+  {
+   "x": 1460,
+   "y": 266,
+   "text": "6 CPU / CPU"
+  },
+  {
+   "x": 1460,
+   "y": 286,
+   "text": "7 Graphikkarte / GPU"
+  },
+  {
+   "x": 1460,
+   "y": 326,
+   "text": "8 NOT - AUS Numerik / emergency stop numeric"
+  },
+  {
+   "x": 1460,
+   "y": 366,
+   "text": "9 Handradmodul / handwheel unit"
+  },
+  {
+   "x": 1460,
+   "y": 406,
+   "text": "10 Handrad / handwheel"
+  }
+ ],
+ "uncertain": [
+  "-A2 internals (NC-ON contact and lines ending at 'NC-ON') simplified: contact type and termination unclear; modelled as mech_no + small 'NC-ON' box",
+  "-X131:4 and -X131:9 joined by an external bridge (drawn above the pins)",
+  "internal +24V/5L+ and GND bus stubs of -A2 and +24V inside -X530 modelled as ref elements",
+  "PE rail: left PE1/1.3 and right PE1/6.2 both land on -X121 PE pin, earth symbol labelled GND inside",
+  "-X10:29 upper end and -X10:30 lower end are open stubs on this sheet",
+  "-S1 drawn as 3 NC poles (1-4, 2-5, 3-6) with mushroom actuator; modelled as 3 estop elements",
+  "-B1 pin names read +1, 2, B1, A1; A10/B1 belong to 'OP. R3Y 610'",
+  "pin names of -X121 (+24V, 0V, PE) are printed names, not numbers"
+ ]
+}

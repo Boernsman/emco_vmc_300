@@ -1,0 +1,17 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="40" hotspot_x="20" hotspot_y="20">
+<uuid uuid="{ab78d303-68ac-ea63-35a1-86a117dda96d}"/>
+<names><name lang="en">Circuit breaker 1-pole</name><name lang="de">Leitungsschutzschalter 1-polig</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="-8" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-3" y1="-13" x2="3" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-3" y1="-7" x2="3" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="-14" y="-2" width="6" height="4" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<dynamic_text x="4" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{2e003791-f35a-7e0a-f6a4-77c037ef8079}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="4" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{0b777d91-9830-12a4-6374-7a74d6e0b47e}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{2a5f731c-ce05-4ca5-d2e7-d1801d05bb11}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{4eb2e929-7c27-7b9f-fd38-597a46fa3885}" name="2" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

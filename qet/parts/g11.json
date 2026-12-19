@@ -1,0 +1,175 @@
+{
+ "pdf_page": 11,
+ "list_page": "2",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FA0.E2",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEE750080",
+   "description": "GLASROHRSICHERUNG 2,5A/M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E2",
+   "location": "+1FL1",
+   "bmk": "-L1",
+   "path": "1.5",
+   "part_no": "ZEG200114",
+   "description": "VORSCHALTGERÄT FÜR LAMPE SRL114",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E2",
+   "location": "+1FU1",
+   "bmk": "-E1",
+   "path": "1.5",
+   "part_no": "ZEE531140",
+   "description": "WALDMANNLEUCHTE OHNE DROSSEL  SRL 114 MIT LEUCHTSTOFFRÖHRE 14WATT",
+   "order_no": "",
+   "manufacturer": "HILLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E3",
+   "location": "+1FL1",
+   "bmk": "-E1",
+   "path": "1.2",
+   "part_no": "ZEQ983152",
+   "description": "SCHRANKLÜFTER SK3152",
+   "order_no": "",
+   "manufacturer": "RITTAL",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E3",
+   "location": "+1FL1",
+   "bmk": "-E1",
+   "path": "1.2",
+   "part_no": "ZEF983162",
+   "description": "AUSTRITTSFILTER SK3162 FÜR LÜFTER",
+   "order_no": "",
+   "manufacturer": "RITTAL",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E3",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E3",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEE750080",
+   "description": "GLASROHRSICHERUNG 2,5A/M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E3",
+   "location": "+1FL1",
+   "bmk": "-F2",
+   "path": "1.5",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E3",
+   "location": "+1FL1",
+   "bmk": "-F2",
+   "path": "1.5",
+   "part_no": "ZEE750080",
+   "description": "GLASROHRSICHERUNG 2,5A/M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-A10",
+   "path": "5.6",
+   "part_no": "ZEM480010",
+   "description": "ANSCHALT-MODUL F. ELEKTRONISCHES HANDRAD",
+   "order_no": "6FC3984-3RL",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-B1",
+   "path": "5.6",
+   "part_no": "ZGF750010",
+   "description": "ELEKTRONISCHES HANDRAD",
+   "order_no": "6FC9320-5DA",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEE750080",
+   "description": "GLASROHRSICHERUNG 2,5A/M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F2",
+   "path": "1.5",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F2",
+   "path": "1.5",
+   "part_no": "ZEE750081",
+   "description": "GLASROHRSICHERUNG 6,3A M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "Last row (-F2 ZEE750081): 'GLASROHRSICHERUNG' partly obscured in scan ('G .SROHR...'), completed from identical entries"
+ ]
+}

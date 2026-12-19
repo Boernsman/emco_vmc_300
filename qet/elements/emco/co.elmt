@@ -1,0 +1,17 @@
+<definition version="0.100.0" type="element" link_type="slave" width="70" height="40" hotspot_x="20" hotspot_y="20">
+<uuid uuid="{a42bf3c6-28d0-4d68-3347-cc4c1847d530}"/>
+<names><name lang="en">Changeover contact</name><name lang="de">Wechsler</name></names>
+<kindInformations><kindInformation name="type">simple</kindInformation><kindInformation name="state">SW</kindInformation><kindInformation name="number">1</kindInformation></kindInformations>
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="9" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-10" y1="-20" x2="-10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="-20" x2="10" y2="-12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-10" y1="-10" x2="-4" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="14" y="-4" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{dc925d11-ce45-4bab-b1d3-d975571d0146}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="14" y="5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{17a2bea2-320d-8fb4-b6fd-8978033faaff}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{d78542be-b77f-1fab-dd1b-f20c7dc1a2b6}" name="NC" x="-10" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{814d175f-70fe-8738-c183-df36bc68c704}" name="NO" x="10" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{7a9b4187-78a6-6f5f-09ff-9786326d868b}" name="C" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

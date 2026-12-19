@@ -1,0 +1,24 @@
+<definition version="0.100.0" type="element" link_type="simple" width="170" height="80" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{dc297882-f2ec-3ec2-afce-7a9a31926e24}"/>
+<names><name lang="en">Device p76_opto</name><name lang="de">Gerät p76_opto</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="150" height="60" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="7" text="+24V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="120" y1="-10" x2="120" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="121" y="7" text="IN" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="40" y1="60" x2="40" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="58" text="OUT" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="120" y1="60" x2="120" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="121" y="58" text="GND" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="Optokoppler" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="35" text="optocoupler" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{76e9e81b-1045-e5ab-0100-1121d1ee72ce}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="72" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{dd3504b3-892e-fbaf-1078-3938330ad1e7}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{bcd6a6b0-1ed3-cdce-aa96-3bccc74d6db2}" name="+24V" x="40" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{f1428e01-a234-725d-40f3-211c926965ce}" name="IN" x="120" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{d9ce6da9-614a-57dc-b632-6acd220083c7}" name="OUT" x="40" y="70" orientation="s" type="Generic"/>
+<terminal uuid="{0d79c394-fa1a-3018-0655-18beb575094d}" name="GND" x="120" y="70" orientation="s" type="Generic"/>
+</description>
+</definition>

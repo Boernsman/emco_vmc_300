@@ -1,0 +1,32 @@
+<definition version="0.100.0" type="element" link_type="simple" width="130" height="60" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{55f09db6-df14-8c35-b24e-7f5181f14849}"/>
+<names><name lang="en">Device p47_l2</name><name lang="de">Gerät p47_l2</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="110" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="10" y1="-10" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="11" y="7" text="U" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="50" y1="-10" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="7" text="V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="90" y1="-10" x2="90" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="91" y="7" text="W" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="10" y1="40" x2="10" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="11" y="38" text="X" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="50" y1="40" x2="50" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="38" text="Y" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="90" y1="40" x2="90" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="91" y="38" text="Z" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="110" y1="40" x2="120" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="102" y="42" text="PE" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="3~ Drossel" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{14b03322-6d2b-b852-08fd-11d53ab4ca83}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{0ff21231-f6e2-95ad-49be-a5e69e760f5a}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{45a4718b-8d1a-de95-e10b-bb7a499f311c}" name="U" x="10" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{c3a2b43b-3eec-7cf4-2eb3-a084a28a9915}" name="V" x="50" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{6f99e214-1b7c-a9f8-c575-69d892cb25e7}" name="W" x="90" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{74fe63d5-7906-ca74-16ed-5b07c9b50262}" name="X" x="10" y="50" orientation="s" type="Generic"/>
+<terminal uuid="{058cd414-f9b5-0712-5748-552b11f9c4f2}" name="Y" x="50" y="50" orientation="s" type="Generic"/>
+<terminal uuid="{4082f48a-4ebc-f3bf-5147-02f037610080}" name="Z" x="90" y="50" orientation="s" type="Generic"/>
+<terminal uuid="{472d79d2-2d6a-4fa3-b477-05279a1aeab5}" name="PE" x="120" y="40" orientation="e" type="Generic"/>
+</description>
+</definition>

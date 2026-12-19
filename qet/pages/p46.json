@@ -1,0 +1,90 @@
+{
+  "pdf_page": 46,
+  "sheet": {
+    "plant": "=1FA0.M1", "location": "+1FP1", "blatt": "9", "of": "9",
+    "title_de": "EMCO - MASCHINENSTEUERTAFEL", "title_en": "EMCO - operating panel",
+    "kind": "Stromlaufplan / SB/2", "date": "06.02.89", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D", "revisions": []
+  },
+  "frame": {"x1": 55, "x8": 1410, "ytop": 72, "ybottom": 1043},
+  "elements": [
+    {"id": "a52", "type": "box", "x": 265, "y": 245, "w": 930, "h": 40, "label": "-A52", "comment": "/4.1",
+     "text": "", "pins": [
+       {"name": "A0.0", "side": "s", "x": 323, "y": 285}, {"name": "A0.1", "side": "s", "x": 440, "y": 285},
+       {"name": "A0.2", "side": "s", "x": 557, "y": 285}, {"name": "A0.3", "side": "s", "x": 673, "y": 285},
+       {"name": "A0.4", "side": "s", "x": 789, "y": 285}, {"name": "A0.5", "side": "s", "x": 905, "y": 285},
+       {"name": "A0.6", "side": "s", "x": 1021, "y": 285}, {"name": "A0.7", "side": "s", "x": 1137, "y": 285}]},
+    {"id": "s3", "type": "pin", "x": 323, "y": 315, "label": "X02402:3"},
+    {"id": "s4", "type": "pin", "x": 440, "y": 315, "label": "X02402:4"},
+    {"id": "s5", "type": "pin", "x": 557, "y": 315, "label": "X02402:5"},
+    {"id": "s6", "type": "pin", "x": 673, "y": 315, "label": "X02402:6"},
+    {"id": "s7", "type": "pin", "x": 789, "y": 315, "label": "X02402:7"},
+    {"id": "s8", "type": "pin", "x": 905, "y": 315, "label": "X02402:8"},
+    {"id": "s9", "type": "pin", "x": 1021, "y": 315, "label": "X02402:9"},
+    {"id": "s10", "type": "pin", "x": 1137, "y": 315, "label": "X02402:10"},
+    {"id": "x3", "type": "pin", "x": 323, "y": 368, "label": "-X202:3"},
+    {"id": "x4", "type": "pin", "x": 440, "y": 368, "label": "-X202:4"},
+    {"id": "x5", "type": "pin", "x": 557, "y": 368, "label": "-X202:5"},
+    {"id": "x6", "type": "pin", "x": 673, "y": 368, "label": "-X202:6"},
+    {"id": "x7", "type": "pin", "x": 789, "y": 368, "label": "-X202:7"},
+    {"id": "x8", "type": "pin", "x": 905, "y": 368, "label": "-X202:8"},
+    {"id": "x9", "type": "pin", "x": 1021, "y": 368, "label": "-X202:9"},
+    {"id": "x10", "type": "pin", "x": 1137, "y": 368, "label": "-X202:10"},
+    {"id": "r4", "type": "res", "x": 440, "y": 400, "label": ""},
+    {"id": "r5", "type": "res", "x": 557, "y": 400, "label": ""},
+    {"id": "r6", "type": "res", "x": 673, "y": 400, "label": ""},
+    {"id": "r7", "type": "res", "x": 789, "y": 400, "label": ""},
+    {"id": "h4", "type": "led", "x": 440, "y": 432, "label": "", "comment": "<2>"},
+    {"id": "h5", "type": "led", "x": 557, "y": 432, "label": "", "comment": "<3>"},
+    {"id": "h6", "type": "led", "x": 673, "y": 432, "label": "", "comment": "<4>"},
+    {"id": "h7", "type": "led", "x": 789, "y": 432, "label": "", "comment": "<5>/<6>"},
+    {"id": "bar", "type": "box", "x": 305, "y": 440, "w": 60, "h": 330, "label": "", "comment": "",
+     "text": "LED-\nBar", "pins": [
+       {"name": "IN", "side": "n", "x": 323, "y": 440}, {"name": "GND", "side": "e", "x": 365, "y": 467},
+       {"name": "D", "side": "e", "x": 365, "y": 600}]},
+    {"id": "drv", "type": "box", "x": 433, "y": 495, "w": 67, "h": 235, "label": "", "comment": "",
+     "text": "Treiber\ndriver", "pins": [
+       {"name": "D", "side": "w", "x": 433, "y": 600}, {"name": "+12V", "side": "n", "x": 470, "y": 495}]},
+    {"id": "psu", "type": "box", "x": 752, "y": 460, "w": 56, "h": 80, "label": "", "comment": "",
+     "text": "GND\n+12V", "pins": [
+       {"name": "GND", "side": "n", "x": 789, "y": 460}, {"name": "GND2", "side": "w", "x": 752, "y": 467},
+       {"name": "+12V", "side": "w", "x": 752, "y": 490}]},
+    {"id": "y2", "type": "pin", "x": 906, "y": 513, "rot": 180, "label": "-X206:2"},
+    {"id": "y1", "type": "pin", "x": 945, "y": 513, "rot": 180, "label": "-X206:1"},
+    {"id": "y4", "type": "pin", "x": 1023, "y": 513, "rot": 180, "label": "-X206:4"},
+    {"id": "y3", "type": "pin", "x": 1062, "y": 513, "rot": 180, "label": "-X206:3"},
+    {"id": "y6", "type": "pin", "x": 1139, "y": 513, "rot": 180, "label": "-X206:6"},
+    {"id": "y5", "type": "pin", "x": 1178, "y": 513, "rot": 180, "label": "-X206:5"},
+    {"id": "g1", "type": "gnd", "x": 868, "y": 482, "label": ""}
+  ],
+  "outlines": [
+    {"x": 270, "y": 370, "w": 945, "h": 420, "label": "-A7", "dashed": true}
+  ],
+  "nets": [
+    {"nodes": ["a52:A0.0", "s3:1"]}, {"nodes": ["s3:2", "x3:1"]}, {"nodes": ["x3:2", "bar:IN"]},
+    {"nodes": ["a52:A0.1", "s4:1"]}, {"nodes": ["s4:2", "x4:1"]}, {"nodes": ["x4:2", "r4:1"]}, {"nodes": ["r4:2", "h4:1"]},
+    {"nodes": ["a52:A0.2", "s5:1"]}, {"nodes": ["s5:2", "x5:1"]}, {"nodes": ["x5:2", "r5:1"]}, {"nodes": ["r5:2", "h5:1"]},
+    {"nodes": ["a52:A0.3", "s6:1"]}, {"nodes": ["s6:2", "x6:1"]}, {"nodes": ["x6:2", "r6:1"]}, {"nodes": ["r6:2", "h6:1"]},
+    {"nodes": ["a52:A0.4", "s7:1"]}, {"nodes": ["s7:2", "x7:1"]}, {"nodes": ["x7:2", "r7:1"]}, {"nodes": ["r7:2", "h7:1"]},
+    {"nodes": ["h4:2", "h5:2", "h6:2", "h7:2", "psu:GND"], "name": "GND"},
+    {"nodes": ["bar:GND", "psu:GND2"], "name": "GND"},
+    {"nodes": ["bar:D", "drv:D"]},
+    {"nodes": ["drv:+12V", "psu:+12V"], "name": "+12V"},
+    {"nodes": ["a52:A0.5", "s8:1"]}, {"nodes": ["s8:2", "x8:1"]}, {"nodes": ["x8:2", "y2:1"]},
+    {"nodes": ["a52:A0.6", "s9:1"]}, {"nodes": ["s9:2", "x9:1"]}, {"nodes": ["x9:2", "y4:1"]},
+    {"nodes": ["a52:A0.7", "s10:1"]}, {"nodes": ["s10:2", "x10:1"]}, {"nodes": ["x10:2", "y6:1"]},
+    {"nodes": ["g1:GND", "y1:1", "y3:1", "y5:1"], "name": "0V"}
+  ],
+  "texts": [
+    {"x": 312, "y": 122, "text": "<2>"}, {"x": 428, "y": 122, "text": "<3>"}, {"x": 545, "y": 122, "text": "<4>"},
+    {"x": 662, "y": 122, "text": "<5>"}, {"x": 778, "y": 122, "text": "<6>"}, {"x": 222, "y": 590, "text": "<1>"},
+    {"x": 1050, "y": 1016, "text": "<100>"},
+    {"x": 1420, "y": 132, "text": "1 Stromsteuertanzeige / actual value of current"},
+    {"x": 1420, "y": 171, "text": "2 LED Hauptantrieb EIN / LED main drive ON"},
+    {"x": 1420, "y": 209, "text": "3 LED Späneförderer (FREI) / LED chip conveyor (free)"},
+    {"x": 1420, "y": 248, "text": "4 LED Kühlmittel / LED coolant"},
+    {"x": 1420, "y": 287, "text": "5 LED Einzelstück (FREI) / LED single part (free)"},
+    {"x": 1420, "y": 326, "text": "6 LED Beladestart (FREI) / LED handling part (free)"}
+  ],
+  "uncertain": ["internal wiring between LED bar graph and its driver inside -A7 simplified to one link"]
+}

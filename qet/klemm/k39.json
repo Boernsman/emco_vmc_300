@@ -1,0 +1,20 @@
+{
+  "pdf_page": 39,
+  "strip": "=1FV2.U1-X0",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "20", "of": "21",
+            "title_de": "KLEMMEN-PLAN Versorgung BUS Teilapparat TANI", "title_en": "terminal strip supply BUS indexing head TANI",
+            "date": "16.12.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D",
+            "revisions": ["1 Blatt neu 18.12.89 Nelwek"]},
+  "rows": [
+    {"terminal": "A1", "from": "", "xref": "=1FV2.G1/1.2", "to": "=1FV2.G1+1FU1-X100:U", "bridge": false, "signal": "Versorgung Teilapparat TANI 125"},
+    {"terminal": "A2", "from": "", "xref": "=1FV2.G1/1.2", "to": "=1FV2.G1+1FU1-X100:V", "bridge": false, "signal": "Versorgung Teilapparat TANI 125"},
+    {"terminal": "A3", "from": "", "xref": "=1FV2.G1/1.3", "to": "=1FV2.G1+1FU1-X100:W", "bridge": false, "signal": "Versorgung Teilapparat TANI 125"},
+    {"terminal": "L+", "from": "=1FC3.G1-X0:L+", "xref": "=1FV2.G1/1.2", "to": "", "bridge": false, "signal": "Zwischenkreisspannung"},
+    {"terminal": "L-", "from": "=1FC3.G1-X0:L-", "xref": "=1FV2.G1/1.3", "to": "", "bridge": false, "signal": "Zwischenkreisspannung"},
+    {"terminal": "PE", "from": "-PE:2", "xref": "=1FV2.G1/1.4", "to": "", "bridge": false, "signal": "Schutzerdung Steller"},
+    {"terminal": "PE", "from": "", "xref": "=1FV2.G1/1.3", "to": "=1FV2.G1+1FU1-X100:P", "bridge": false, "signal": "Schutzerdung Teilapparat"}
+  ],
+  "notes": ["Bemerkung: 'Versorgung Teilapparat TANI 125' bracket spans A1-A3, 'Zwischenkreisspannung' bracket spans L+/L-", "no bridge drawn between the two PE terminals (unlike page 35)"],
+  "uncertain": ["L+/L- from printed '=1FC3.G1-X0:L+/-' (page 35 has =1FC3.U1-X0 -> =1FV2.U1-X0, so likely means =1FC3.U1-X0); copied as printed", "A3 to printed 'X100:N'-like, read as X100:W", "last PE to printed '...X100:P' (probably PE truncated)", "PE row 1 from printed '-PE:2' (likely +1FL1-PE:2)", "xref /1.4 on first PE row", "revision 1 date read 18.12.89"]
+}

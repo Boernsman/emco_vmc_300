@@ -1,0 +1,21 @@
+<definition version="0.100.0" type="element" link_type="simple" width="140" height="100" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{70cc1e1d-f219-6bea-1bef-58caa975d2c8}"/>
+<names><name lang="en">Device p31_t2</name><name lang="de">Gerät p31_t2</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="120" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="60" y1="-10" x2="60" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="7" text="PRI" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="60" y1="80" x2="60" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="78" text="SEC" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="120" y1="40" x2="130" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="109" y="42" text="18V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="3-winding" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="35" text="transformer" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{75850b15-8dcc-c1a1-5a7d-411a8b7562eb}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{4bf70ef9-b98c-2e7c-4fe2-cc4e0b50365a}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{a86ecea5-da27-364e-1287-32d004f22ad2}" name="PRI" x="60" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{2d71527f-d327-efa8-c520-c1f9ec472727}" name="SEC" x="60" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{9d540bbf-f01b-33eb-ec31-0f88427e1b88}" name="18V" x="130" y="40" orientation="e" type="Generic"/>
+</description>
+</definition>

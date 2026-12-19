@@ -1,0 +1,958 @@
+{
+ "pdf_page": 69,
+ "sheet": {
+  "plant": "=1FB1.M1",
+  "location": "+1FL1",
+  "blatt": "2",
+  "of": "3",
+  "title_de": "HAUPTANTRIEB STEUERUNG",
+  "title_en": "main drive control part",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "20.11.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Signalquerv. SH1,Sh1 neu 18.12.89 Nelwek",
+   "2 Anl.=1FD1.M1-K1/R1/R2/.. neu 05.04.90 Nelwek 014252",
+   "3 Vb. X11:25 -> .U1-X1:22 entf 23.10.90 Nelwek"
+  ]
+ },
+ "frame": {
+  "x1": 41,
+  "x8": 1417,
+  "ytop": 80,
+  "ybottom": 1035
+ },
+ "elements": [
+  {
+   "id": "a21",
+   "type": "box",
+   "x": 217,
+   "y": 168,
+   "w": 375,
+   "h": 115,
+   "label": "=1FA0.M1+1FP1-A21",
+   "comment": "",
+   "text": "MESZKREISBAUGRUPPE II",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "SH",
+     "side": "s",
+     "x": 300,
+     "y": 283
+    },
+    {
+     "name": "1",
+     "side": "s",
+     "x": 339,
+     "y": 283
+    },
+    {
+     "name": "14",
+     "side": "s",
+     "x": 382,
+     "y": 283
+    },
+    {
+     "name": "4",
+     "side": "s",
+     "x": 461,
+     "y": 283
+    },
+    {
+     "name": "17",
+     "side": "s",
+     "x": 499,
+     "y": 283
+    }
+   ]
+  },
+  {
+   "id": "psh",
+   "type": "pin",
+   "x": 300,
+   "y": 297,
+   "label": "=1FA0.M1+1FP1-X141.2:SH"
+  },
+  {
+   "id": "p1",
+   "type": "pin",
+   "x": 339,
+   "y": 297,
+   "label": "=1FA0.M1+1FP1-X141.2:1"
+  },
+  {
+   "id": "p14",
+   "type": "pin",
+   "x": 382,
+   "y": 297,
+   "label": "=1FA0.M1+1FP1-X141.2:14"
+  },
+  {
+   "id": "p4",
+   "type": "pin",
+   "x": 461,
+   "y": 297,
+   "label": "=1FA0.M1+1FP1-X141.2:4"
+  },
+  {
+   "id": "p17",
+   "type": "pin",
+   "x": 499,
+   "y": 297,
+   "label": "=1FA0.M1+1FP1-X141.2:17"
+  },
+  {
+   "id": "rsh1",
+   "type": "ref",
+   "x": 530,
+   "y": 348,
+   "label": "SH1/=1FV2.M1/1.2"
+  },
+  {
+   "id": "x11_25",
+   "type": "terminal",
+   "x": 300,
+   "y": 405,
+   "label": "-X11:25"
+  },
+  {
+   "id": "rsh2",
+   "type": "ref",
+   "x": 583,
+   "y": 418,
+   "label": "Sh1/=1FV2.M1/1.2"
+  },
+  {
+   "id": "x11_1",
+   "type": "terminal",
+   "x": 105,
+   "y": 487,
+   "label": "-X11:1"
+  },
+  {
+   "id": "rrfg1",
+   "type": "ref",
+   "x": 105,
+   "y": 425,
+   "rot": 270,
+   "label": "RFG/=1FA0.M1/5.5"
+  },
+  {
+   "id": "rrfg2",
+   "type": "ref",
+   "x": 105,
+   "y": 548,
+   "rot": 90,
+   "label": "RFG/=1FC1.M1/1.1"
+  },
+  {
+   "id": "x11_24",
+   "type": "terminal",
+   "x": 382,
+   "y": 382,
+   "label": "-X11:24"
+  },
+  {
+   "id": "x11_23",
+   "type": "terminal",
+   "x": 461,
+   "y": 382,
+   "label": "-X11:23"
+  },
+  {
+   "id": "x11_22",
+   "type": "terminal",
+   "x": 499,
+   "y": 382,
+   "label": "-X11:22"
+  },
+  {
+   "id": "ka",
+   "type": "no",
+   "x": 382,
+   "y": 530,
+   "label": "=1FA1.C1-K1",
+   "comment": "43-44 =1FA1.M1/1.4"
+  },
+  {
+   "id": "v1",
+   "type": "diode",
+   "x": 605,
+   "y": 620,
+   "rot": 270,
+   "label": "-V1",
+   "comment": "1N4007"
+  },
+  {
+   "id": "kb",
+   "type": "no",
+   "x": 756,
+   "y": 530,
+   "label": "=1FA1.C1-K1",
+   "comment": "13-14 =1FA1.M1/1.4"
+  },
+  {
+   "id": "rif",
+   "type": "ref",
+   "x": 905,
+   "y": 196,
+   "label": "IF/3.3"
+  },
+  {
+   "id": "rnist",
+   "type": "ref",
+   "x": 905,
+   "y": 255,
+   "label": "nistC/3.3"
+  },
+  {
+   "id": "k1c",
+   "type": "co",
+   "x": 1095,
+   "y": 362,
+   "label": "=1FD1.M1-K1",
+   "comment": "21-22/24 /1.4"
+  },
+  {
+   "id": "r3",
+   "type": "res",
+   "x": 950,
+   "y": 447,
+   "label": "=1FD1.M1-R3",
+   "comment": "560E"
+  },
+  {
+   "id": "r4",
+   "type": "res",
+   "x": 1105,
+   "y": 447,
+   "label": "=1FD1.M1-R4",
+   "comment": "560E"
+  },
+  {
+   "id": "k1a",
+   "type": "co",
+   "x": 958,
+   "y": 515,
+   "rot": 180,
+   "label": "=1FD1.M1-K1",
+   "comment": "31-32/34 /1.4"
+  },
+  {
+   "id": "k1b",
+   "type": "co",
+   "x": 1112,
+   "y": 515,
+   "rot": 180,
+   "label": "=1FD1.M1-K1",
+   "comment": "11-12/14 /1.4"
+  },
+  {
+   "id": "r2",
+   "type": "res",
+   "x": 1187,
+   "y": 560,
+   "rot": 270,
+   "label": "=1FD1.M1-R2",
+   "comment": "1200E"
+  },
+  {
+   "id": "r1",
+   "type": "res",
+   "x": 1187,
+   "y": 627,
+   "rot": 270,
+   "label": "=1FD1.M1-R1",
+   "comment": "1200E"
+  },
+  {
+   "id": "a1",
+   "type": "box",
+   "x": 240,
+   "y": 660,
+   "w": 1085,
+   "h": 105,
+   "label": "=1FB1.U1-A1",
+   "comment": "BUH 2-60/60-34-001-00",
+   "text": "Regler- u. Steuersatz\nX1:23 BSn, 12 RFG, 19/18 op-amp -/+ (nsoll->20), 22 SE\n11 IF, 5 nistC, 14/15 IB-soll EXT1/2, 16 +10V, 17 -10V, 7 BSa, 8 MA",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X1:23",
+     "side": "n",
+     "x": 346,
+     "y": 660
+    },
+    {
+     "name": "X1:24",
+     "side": "n",
+     "x": 366,
+     "y": 660
+    },
+    {
+     "name": "X1:12",
+     "side": "n",
+     "x": 387,
+     "y": 660
+    },
+    {
+     "name": "X1:19",
+     "side": "n",
+     "x": 461,
+     "y": 660
+    },
+    {
+     "name": "X1:18",
+     "side": "n",
+     "x": 499,
+     "y": 660
+    },
+    {
+     "name": "X1:20",
+     "side": "n",
+     "x": 522,
+     "y": 660
+    },
+    {
+     "name": "X1:21",
+     "side": "n",
+     "x": 542,
+     "y": 660
+    },
+    {
+     "name": "X1:22",
+     "side": "n",
+     "x": 561,
+     "y": 660
+    },
+    {
+     "name": "X1:11",
+     "side": "n",
+     "x": 756,
+     "y": 660
+    },
+    {
+     "name": "X1:5",
+     "side": "n",
+     "x": 815,
+     "y": 660
+    },
+    {
+     "name": "X1:14",
+     "side": "n",
+     "x": 992,
+     "y": 660
+    },
+    {
+     "name": "X1:15",
+     "side": "n",
+     "x": 1148,
+     "y": 660
+    },
+    {
+     "name": "X1:16",
+     "side": "n",
+     "x": 1227,
+     "y": 660
+    },
+    {
+     "name": "X1:17",
+     "side": "n",
+     "x": 1295,
+     "y": 660
+    },
+    {
+     "name": "X1:7",
+     "side": "s",
+     "x": 1082,
+     "y": 765
+    },
+    {
+     "name": "X1:8",
+     "side": "s",
+     "x": 1120,
+     "y": 765
+    },
+    {
+     "name": "X30:1",
+     "side": "s",
+     "x": 259,
+     "y": 765
+    },
+    {
+     "name": "X30:2",
+     "side": "s",
+     "x": 279,
+     "y": 765
+    },
+    {
+     "name": "X30:3",
+     "side": "s",
+     "x": 299,
+     "y": 765
+    },
+    {
+     "name": "X30:4",
+     "side": "s",
+     "x": 319,
+     "y": 765
+    },
+    {
+     "name": "X30:5",
+     "side": "s",
+     "x": 339,
+     "y": 765
+    },
+    {
+     "name": "X30:6",
+     "side": "s",
+     "x": 358,
+     "y": 765
+    },
+    {
+     "name": "X30:7",
+     "side": "s",
+     "x": 378,
+     "y": 765
+    },
+    {
+     "name": "X30:8",
+     "side": "s",
+     "x": 398,
+     "y": 765
+    },
+    {
+     "name": "X30:9",
+     "side": "s",
+     "x": 418,
+     "y": 765
+    },
+    {
+     "name": "X30:10",
+     "side": "s",
+     "x": 437,
+     "y": 765
+    }
+   ]
+  },
+  {
+   "id": "rv1",
+   "type": "ref",
+   "x": 259,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv2",
+   "type": "ref",
+   "x": 279,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv3",
+   "type": "ref",
+   "x": 299,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv4",
+   "type": "ref",
+   "x": 319,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv5",
+   "type": "ref",
+   "x": 339,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv6",
+   "type": "ref",
+   "x": 358,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv7",
+   "type": "ref",
+   "x": 378,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv8",
+   "type": "ref",
+   "x": 398,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv9",
+   "type": "ref",
+   "x": 418,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "rv10",
+   "type": "ref",
+   "x": 437,
+   "y": 805,
+   "rot": 90,
+   "label": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "id": "t27",
+   "type": "terminal",
+   "x": 1082,
+   "y": 834,
+   "label": "-X10:27"
+  },
+  {
+   "id": "t28",
+   "type": "terminal",
+   "x": 1120,
+   "y": 834,
+   "label": "-X10:28"
+  },
+  {
+   "id": "s1",
+   "type": "pin",
+   "x": 1085,
+   "y": 922,
+   "label": "=1FA0.M1+1FP1-X203:1"
+  },
+  {
+   "id": "s2",
+   "type": "pin",
+   "x": 1122,
+   "y": 922,
+   "label": "=1FA0.M1+1FP1-X203:2"
+  },
+  {
+   "id": "a7",
+   "type": "box",
+   "x": 1055,
+   "y": 930,
+   "w": 150,
+   "h": 90,
+   "label": "=1FA0.M1+1FP1-A7",
+   "comment": "",
+   "text": "ANZEIGE\nHAUPT-\nANTRIEB",
+   "pins": [
+    {
+     "name": "1",
+     "side": "n",
+     "x": 1085,
+     "y": 930
+    },
+    {
+     "name": "2",
+     "side": "n",
+     "x": 1122,
+     "y": 930
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "a21:SH",
+    "psh:1"
+   ]
+  },
+  {
+   "nodes": [
+    "psh:2",
+    "rsh1:1",
+    "x11_25:1"
+   ],
+   "name": "SH"
+  },
+  {
+   "nodes": [
+    "x11_25:2",
+    "rsh2:1"
+   ],
+   "name": "Sh1"
+  },
+  {
+   "nodes": [
+    "a21:1",
+    "p1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p1:2",
+    "x11_1:1",
+    "rrfg1:1"
+   ],
+   "name": "RFG +24V"
+  },
+  {
+   "nodes": [
+    "x11_1:2",
+    "rrfg2:1"
+   ],
+   "name": "RFG"
+  },
+  {
+   "nodes": [
+    "a21:14",
+    "p14:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p14:2",
+    "x11_24:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x11_24:2",
+    "ka:1"
+   ]
+  },
+  {
+   "nodes": [
+    "ka:2",
+    "a1:X1:12",
+    "v1:1"
+   ],
+   "name": "RFG"
+  },
+  {
+   "nodes": [
+    "a21:4",
+    "p4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p4:2",
+    "x11_23:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x11_23:2",
+    "a1:X1:19"
+   ]
+  },
+  {
+   "nodes": [
+    "a21:17",
+    "p17:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p17:2",
+    "x11_22:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x11_22:2",
+    "a1:X1:18"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X1:23",
+    "a1:X1:24"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X1:20",
+    "a1:X1:21"
+   ]
+  },
+  {
+   "nodes": [
+    "v1:2",
+    "kb:2",
+    "a1:X1:11"
+   ],
+   "name": "IF"
+  },
+  {
+   "nodes": [
+    "rif:1",
+    "kb:1"
+   ],
+   "name": "IF"
+  },
+  {
+   "nodes": [
+    "rnist:1",
+    "a1:X1:5"
+   ],
+   "name": "nistC"
+  },
+  {
+   "nodes": [
+    "k1c:C",
+    "r3:1",
+    "r4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "r3:2",
+    "k1a:C"
+   ]
+  },
+  {
+   "nodes": [
+    "k1a:NC",
+    "a1:X1:14",
+    "r2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "r4:2",
+    "k1b:C"
+   ]
+  },
+  {
+   "nodes": [
+    "k1b:NC",
+    "a1:X1:15",
+    "r1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "r1:2",
+    "a1:X1:16"
+   ],
+   "name": "+10V"
+  },
+  {
+   "nodes": [
+    "r2:2",
+    "a1:X1:17"
+   ],
+   "name": "-10V"
+  },
+  {
+   "nodes": [
+    "k1c:NC",
+    "a1:X1:7",
+    "t27:1"
+   ],
+   "name": "BSa"
+  },
+  {
+   "nodes": [
+    "t27:2",
+    "s1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s1:2",
+    "a7:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X1:8",
+    "t28:1"
+   ],
+   "name": "MA"
+  },
+  {
+   "nodes": [
+    "t28:2",
+    "s2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s2:2",
+    "a7:2"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:1",
+    "rv1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:2",
+    "rv2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:3",
+    "rv3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:4",
+    "rv4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:5",
+    "rv5:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:6",
+    "rv6:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:7",
+    "rv7:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:8",
+    "rv8:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:9",
+    "rv9:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a1:X30:10",
+    "rv10:1"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 330,
+   "y": 318,
+   "text": "gn"
+  },
+  {
+   "x": 370,
+   "y": 318,
+   "text": "ge"
+  },
+  {
+   "x": 450,
+   "y": 318,
+   "text": "ws"
+  },
+  {
+   "x": 490,
+   "y": 318,
+   "text": "br"
+  },
+  {
+   "x": 450,
+   "y": 455,
+   "text": "ws"
+  },
+  {
+   "x": 490,
+   "y": 455,
+   "text": "br"
+  },
+  {
+   "x": 205,
+   "y": 385,
+   "text": "+1FL1-X11"
+  },
+  {
+   "x": 212,
+   "y": 468,
+   "text": "+1FL1-X11"
+  },
+  {
+   "x": 222,
+   "y": 492,
+   "text": "RFG +24V"
+  },
+  {
+   "x": 988,
+   "y": 825,
+   "text": "+1FL1-X10"
+  },
+  {
+   "x": 980,
+   "y": 775,
+   "text": "=1FB1.U1-X1"
+  },
+  {
+   "x": 168,
+   "y": 795,
+   "text": "=1FB1.U1-X30"
+  },
+  {
+   "x": 290,
+   "y": 832,
+   "text": "VBUS/=1FA1.C1/1.4"
+  },
+  {
+   "x": 600,
+   "y": 728,
+   "text": "BUH 2-60/60-34-001-00"
+  },
+  {
+   "x": 600,
+   "y": 748,
+   "text": "Regler- u. Steuersatz"
+  },
+  {
+   "x": 430,
+   "y": 440,
+   "text": "cable shield (ws/br) tied to X11:25"
+  },
+  {
+   "x": 1065,
+   "y": 1013,
+   "text": "<100>"
+  }
+ ],
+ "uncertain": [
+  "SCAN IS UPSIDE DOWN: qet/scans/r150/p-69.jpg is rotated 180 deg; all coordinates here refer to the 180-deg-rotated (truly upright) image, i.e. x' = 1719 - x, y' = 1208 - y of the r150 file",
+  "Sheet date read 20.11.90 (could be 20.11.88); revision 1 date 18.12.89 vs 16.12.89",
+  "A1 (=1FB1.U1, BUH 2-60/60-34-001-00) modelled as one box; internal op-amp (19 -, 18 +, output nsoll to 20) not modelled; bridges 23-24 and 20-21 drawn above the terminals",
+  "X1:22 (SE) has no wire (revision 3 removed X11:25 -> U1-X1:22)",
+  "X30:1..10 go to a bus line VBUS/=1FA1.C1/1.4; modelled as one ref per pin",
+  "Shield of the lower ws/br cable section (ellipse) connected to X11:25 not modelled as element; SH1/Sh1 refs as printed (upper/lower case differ on drawing)",
+  "=1FD1.M1-K1 contacts 31-32 and 11-12 drawn with common on top (rot 180); NO 34/14 unwired; 21-22/24: 22 wired to X1:7 BSa via loop on the right",
+  "Pin x positions of ws/br in X141.2 (458/497) vs A1 X1:19/18 (464/502) averaged"
+ ]
+}

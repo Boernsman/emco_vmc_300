@@ -1,0 +1,56 @@
+# EMCO VMC 300 – tool changer ("Werkzeugwender", =1FD1.M1)
+# Carousel turned by the spindle via a bevel gear while the head is at the top, above the normal
+# Z soft limit (LinuxCNC forum thread 50054). Sequence: nc_subroutines/vmc300_m6.ngc
+#
+# motion I/O used by the M6 remap:
+#   M64/M65 P3   raise the Z soft limit to [ATC]CHANGE_Z_LIMIT
+#   M68 E0 Q..   target pocket
+#   M64/M65 P4   start carousel move
+#   M66 P3       head at tool-change height (E0.3)
+#   M66 P4/P5/P6 carousel done / fault / referenced
+
+loadrt vmc300_atc names=atc
+loadrt mux2         names=mux.zlim,mux.zlimj
+loadrt conv_float_s32 names=conv.pocket
+addf atc          servo-thread
+addf mux.zlim     servo-thread
+addf mux.zlimj    servo-thread
+addf conv.pocket  servo-thread
+
+setp atc.pockets   [ATC]POCKETS
+setp atc.fast-rpm  [ATC]FAST_RPM
+setp atc.slow-rpm  [ATC]SLOW_RPM
+setp atc.timeout   [ATC]TIMEOUT
+
+# ---------------------------------------------------------------- sensors (also shown on the screen)
+net atc-strobe      => atc.strobe                                  # E0.1 B1
+net atc-pos1        => atc.pos1                                    # E0.2 B2
+net atc-precontrol  => atc.precontrol                              # E0.4 B3
+net atc-zpos        => atc.z-top motion.digital-in-03              # E0.3 head at change height [TBD-M]
+net machine-is-enabled => atc.enable
+
+# ---------------------------------------------------------------- command from the M6 remap
+net atc-target-f    <= motion.analog-out-00 => conv.pocket.in
+net atc-target      <= conv.pocket.out      => atc.target
+net atc-start       <= motion.digital-out-04 => atc.start
+net atc-done        <= atc.done  => motion.digital-in-04
+net atc-fault       <= atc.fault => motion.digital-in-05
+net atc-homed       <= atc.homed => motion.digital-in-06
+
+# ---------------------------------------------------------------- spindle drive (spindle.hal) + K1
+net atc-active      <= atc.active
+net atc-speed       <= atc.speed
+net atc-torque-limit <= atc.torque-limit => [HMOT](CARD0).7i84.0.2.output-01   # =1FD1.M1-K1 Momentenbegrenzung [TBD-M]
+
+# ---------------------------------------------------------------- Z soft limit raised only during M6
+setp mux.zlim.in0  [AXIS_Z]MAX_LIMIT
+setp mux.zlim.in1  [ATC]CHANGE_Z_LIMIT
+setp mux.zlimj.in0 [JOINT_2]MAX_LIMIT
+setp mux.zlimj.in1 [ATC]CHANGE_Z_LIMIT
+net atc-zlimit-sel <= motion.digital-out-03 => mux.zlim.sel mux.zlimj.sel
+net z-max-limit    <= mux.zlim.out  => ini.z.max_limit
+net z-max-limitj   <= mux.zlimj.out => ini.2.max_limit
+
+# ---------------------------------------------------------------- tool table handshake (remap does the work)
+net tool-prep-loop  iocontrol.0.tool-prepare => iocontrol.0.tool-prepared
+net tool-change-loop iocontrol.0.tool-change => iocontrol.0.tool-changed

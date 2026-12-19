@@ -1,0 +1,48 @@
+{
+  "pdf_page": 34,
+  "sheet": {
+    "plant": "=1FA0.B1", "location": "", "blatt": "4", "of": "5",
+    "title_de": "VERBRAUCHER 220V", "title_en": "consumer 220V",
+    "kind": "Übersichtsschaltplan / summary circuit diagram", "date": "05.01.89", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D", "revisions": []
+  },
+  "frame": {"x1": 66, "x8": 1418, "ytop": 63, "ybottom": 1036},
+  "elements": [
+    {"id": "r1", "type": "ref", "x": 245, "y": 357, "rot": 180, "label": "2L3N/3.6"},
+    {"id": "f1", "type": "fuse", "x": 343, "y": 435, "label": "=1FA0.E3-F1", "comment": "2.5A"},
+    {"id": "m1", "type": "motor1", "x": 343, "y": 850, "label": "=1FA0.E3-E1", "comment": "220/380V 35W\n50/60Hz, drives fan (mech.)"},
+    {"id": "k1", "type": "no", "x": 557, "y": 687, "label": "=1FN1.E3-K1", "comment": ""},
+    {"id": "h1", "type": "lamp", "x": 557, "y": 860, "label": "=1FN1.E3-H1", "comment": "rotating warning light"},
+    {"id": "f2", "type": "fuse", "x": 784, "y": 590, "label": "=1FA0.E3-F2", "comment": "2.5A"},
+    {"id": "m2", "type": "motor1", "x": 787, "y": 845, "label": "=1FA1.E3-E1", "comment": "220V\n50/60Hz, drives fan (mech.)"},
+    {"id": "m3", "type": "motor1", "x": 1040, "y": 845, "label": "=1FB1.E3-E1", "comment": "220V\n50/60Hz, drives fan (mech.)"},
+    {"id": "a1", "type": "box", "x": 1215, "y": 820, "w": 118, "h": 67, "label": "=1FB1.U1-A1", "dashed": true,
+     "comment": "", "text": "=1FB1.U1-X28", "pins": [{"name": "X28", "side": "n", "x": 1267, "y": 820}]}
+  ],
+  "outlines": [],
+  "nets": [
+    {"nodes": ["r1:1", "f1:1"], "name": "2L3"},
+    {"nodes": ["f1:2", "m1:1", "k1:1", "f2:1", "a1:X28"]},
+    {"nodes": ["k1:2", "h1:1"]},
+    {"nodes": ["f2:2", "m2:1", "m3:1"]}
+  ],
+  "texts": [
+    {"x": 288, "y": 330, "text": "380/220V 3/N/PE ~ 50/60Hz"},
+    {"x": 298, "y": 370, "text": "2L3"},
+    {"x": 330, "y": 930, "text": "(fan)"}, {"x": 775, "y": 925, "text": "(fan)"}, {"x": 1028, "y": 925, "text": "(fan)"},
+    {"x": 337, "y": 972, "text": "<1>"}, {"x": 548, "y": 972, "text": "<2>"}, {"x": 778, "y": 972, "text": "<3>"},
+    {"x": 1031, "y": 972, "text": "<4>"}, {"x": 1265, "y": 970, "text": "<5>"},
+    {"x": 1068, "y": 1010, "text": "<100>"},
+    {"x": 1462, "y": 122, "text": "1 Schranklüfter / fan panel"},
+    {"x": 1462, "y": 161, "text": "2 Rundumwarnleuchte / warning light"},
+    {"x": 1462, "y": 200, "text": "3 Lüfter BUC / fan BUC"},
+    {"x": 1462, "y": 239, "text": "4 Lüfter BUH / fan BUH"},
+    {"x": 1462, "y": 278, "text": "5 Versorgung Überwachung BUH / supply control BUH"}
+  ],
+  "uncertain": [
+    "incoming ref text poorly legible: read as 2L3N/3.6 (sheet 3 ref points to 2L3N/4.1)",
+    "Overview single-line: neutral returns not drawn; fans are mechanically coupled (dashed) to motors, shown only as text",
+    "=1FA1.E3-E1 and =1FB1.E3-E1 joined at motor top (diagonal wire) - both fed from F2",
+    "box text -1FB1.U1-X28 inside =1FB1.U1-A1 used as pin name X28"
+  ]
+}

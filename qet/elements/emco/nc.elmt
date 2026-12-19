@@ -1,0 +1,15 @@
+<definition version="0.100.0" type="element" link_type="slave" width="60" height="40" hotspot_x="20" hotspot_y="20">
+<uuid uuid="{7d4493e0-6492-370e-6bc9-9218735cc5e3}"/>
+<names><name lang="en">NC contact</name><name lang="de">Öffner</name></names>
+<kindInformations><kindInformation name="type">simple</kindInformation><kindInformation name="state">NC</kindInformation><kindInformation name="number">1</kindInformation></kindInformations>
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="-10" x2="-9" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="-11" y2="-12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="4" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{1108ac5f-1dd8-58aa-caa0-3fb1f19c94f1}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="4" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c8a65657-3b52-a80e-d232-068075c3fed3}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{71928053-9cb1-9e27-9fb4-42e96ecd538a}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{e633fb6a-b2bb-753b-7c43-26dbd9cdeaa6}" name="2" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

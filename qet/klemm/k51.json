@@ -1,0 +1,68 @@
+{
+ "pdf_page": 51,
+ "strip": "=1FA0.M1-X203",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=21",
+  "location": "+1FP1",
+  "blatt": "1",
+  "of": "8",
+  "title_de": "STECKERLEISTE EMCO Bedienteil",
+  "title_en": "frame connector EMCO operating device",
+  "date": "02.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "rows": [
+  {
+   "terminal": "1",
+   "from": "+1FL1-X10:13",
+   "xref": "=1FA0.M1/7.5",
+   "to": "",
+   "bridge": false,
+   "signal": "GND Versorgung EMCO-Bedienteil"
+  },
+  {
+   "terminal": "2",
+   "from": "",
+   "xref": "=1FA0.M1/7.8",
+   "to": "+1FL1-X10:27",
+   "bridge": false,
+   "signal": "Momentenanzeige HA"
+  },
+  {
+   "terminal": "3",
+   "from": "+1FL1-X10:2",
+   "xref": "=1FA0.M1/7.5",
+   "to": "",
+   "bridge": false,
+   "signal": "+24V Versorgung EMCO-Bedienteil"
+  },
+  {
+   "terminal": "4",
+   "from": "",
+   "xref": "=1FA0.M1/7.8",
+   "to": "+1FL1-X10:28",
+   "bridge": false,
+   "signal": "Momentenanzeige HA"
+  },
+  {
+   "terminal": "5",
+   "from": "",
+   "xref": "=1FA0.M1/7.5",
+   "to": "",
+   "bridge": false,
+   "signal": "(Pin frei)"
+  }
+ ],
+ "notes": [
+  "Bemerkung: 'GND  Versorgung EMCO-Bedienteil' / 'Momentenanzeige HA' / '+24V Versorgung' / 'Momentenanzeige HA' / '(Pin frei)'; 'Versorgung EMCO-Bedienteil' is underlined with a vertical bar down to '(Pin frei)'"
+ ],
+ "uncertain": [
+  "xref 7.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
+  "'HA' could be 'HR' (plotter A/R); HA = Hauptantrieb assumed",
+  "'Versorgung EMCO-Bedienteil' appended to terminal 3 signal by bracket interpretation",
+  "sheet 'of' read 8"
+ ]
+}

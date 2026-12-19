@@ -1,0 +1,15 @@
+{
+  "pdf_page": 43,
+  "strip": "=1FA0.M1-X121",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=11", "location": "+1FP1", "blatt": "1", "of": "2",
+            "title_de": "KLEMMENPLAN Versorgung SINUMERIK 810M", "title_en": "terminal strip supply SINUMERIC 810M",
+            "date": "08.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": []},
+  "rows": [
+    {"terminal": "+24V", "from": "=1FA0.M1-F4", "xref": "=1FA0.M1/5.2", "to": "", "bridge": false, "signal": "Steuerung SINUMERIK 810M +24V"},
+    {"terminal": "PE", "from": "+1FL1-PE:1", "xref": "=1FA0.M1/5.3", "to": "", "bridge": false, "signal": "Steuerung SINUMERIK 810M PE"},
+    {"terminal": "0V", "from": "+1FL1-X10:13", "xref": "=1FA0.M1/5.3", "to": "", "bridge": false, "signal": "Steuerung SINUMERIK 810M GND"}
+  ],
+  "notes": [],
+  "uncertain": ["xrefs very blurred: first read /5.2 (could be /5.3), others /5.3; 'M1' assumed from strip designation", "date '08.03.89' (first digit 6 or 8)", "terminal '0V' printed as 'ØV'"]
+}

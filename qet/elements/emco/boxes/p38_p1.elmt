@@ -1,0 +1,17 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="60" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{6cf4e289-c569-869e-3853-721c6ce6dd4a}"/>
+<names><name lang="en">Device p38_p1</name><name lang="de">Gerät p38_p1</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="40" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="10" y1="-10" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="11" y="7" text="x1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="30" y1="-10" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="31" y="7" text="x2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="h" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3621410f-8525-ce1f-404b-d2e6a764537c}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{465bcb1b-7c54-024a-75b5-5eed840e8957}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{1844002b-94f2-f09b-3b81-e897f0ef351e}" name="x1" x="10" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{3b218e5a-943d-1699-eea3-a52556011199}" name="x2" x="30" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

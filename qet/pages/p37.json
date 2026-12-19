@@ -1,0 +1,74 @@
+{
+  "pdf_page": 37,
+  "sheet": {
+    "plant": "=1FA0.E0", "location": "+1FL1", "blatt": "1", "of": "1",
+    "title_de": "VERBRAUCHER 220V", "title_en": "consumer 220V",
+    "kind": "Stromlaufplan / circuit diagram", "date": "20.02.89", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D", "revisions": []
+  },
+  "frame": {"x1": 63, "x8": 1413, "ytop": 70, "ybottom": 1045},
+  "elements": [
+    {"id": "rl1", "type": "ref", "x": 255, "y": 150, "rot": 180, "label": "2L10/=1FA0.C0/1.4"},
+    {"id": "rl2", "type": "ref", "x": 255, "y": 170, "rot": 180, "label": "2L2/=1FA0.C0/1.4"},
+    {"id": "rl3", "type": "ref", "x": 255, "y": 188, "rot": 180, "label": "2L3/=1FA0.C0/1.4"},
+    {"id": "rn", "type": "ref", "x": 255, "y": 228, "rot": 180, "label": "N/=1FA0.C0/1.4"},
+    {"id": "rpe2", "type": "ref", "x": 255, "y": 266, "rot": 180, "label": "PE2/=1FA0.C0/1.3"},
+    {"id": "rpe1", "type": "ref", "x": 255, "y": 303, "rot": 180, "label": "PE1/=1FA0.C0/1.4"},
+    {"id": "ol3", "type": "ref", "x": 1240, "y": 188, "label": "2L3/=1FA1.C1/1.5"},
+    {"id": "on", "type": "ref", "x": 1240, "y": 228, "label": "N/=1FA1.C1/1.5"},
+    {"id": "ope2", "type": "ref", "x": 1240, "y": 266, "label": "PE2/=1FA1.C1/1.2"},
+    {"id": "ope1", "type": "ref", "x": 1240, "y": 303, "label": "PE1/=1FA0.M1/1.2"},
+    {"id": "t1", "type": "terminal", "x": 390, "y": 188, "label": "-X2:1"},
+    {"id": "t10", "type": "terminal", "x": 428, "y": 228, "label": "-X2:10"},
+    {"id": "t11", "type": "terminal", "x": 642, "y": 228, "label": "-X2:11"},
+    {"id": "t12", "type": "terminal", "x": 912, "y": 228, "label": "-X2:12"},
+    {"id": "t13", "type": "terminal", "x": 1088, "y": 228, "label": "-X2:13"},
+    {"id": "m1", "type": "motor1", "x": 415, "y": 790, "label": "=1FA0.E3-E1",
+     "comment": "220/230V 0,25A 35W\n105m3/h, fan impeller"},
+    {"id": "pem", "type": "pe", "x": 467, "y": 762, "label": "", "comment": "PE of motor"},
+    {"id": "l1", "type": "choke", "x": 603, "y": 510, "label": "=1FA0.E1-L1", "comment": "220V 0,395A"},
+    {"id": "e1", "type": "lamp", "x": 603, "y": 795, "label": "=1FA0.E1+1FU1-E1", "comment": "220V 14W 0,06A\nfluorescent"},
+    {"id": "pel1", "type": "pe", "x": 683, "y": 497, "label": "", "comment": "PE of choke"},
+    {"id": "pee1", "type": "pe", "x": 683, "y": 775, "label": "", "comment": "PE of lamp"},
+    {"id": "l2", "type": "choke", "x": 877, "y": 505, "label": "=1FA0.E2-L1", "comment": "220V 0,395A"},
+    {"id": "e2", "type": "lamp", "x": 880, "y": 795, "label": "=1FA0.E2+1FU1-E1", "comment": "220V 14W 0,06A\nfluorescent"},
+    {"id": "pel2", "type": "pe", "x": 953, "y": 497, "label": "", "comment": "PE of choke"},
+    {"id": "pee2", "type": "pe", "x": 953, "y": 775, "label": "", "comment": "PE of lamp"},
+    {"id": "x10", "type": "box", "x": 1057, "y": 785, "w": 76, "h": 36, "label": "=1FA0.E2-X10",
+     "comment": "", "text": "socket", "dashed": true, "pins": [
+       {"name": "L", "side": "n", "x": 1072, "y": 785}, {"name": "N", "side": "n", "x": 1090, "y": 785},
+       {"name": "PE", "side": "n", "x": 1108, "y": 785}]}
+  ],
+  "outlines": [],
+  "nets": [
+    {"nodes": ["rl1:1", "l1:1"], "name": "2L1"},
+    {"nodes": ["l1:2", "e1:1"]},
+    {"nodes": ["rl2:1", "l2:1", "x10:L"], "name": "2L2"},
+    {"nodes": ["l2:2", "e2:1"]},
+    {"nodes": ["rl3:1", "t1:1", "ol3:1"], "name": "2L3"},
+    {"nodes": ["t1:2", "m1:1"]},
+    {"nodes": ["rn:1", "t10:1", "t11:1", "t12:1", "t13:1", "on:1"], "name": "N"},
+    {"nodes": ["t10:2", "m1:2"]},
+    {"nodes": ["t11:2", "e1:2"]},
+    {"nodes": ["t12:2", "e2:2"]},
+    {"nodes": ["t13:2", "x10:N"]},
+    {"nodes": ["rpe2:1", "pem:PE", "pel1:PE", "pee1:PE", "pel2:PE", "pee2:PE", "ope2:1"], "name": "PE"},
+    {"nodes": ["rpe1:1", "x10:PE", "ope1:1"], "name": "PE"}
+  ],
+  "texts": [
+    {"x": 272, "y": 135, "text": "2L1"}, {"x": 272, "y": 154, "text": "2L2"},
+    {"x": 272, "y": 172, "text": "2L3 +1FL1-X2"}, {"x": 398, "y": 190, "text": "+1FL1-X2"},
+    {"x": 410, "y": 978, "text": "<1>"}, {"x": 603, "y": 978, "text": "<2>"},
+    {"x": 873, "y": 978, "text": "<3>"}, {"x": 1068, "y": 978, "text": "<4>"},
+    {"x": 1062, "y": 1018, "text": "<100>"},
+    {"x": 1430, "y": 130, "text": "1 Schaltschranklüfter / fan electrical cabinet"},
+    {"x": 1430, "y": 169, "text": "2 Maschinenlampe / machine lamp"},
+    {"x": 1430, "y": 206, "text": "3 Maschinenlampe / machine lamp"},
+    {"x": 1430, "y": 246, "text": "4 Steckdose 220V / socket 220V"}
+  ],
+  "uncertain": [
+    "left reference of the top wire reads '2L10/=1FA0.C0/1.4' (wire itself labelled 2L1) - may be '2L1/'",
+    "PE connections of chokes, lamp housings and motor drawn as wires to the PE rail; modelled with pe elements",
+    "fan impeller of -E1 (mechanically coupled to motor) only noted in comment"
+  ]
+}

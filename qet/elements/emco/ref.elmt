@@ -1,0 +1,12 @@
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="20" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{092ef343-04ca-c02c-cbb2-3b291e083218}"/>
+<names><name lang="en">Sheet reference arrow</name><name lang="de">Blattverweis</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="-10" y1="0" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<polygon x1="0" y1="-4" x2="0" y2="4" x3="8" y3="0" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="10" y="-6" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{eed9b766-10ff-8f7e-d65a-4e9417f4f887}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="10" y="3" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{5562c316-e64d-f6e3-3ff3-e1793a63aa07}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{1285d284-8932-3465-f686-0eb66620b9a6}" name="1" x="-10" y="0" orientation="w" type="Generic"/>
+</description>
+</definition>

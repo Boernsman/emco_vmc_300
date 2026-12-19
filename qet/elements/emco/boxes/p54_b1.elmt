@@ -1,0 +1,48 @@
+<definition version="0.100.0" type="element" link_type="simple" width="270" height="100" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{d8265453-8a42-f6df-bda6-aba16aa0bcfe}"/>
+<names><name lang="en">Device p54_b1</name><name lang="de">Gerät p54_b1</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="250" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="20" y1="-10" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="21" y="7" text="X50:1 BSd" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="7" text="X50:2 Ukla" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="60" y1="-10" x2="60" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="7" text="X50:3 k" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="80" y1="-10" x2="80" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="81" y="7" text="X50:4 m" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="100" y1="-10" x2="100" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="101" y="7" text="X50:5 l" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="120" y1="-10" x2="120" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="121" y="7" text="X50:6 BSn3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="131" y="7" text="X50:7 U3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="150" y1="-10" x2="150" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="151" y="7" text="X50:8 BSn1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="170" y1="-10" x2="170" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="171" y="7" text="X50:9 U1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="190" y1="-10" x2="190" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="191" y="7" text="X50:10 U2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="210" y1="-10" x2="210" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="211" y="7" text="X50:11 BSn2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="230" y1="-10" x2="230" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="231" y="7" text="X50:12 Sh" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="G  Tacho u. Lagegeber" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="35" text="tacho-shaft encoder" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{66604c82-37c1-4320-6b95-a9e3d8c30a8a}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{1e40738e-d174-81e7-b776-b6cc20c88904}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{5491a76a-1727-4c63-4dd8-a8b244377c71}" name="X50:1 BSd" x="20" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{c36a8178-9107-fd50-5134-c01eabef954d}" name="X50:2 Ukla" x="40" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{33e1de2a-17d9-edb8-bbfc-60f5da88f6e1}" name="X50:3 k" x="60" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{61094cb8-5475-5582-e27e-13c4405f705d}" name="X50:4 m" x="80" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{fef254d6-f6f5-5caf-36d0-80962c89186b}" name="X50:5 l" x="100" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{9cb84361-136e-ea43-a11d-71430dc66c80}" name="X50:6 BSn3" x="120" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{912a06f3-a910-90c9-4dbc-b58a93cfd183}" name="X50:7 U3" x="130" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{ac571f5d-11b4-211f-d251-84e3bf0ae6bd}" name="X50:8 BSn1" x="150" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{85cbe0d3-e36f-16a8-e710-0235abb0163d}" name="X50:9 U1" x="170" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{f174954c-1635-ec9b-779a-b4c678245fbf}" name="X50:10 U2" x="190" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{ded9f6d8-e493-bd40-83b4-d92c5634af45}" name="X50:11 BSn2" x="210" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{2868a92d-70e9-99cd-daf4-ea32e0e22f73}" name="X50:12 Sh" x="230" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

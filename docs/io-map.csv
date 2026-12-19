@@ -1,0 +1,177 @@
+id;group;orig_address;function;orig_sheet_ref;orig_connector_pin;orig_field_pin;voltage;type;mesa_board;mesa_channel;hal_pin;status;notes
+DI00;digital in;E0.0;Not-Aus Numerik (E-stop chain OK);5.5;-A50 X02404 PIN 3;-X530 X0 PIN 2 (+24V PIN 3);24V DC;input;7i77;input-00;hm2_7i92.0.7i77.0.0.input-00;used;"new: feedback contact of the safety relay; E-stop no longer goes through the CNC"
+DI01;digital in;E0.1;Werkzeugwender Strobe;=1FD1.M1/1.2;-A50 X02404 PIN 4;-X530 X0 PIN 4 (+24V PIN 5);24V DC;input;7i77;input-01;hm2_7i92.0.7i77.0.0.input-01;used;
+DI02;digital in;E0.2;Werkzeugwender Position 1;=1FD1.M1/1.2;-A50 X02404 PIN 5;-X530 X0 PIN 6 (+24V PIN 7);24V DC;input;7i77;input-02;hm2_7i92.0.7i77.0.0.input-02;used;
+DI03;digital in;E0.3;Positionsüberwachung Z-Achse;=1FD1.M1/1.5;-A50 X02404 PIN 6;-X530 X0 PIN 8 (+24V PIN 9);24V DC;input;7i77;input-03;hm2_7i92.0.7i77.0.0.input-03;used;
+DI04;digital in;E0.4;Vorsteuerung B2;=1FD1.M1/1.3;-A50 X02404 PIN 7;-X530 X0 PIN 10 (+24V PIN 11);24V DC;input;7i77;input-04;hm2_7i92.0.7i77.0.0.input-04;used;
+DI05;digital in;E0.5;;;-A50 X02404 PIN 8;-X530 X0 PIN 12 (+24V PIN 13);24V DC;input;7i77;input-05;hm2_7i92.0.7i77.0.0.input-05;spare;
+DI06;digital in;E0.6;Fußschalter Spannmittel;=1FA1.M1/2.3;-A50 X02404 PIN 9;-X530 X0 PIN 14 (+24V PIN 15);24V DC;input;7i77;input-06;hm2_7i92.0.7i77.0.0.input-06;used;
+DI07;digital in;E0.7;Fußschalter Spannmittel;=1FA1.M1/2.2;-A50 X02404 PIN 10;-X530 X0 PIN 16 (+24V PIN 17);24V DC;input;7i77;input-07;hm2_7i92.0.7i77.0.0.input-07;used;
+DI08;digital in;E1.0;Brücke --> 24V;=1FA1.M1/2.4;-A50 X02404 PIN 11;-X530 X0 PIN 18 (+24V PIN 19);24V DC;input;7i77;input-08;hm2_7i92.0.7i77.0.0.input-08;used;bridge to +24V in original (always 1) - can be freed
+DI09;digital in;E1.1;Thermische Störung Hauptantrieb Lüfter;=1FB1.M1/1.2;-A50 X02404 PIN 12;-X530 X0 PIN 20 (+24V PIN 21);24V DC;input;7i77;input-09;hm2_7i92.0.7i77.0.0.input-09;used;
+DI10;digital in;E1.2;Thermische Störung Hauptantrieb;=1FB1.M1/1.3;-A50 X02404 PIN 13;-X530 X0 PIN 22 (+24V PIN 23);24V DC;input;7i77;input-10;hm2_7i92.0.7i77.0.0.input-10;used;
+DI11;digital in;E1.3;Thermische Störung Kühlmittelpumpe 1+2;=1FG0.M1/1.5;-A50 X02404 PIN 14;-X530 X0 PIN 24 (+24V PIN 25);24V DC;input;7i77;input-11;hm2_7i92.0.7i77.0.0.input-11;used;
+DI12;digital in;E1.4;Thermische Störung Schmiermittelpumpe;=1FH1.M1/1.7;-A50 X02404 PIN 15;-X530 X0 PIN 26 (+24V PIN 27);24V DC;input;7i77;input-12;hm2_7i92.0.7i77.0.0.input-12;used;
+DI13;digital in;E1.5;Druckschalter Spannmittel Zange;=1FA1.M1/1.6;-A50 X02404 PIN 16;-X530 X0 PIN 28 (+24V PIN 29);24V DC;input;7i77;input-13;hm2_7i92.0.7i77.0.0.input-13;used;
+DI14;digital in;E1.6;Druckschalter Spannmittel Futter;=1FA1.M1/1.5;-A50 X02404 PIN 17;-X530 X0 PIN 30 (+24V PIN 31);24V DC;input;7i77;input-14;hm2_7i92.0.7i77.0.0.input-14;used;
+DI15;digital in;E1.7;;;-A50 X02404 PIN 18;-X530 X0 PIN 32 (+24V PIN 33);24V DC;input;7i77;input-15;hm2_7i92.0.7i77.0.0.input-15;spare;
+DI16;digital in;E2.0;Teilapp. Ref TANI 125/ fertig TARM 125;=1FV2.M1/2.3;-A50 X02404 PIN 19;-X530 X0 PIN 34 (+24V PIN 35);24V DC;input;7i77;input-16;hm2_7i92.0.7i77.0.0.input-16;used;
+DI17;digital in;E2.1;Teilapparat Klemmung   TANI 125;=1FV2.M1/2.2;-A50 X02404 PIN 20;-X530 X0 PIN 36 (+24V PIN 37);24V DC;input;7i77;input-17;hm2_7i92.0.7i77.0.0.input-17;used;
+DI18;digital in;E2.2;Teilapparat Ready Bb   TANI 125;=1FV2.M1/1.5;-A50 X02404 PIN 21;-X530 X0 PIN 38 (+24V PIN 39);24V DC;input;7i77;input-18;hm2_7i92.0.7i77.0.0.input-18;used;
+DI19;digital in;E2.3;Störung Stromversorgung Antriebe;=1FA1.M1/1.2;-A50 X02404 PIN 22;-X530 X0 PIN 40 (+24V PIN 41);24V DC;input;7i77;input-19;hm2_7i92.0.7i77.0.0.input-19;used;
+DI20;digital in;E2.4;Ready Bb Achssteller X;=1FC1.M1/1.5;-A50 X02404 PIN 23;-X530 X0 PIN 42 (+24V PIN 43);24V DC;input;7i77;input-20;hm2_7i92.0.7i77.0.0.input-20;used;
+DI21;digital in;E2.5;Ready Bb Achssteller Y;=1FC2.M1/1.5;-A50 X02404 PIN 24;-X530 X0 PIN 44 (+24V PIN 45);24V DC;input;7i77;input-21;hm2_7i92.0.7i77.0.0.input-21;used;
+DI22;digital in;E2.6;Ready Bb Achssteller Z;=1FC3.M1/1.5;-A50 X02404 PIN 25;-X530 X0 PIN 46 (+24V PIN 47);24V DC;input;7i77;input-22;hm2_7i92.0.7i77.0.0.input-22;used;
+DI23;digital in;E2.7;Hauptantrieb Ready Bb;=1FB1.M1/3.6;-A50 X02404 PIN 26;-X530 X0 PIN 48 (+24V PIN 49);24V DC;input;7i77;input-23;hm2_7i92.0.7i77.0.0.input-23;used;
+DI24;digital in;E3.0;Hauptantrieb n = 0;=1FB1.M1/3.4;-A50 X02404 PIN 27;-X530 X0 PIN 51 (+24V PIN 52);24V DC;input;7i77;input-24;hm2_7i92.0.7i77.0.0.input-24;used;
+DI25;digital in;E3.1;;;-A50 X02404 PIN 28;-X530 X0 PIN 53 (+24V PIN 54);24V DC;input;7i77;input-25;hm2_7i92.0.7i77.0.0.input-25;spare;
+DI26;digital in;E3.2;Sicherheitsschaltung Tür;=1FP1.M1/1.6;-A50 X02404 PIN 29;-X530 X0 PIN 55 (+24V PIN 56);24V DC;input;7i77;input-26;hm2_7i92.0.7i77.0.0.input-26;used;
+DI27;digital in;E3.3;Schwimmerschalter Schmiermittelpumpe;=1FH1.M1/1.4;-A50 X02404 PIN 30;-X530 X0 PIN 57 (+24V PIN 58);24V DC;input;7i77;input-27;hm2_7i92.0.7i77.0.0.input-27;used;
+DI28;digital in;E3.4;Druckschalter Zentralschmierung;=1FH1.M1/1.5;-A50 X02404 PIN 31;-X530 X0 PIN 59 (+24V PIN 60);24V DC;input;7i77;input-28;hm2_7i92.0.7i77.0.0.input-28;used;
+DI29;digital in;E3.5;Endschalter Referenzpunkt X-Achse;=1FC1.M1/1.7;-A50 X02404 PIN 32;-X530 X0 PIN 61 (+24V PIN 62);24V DC;input;7i77;input-29;hm2_7i92.0.7i77.0.0.input-29;used;
+DI30;digital in;E3.6;Endschalter Referenzpunkt Y-Achse;=1FC2.M1/1.7;-A50 X02404 PIN 33;-X530 X0 PIN 63 (+24V PIN 64);24V DC;input;7i77;input-30;hm2_7i92.0.7i77.0.0.input-30;used;
+DI31;digital in;E3.7;Endschalter Referenzpunkt Z-Achse;=1FC3.M1/1.7;-A50 X02404 PIN 34;-X530 X0 PIN 65 (+24V PIN 66);24V DC;input;7i77;input-31;hm2_7i92.0.7i77.0.0.input-31;used;
+DI32;digital in (panel);E4.0;BEDIENFELD;=1FA0.M1/7.2;-A51 X02405 PIN 3;panel -A7 / =1FP1;24V DC;input;7i84;input-00;hm2_7i92.0.7i84.0.2.input-00;used;
+DI33;digital in (panel);E4.1;BEDIENFELD;=1FA0.M1/7.3;-A51 X02405 PIN 4;panel -A7 / =1FP1;24V DC;input;7i84;input-01;hm2_7i92.0.7i84.0.2.input-01;used;
+DI34;digital in (panel);E4.2;BEDIENFELD;=1FA0.M1/7.4;-A51 X02405 PIN 5;panel -A7 / =1FP1;24V DC;input;7i84;input-02;hm2_7i92.0.7i84.0.2.input-02;used;
+DI35;digital in (panel);E4.3;BEDIENFELD;=1FA0.M1/7.4;-A51 X02405 PIN 6;panel -A7 / =1FP1;24V DC;input;7i84;input-03;hm2_7i92.0.7i84.0.2.input-03;used;
+DI36;digital in (panel);E4.4;BEDIENFELD Taste Belade-start  (FREI);=1FA0.M1/7.5;-A51 X02405 PIN 7;panel -A7 / =1FP1;24V DC;input;7i84;input-04;hm2_7i92.0.7i84.0.2.input-04;spare;
+DI37;digital in (panel);E4.5;BEDIENFELD Schlüsselschalter;=1FA0.M1/7.5;-A51 X02405 PIN 8;panel -A7 / =1FP1;24V DC;input;7i84;input-05;hm2_7i92.0.7i84.0.2.input-05;used;
+DI38;digital in (panel);E4.6;BEDIENFELD Taste AUX - OFF;=1FA0.M1/7.6;-A51 X02405 PIN 9;panel -A7 / =1FP1;24V DC;input;7i84;input-06;hm2_7i92.0.7i84.0.2.input-06;used;
+DI39;digital in (panel);E4.7;BEDIENFELD Taste AUX - ON;=1FA0.M1/7.7;-A51 X02405 PIN 10;panel -A7 / =1FP1;24V DC;input;7i84;input-07;hm2_7i92.0.7i84.0.2.input-07;used;
+DI40;digital in (panel);E5.0;BEDIENFELD;=1FA0.M1/8.2;-A51 X02405 PIN 11;panel -A7 / =1FP1;24V DC;input;7i84;input-08;hm2_7i92.0.7i84.0.2.input-08;used;
+DI41;digital in (panel);E5.1;BEDIENFELD Cycle-Start od. Türautomatik;=1FA0.M1/8.3;-A51 X02405 PIN 12;panel -A7 / =1FP1;24V DC;input;7i84;input-09;hm2_7i92.0.7i84.0.2.input-09;used;
+DI42;digital in (panel);E5.2;BEDIENFELD Cycle-Start od. Türautomatik;=1FA0.M1/8.3;-A51 X02405 PIN 13;panel -A7 / =1FP1;24V DC;input;7i84;input-10;hm2_7i92.0.7i84.0.2.input-10;used;
+DI43;digital in (panel);E5.3;BEDIENFELD Overrideschalter Signal A;=1FA0.M1/8.4;-A51 X02405 PIN 14;panel -A7 / =1FP1;24V DC;input;7i84;input-11;hm2_7i92.0.7i84.0.2.input-11;used;5-bit code, decode in HAL
+DI44;digital in (panel);E5.4;BEDIENFELD Overrideschalter Signal B;=1FA0.M1/8.5;-A51 X02405 PIN 15;panel -A7 / =1FP1;24V DC;input;7i84;input-12;hm2_7i92.0.7i84.0.2.input-12;used;5-bit code, decode in HAL
+DI45;digital in (panel);E5.5;BEDIENFELD Overrideschalter Signal C;=1FA0.M1/8.5;-A51 X02405 PIN 16;panel -A7 / =1FP1;24V DC;input;7i84;input-13;hm2_7i92.0.7i84.0.2.input-13;used;5-bit code, decode in HAL
+DI46;digital in (panel);E5.6;BEDIENFELD Overrideschalter Signal D;=1FA0.M1/8.6;-A51 X02405 PIN 17;panel -A7 / =1FP1;24V DC;input;7i84;input-14;hm2_7i92.0.7i84.0.2.input-14;used;5-bit code, decode in HAL
+DI47;digital in (panel);E5.7;BEDIENFELD Overrideschalter Signal E;=1FA0.M1/8.6;-A51 X02405 PIN 18;panel -A7 / =1FP1;24V DC;input;7i84;input-15;hm2_7i92.0.7i84.0.2.input-15;used;5-bit code, decode in HAL
+DI48;digital in (panel);E6.0;;;-A51 X02405 PIN 19;panel -A7 / =1FP1;24V DC;input;7i84;input-16;hm2_7i92.0.7i84.0.2.input-16;spare;
+DI49;digital in (panel);E6.1;;;-A51 X02405 PIN 20;panel -A7 / =1FP1;24V DC;input;7i84;input-17;hm2_7i92.0.7i84.0.2.input-17;spare;
+DI50;digital in (panel);E6.2;;;-A51 X02405 PIN 21;panel -A7 / =1FP1;24V DC;input;7i84;input-18;hm2_7i92.0.7i84.0.2.input-18;spare;
+DI51;digital in (panel);E6.3;;;-A51 X02405 PIN 22;panel -A7 / =1FP1;24V DC;input;7i84;input-19;hm2_7i92.0.7i84.0.2.input-19;spare;
+DI52;digital in (panel);E6.4;;;-A51 X02405 PIN 23;panel -A7 / =1FP1;24V DC;input;7i84;input-20;hm2_7i92.0.7i84.0.2.input-20;spare;
+DI53;digital in (panel);E6.5;;;-A51 X02405 PIN 24;panel -A7 / =1FP1;24V DC;input;7i84;input-21;hm2_7i92.0.7i84.0.2.input-21;spare;
+DI54;digital in (panel);E6.6;;;-A51 X02405 PIN 25;panel -A7 / =1FP1;24V DC;input;7i84;input-22;hm2_7i92.0.7i84.0.2.input-22;spare;
+DI55;digital in (panel);E6.7;;;-A51 X02405 PIN 26;panel -A7 / =1FP1;24V DC;input;7i84;input-23;hm2_7i92.0.7i84.0.2.input-23;spare;
+DI56;digital in (panel);E7.0;;;-A51 X02405 PIN 27;panel -A7 / =1FP1;24V DC;input;7i84;input-24;hm2_7i92.0.7i84.0.2.input-24;spare;
+DI57;digital in (panel);E7.1;;;-A51 X02405 PIN 28;panel -A7 / =1FP1;24V DC;input;7i84;input-25;hm2_7i92.0.7i84.0.2.input-25;spare;
+DI58;digital in (panel);E7.2;;;-A51 X02405 PIN 29;panel -A7 / =1FP1;24V DC;input;7i84;input-26;hm2_7i92.0.7i84.0.2.input-26;spare;
+DI59;digital in (panel);E7.3;;;-A51 X02405 PIN 30;panel -A7 / =1FP1;24V DC;input;7i84;input-27;hm2_7i92.0.7i84.0.2.input-27;spare;
+DI60;digital in (panel);E7.4;;;-A51 X02405 PIN 31;panel -A7 / =1FP1;24V DC;input;7i84;input-28;hm2_7i92.0.7i84.0.2.input-28;spare;
+DI61;digital in (panel);E7.5;;;-A51 X02405 PIN 32;panel -A7 / =1FP1;24V DC;input;7i84;input-29;hm2_7i92.0.7i84.0.2.input-29;spare;
+DI62;digital in (panel);E7.6;;;-A51 X02405 PIN 33;panel -A7 / =1FP1;24V DC;input;7i84;input-30;hm2_7i92.0.7i84.0.2.input-30;spare;
+DI63;digital in (panel);E7.7;;;-A51 X02405 PIN 34;panel -A7 / =1FP1;24V DC;input;7i84;input-31;hm2_7i92.0.7i84.0.2.input-31;spare;
+DO_A0.0;digital out;A0.0;BEDIENFELD LED Hauptantrieb EIN;9.2;-A52 X02402 PIN 3;panel -A7 -X202;24V DC;output;7i77;output-08;hm2_7i92.0.7i77.0.0.output-08;used;
+DO_A0.1;digital out;A0.1;BEDIENFELD LED Späneförderer   (FREI);9.3;-A52 X02402 PIN 4;panel -A7 -X202;24V DC;output;7i77;output-09;hm2_7i92.0.7i77.0.0.output-09;spare;
+DO_A0.2;digital out;A0.2;BEDIENFELD LED Kühlmittel;9.3;-A52 X02402 PIN 5;panel -A7 -X202;24V DC;output;7i77;output-10;hm2_7i92.0.7i77.0.0.output-10;used;
+DO_A0.3;digital out;A0.3;BEDIENFELD LED Einzelstück   (FREI);9.4;-A52 X02402 PIN 6;panel -A7 -X202;24V DC;output;7i77;output-11;hm2_7i92.0.7i77.0.0.output-11;spare;
+DO_A0.4;digital out;A0.4;BEDIENFELD LED Beladestart   (FREI);9.4;-A52 X02402 PIN 7;panel -A7 -X202;24V DC;output;7i77;output-12;hm2_7i92.0.7i77.0.0.output-12;spare;
+DO_A0.5;digital out;A0.5;BEDIENFELD   (FREI);9.5;-A52 X02402 PIN 8;panel -A7 -X202;24V DC;output;7i77;output-13;hm2_7i92.0.7i77.0.0.output-13;spare;
+DO_A0.6;digital out;A0.6;BEDIENFELD   (FREI);9.6;-A52 X02402 PIN 9;panel -A7 -X202;24V DC;output;7i77;output-14;hm2_7i92.0.7i77.0.0.output-14;spare;
+DO_A0.7;digital out;A0.7;BEDIENFELD   (FREI);9.6;-A52 X02402 PIN 10;panel -A7 -X202;24V DC;output;7i77;output-15;hm2_7i92.0.7i77.0.0.output-15;spare;
+DO_A1.0;digital out;A1.0;;;-A52 X02402 PIN 11;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A1.1;digital out;A1.1;;;-A52 X02402 PIN 12;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A1.2;digital out;A1.2;;;-A52 X02402 PIN 13;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A1.3;digital out;A1.3;;;-A52 X02402 PIN 14;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A1.4;digital out;A1.4;;;-A52 X02402 PIN 15;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A1.5;digital out;A1.5;;;-A52 X02402 PIN 16;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A1.6;digital out;A1.6;;;-A52 X02402 PIN 17;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A1.7;digital out;A1.7;;;-A52 X02402 PIN 18;-X502 STECKER X0;24V DC;output;;;;spare;unused in original - not mapped
+DO_A2.0;digital out;A2.0;Stromversorgung Antriebe EIN;=1FA1.M1/1.4;-A52 X02402 PIN 19;-X502 PIN 2 (GND PIN 4);24V DC;output;7i77;output-00;hm2_7i92.0.7i77.0.0.output-00;used;
+DO_A2.1;digital out;A2.1;Leistung Kühlmittelpumpe 1;=1FG0.M1/1.2;-A52 X02402 PIN 20;-X502 PIN 5 (GND PIN 7);24V DC;output;7i77;output-01;hm2_7i92.0.7i77.0.0.output-01;used;
+DO_A2.2;digital out;A2.2;Leistung Schmiermittelpumpe;=1FH1.M1/1.2;-A52 X02402 PIN 21;-X502 PIN 8 (GND PIN 10);24V DC;output;7i77;output-02;hm2_7i92.0.7i77.0.0.output-02;used;
+DO_A2.3;digital out;A2.3;Leistung Kühlmittelpumpe 2;=1FG0.M1/1.4;-A52 X02402 PIN 22;-X502 PIN 11 (GND PIN 13);24V DC;output;7i77;output-03;hm2_7i92.0.7i77.0.0.output-03;used;
+DO_A2.4;digital out;A2.4;Werkzeugwender-Reinigung;=1FD1.M1/1.6;-A52 X02402 PIN 23;-X502 PIN 14 (GND PIN 16);24V DC;output;7i77;output-04;hm2_7i92.0.7i77.0.0.output-04;used;
+DO_A2.5;digital out;A2.5;Teilapp. Klemm. TANI 125/ Start TARM 125;=1FV1.M0/1.6;-A52 X02402 PIN 24;-X502 PIN 17 (GND PIN 19);24V DC;output;7i77;output-05;hm2_7i92.0.7i77.0.0.output-05;used;
+DO_A2.6;digital out;A2.6;Rundumwarnleuchte ein/aus;=1FN1.M1/1.2;-A52 X02402 PIN 25;-X502 PIN 20 (GND PIN 22);24V DC;output;7i77;output-06;hm2_7i92.0.7i77.0.0.output-06;used;
+DO_A2.7;digital out;A2.7;;;-A52 X02402 PIN 26;-X502 PIN 23 (GND PIN 25);24V DC;output;7i77;output-07;hm2_7i92.0.7i77.0.0.output-07;spare;
+DO_A3.0;digital out;A3.0;;;-A52 X02402 PIN 27;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A3.1;digital out;A3.1;;;-A52 X02402 PIN 28;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A3.2;digital out;A3.2;;;-A52 X02402 PIN 29;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A3.3;digital out;A3.3;;;-A52 X02402 PIN 30;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A3.4;digital out;A3.4;;;-A52 X02402 PIN 31;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A3.5;digital out;A3.5;;;-A52 X02402 PIN 32;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A3.6;digital out;A3.6;;;-A52 X02402 PIN 33;;24V DC;output;;;;spare;unused in original - not mapped
+DO_A3.7;digital out;A3.7;;;-A52 X02402 PIN 34;;24V DC;output;;;;spare;unused in original - not mapped
+ENA0a;drive enable;RFG X;RFG +24V X-Achse (Reglerfreigabe = drive enable, contact);=1FC1.M1/1.3;=1FA0.M1-X141.1:1;+1FL1-X11:12;24V DC;enable contact;7i77;analog0 enable (ENA0);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO0p;analog out;setpoint X +;Sollwert + X-Achse;=1FC1.M1/1.3;=1FA0.M1-X141.1:4;+1FL1-X11:10;±10V;analog out (diff.);7i77;analog0 out;hm2_7i92.0.7i77.0.1.analogout0;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENA0b;drive enable;RFG X;RFG X-Achse (Reglerfreigabe = drive enable, contact);=1FC1.M1/1.2;=1FA0.M1-X141.1:14;+1FL1-X11:2;24V DC;enable contact;7i77;analog0 enable (ENA0);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO0n;analog out;setpoint X -;Sollwert - X-Achse;=1FC1.M1/1.3;=1FA0.M1-X141.1:17;+1FL1-X11:11;±10V;analog out (diff.);7i77;analog0 GND/ref;hm2_7i92.0.7i77.0.1.analogout0;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+AO1n;analog out;setpoint Y -;Sollwert - Y-Achse;=1FC2.M1/1.3;=1FA0.M1-X141.1:5;+1FL1-X11:14;±10V;analog out (diff.);7i77;analog1 GND/ref;hm2_7i92.0.7i77.0.1.analogout1;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENA1b;drive enable;RFG Y;RFG Y-Achse (Reglerfreigabe = drive enable, contact);=1FC2.M1/1.3;=1FA0.M1-X141.1:8;+1FL1-X11:16;24V DC;enable contact;7i77;analog1 enable (ENA1);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO1p;analog out;setpoint Y +;Sollwert + Y-Achse;=1FC2.M1/1.3;=1FA0.M1-X141.1:18;+1FL1-X11:15;±10V;analog out (diff.);7i77;analog1 out;hm2_7i92.0.7i77.0.1.analogout1;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENA1a;drive enable;RFG Y;RFG +24V Y-Achse (Reglerfreigabe = drive enable, contact);=1FC2.M1/1.2;=1FA0.M1-X141.1:21;+1FL1-X11:3;24V DC;enable contact;7i77;analog1 enable (ENA1);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+ENA2a;drive enable;RFG Z;RFG +24V Z-Achse (Reglerfreigabe = drive enable, contact);=1FC3.M1/1.3;=1FA0.M1-X141.1:9;+1FL1-X11:4;24V DC;enable contact;7i77;analog2 enable (ENA2);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO2p;analog out;setpoint Z +;Sollwert + Z-Achse;=1FC3.M1/1.3;=1FA0.M1-X141.1:12;+1FL1-X11:19;±10V;analog out (diff.);7i77;analog2 out;hm2_7i92.0.7i77.0.1.analogout2;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENA2b;drive enable;RFG Z;RFG Z-Achse (Reglerfreigabe = drive enable, contact);=1FC3.M1/1.3;=1FA0.M1-X141.1:22;+1FL1-X11:20;24V DC;enable contact;7i77;analog2 enable (ENA2);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO2n;analog out;setpoint Z -;Sollwert - Z-Achse;=1FC3.M1/1.3;=1FA0.M1-X141.1:25;+1FL1-X11:18;±10V;analog out (diff.);7i77;analog2 GND/ref;hm2_7i92.0.7i77.0.1.analogout2;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+AO3n;analog out;setpoint A (TANI 125) -;Sollwert - Teilapparat TANI 125;=1FV2.M1/1.2;=1FA0.M1-X141.2:5;+1FL1-X11:26;±10V;analog out (diff.);7i77;analog3 GND/ref;hm2_7i92.0.7i77.0.1.analogout3;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENA3b;drive enable;RFG A (TANI 125);RFG Teilapparat TANI 125 (Reglerfreigabe = drive enable, contact);=1FV2.M1/1.3;=1FA0.M1-X141.2:8;+1FL1-X11:27;24V DC;enable contact;7i77;analog3 enable (ENA3);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO3p;analog out;setpoint A (TANI 125) +;Sollwert + Teilapparat TANI 125;=1FV2.M1/1.3;=1FA0.M1-X141.2:18;+1FL1-X11:28;±10V;analog out (diff.);7i77;analog3 out;hm2_7i92.0.7i77.0.1.analogout3;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENA3a;drive enable;RFG A (TANI 125);RFG +24V Teilapparat TANI 125 (Reglerfreigabe = drive enable, contact);=1FV2.M1/1.3;=1FA0.M1-X141.2:21;+1FL1-X11:4;24V DC;enable contact;7i77;analog3 enable (ENA3);hm2_7i92.0.7i77.0.1.analogena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+SH5;shield;shield Spindle;Schirm Hauptantrieb;;=1FA0.M1-X141.2:GND;+1FL1-X11:25;;shield;7i77;;;used;shield to cabinet ground at one end
+ENA5a;drive enable;RFG Spindle;RFG +24V Hauptantrieb (Reglerfreigabe = drive enable, contact);=1FB1.M1/2.2;=1FA0.M1-X141.2:1;+1FL1-X11:1;24V DC;enable contact;7i77;analog5 enable (ENA5);hm2_7i92.0.7i77.0.1.spinena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO5p;analog out;setpoint Spindle +;Sollwert + Hauptantrieb;=1FB1.M1/2.3;=1FA0.M1-X141.2:4;+1FL1-X11:23;±10V;analog out (diff.);7i77;analog5 out;hm2_7i92.0.7i77.0.1.analogout5;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENA5b;drive enable;RFG Spindle;RFG Hauptantrieb (Reglerfreigabe = drive enable, contact);=1FB1.M1/2.3;=1FA0.M1-X141.2:14;+1FL1-X11:24;24V DC;enable contact;7i77;analog5 enable (ENA5);hm2_7i92.0.7i77.0.1.spinena;used;"original is a relay contact switching +24V to the drive; check ENA rating, else interposing relay"
+AO5n;analog out;setpoint Spindle -;Sollwert - Hauptantrieb;=1FB1.M1/2.2;=1FA0.M1-X141.2:17;+1FL1-X11:22;±10V;analog out (diff.);7i77;analog5 GND/ref;hm2_7i92.0.7i77.0.1.analogout5;used;drive input is differential: + to AOUT, - to 7i77 analog ground
+ENC0_shield_PE;encoder;encoder X Sh;DG 60 KON 1000 Imp – shield;=1FC1.G1/1.8;=1FA0.M1-X131.1:PE;=1FC1.G1+1FU1-X132.1:2;5V TTL diff. (RS-422);encoder;7i77;encoder 0 shield;;used;
+ENC0_A+_1;encoder;encoder X Ua1;DG 60 KON 1000 Imp – A+;=1FC1.G1/1.5;=1FA0.M1-X131.1:1;=1FC1.G1+1FU1-X132.1:5;5V TTL diff. (RS-422);encoder;7i77;encoder 0 A+;hm2_7i92.0.encoder.00;used;
+ENC0_GND_2;encoder;encoder X 0V;DG 60 KON 1000 Imp – GND;=1FC1.G1/1.8;=1FA0.M1-X131.1:2;=1FC1.G1+1FU1-X132.1:11;5V TTL diff. (RS-422);encoder;7i77;encoder 0 GND;;used;
+ENC0_B-_3;encoder;encoder X /Ua2;DG 60 KON 1000 Imp – B-;=1FC1.G1/1.8;=1FA0.M1-X131.1:3;=1FC1.G1+1FU1-X132.1:1;5V TTL diff. (RS-422);encoder;7i77;encoder 0 B-;hm2_7i92.0.encoder.00;used;
+ENC0_Z+_4;encoder;encoder X Ua0;DG 60 KON 1000 Imp – Z+;=1FC1.G1/1.8;=1FA0.M1-X131.1:4;=1FC1.G1+1FU1-X132.1:3;5V TTL diff. (RS-422);encoder;7i77;encoder 0 Z+;hm2_7i92.0.encoder.00;used;
+ENC0_+5V_5;encoder;encoder X +5V;DG 60 KON 1000 Imp – +5V;=1FC1.G1/1.8;=1FA0.M1-X131.1:5;=1FC1.G1+1FU1-X132.1:2;5V TTL diff. (RS-422);encoder;7i77;encoder 0 +5V;;used;7i77 supplies +5V to the encoder
+ENC0_A-_9;encoder;encoder X /Ua1;DG 60 KON 1000 Imp – A-;=1FC1.G1/1.8;=1FA0.M1-X131.1:9;=1FC1.G1+1FU1-X132.1:6;5V TTL diff. (RS-422);encoder;7i77;encoder 0 A-;hm2_7i92.0.encoder.00;used;
+ENC0_B+_10;encoder;encoder X Ua2;DG 60 KON 1000 Imp – B+;=1FC1.G1/1.8;=1FA0.M1-X131.1:10;=1FC1.G1+1FU1-X132.1:8;5V TTL diff. (RS-422);encoder;7i77;encoder 0 B+;hm2_7i92.0.encoder.00;used;
+ENC0_GND_11;encoder;encoder X 0V;DG 60 KON 1000 Imp – GND;=1FC1.G1/1.8;=1FA0.M1-X131.1:11;=1FC1.G1+1FU1-X132.1:10;5V TTL diff. (RS-422);encoder;7i77;encoder 0 GND;;used;
+ENC0_Z-_12;encoder;encoder X /Ua0;DG 60 KON 1000 Imp – Z-;=1FC1.G1/1.8;=1FA0.M1-X131.1:12;=1FC1.G1+1FU1-X132.1:4;5V TTL diff. (RS-422);encoder;7i77;encoder 0 Z-;hm2_7i92.0.encoder.00;used;
+ENC0_+5V_14;encoder;encoder X +5V;DG 60 KON 1000 Imp – +5V;=1FC1.G1/1.8;=1FA0.M1-X131.1:14;=1FC1.G1+1FU1-X132.1:12;5V TTL diff. (RS-422);encoder;7i77;encoder 0 +5V;;used;7i77 supplies +5V to the encoder
+ENC1_shield_PE;encoder;encoder Y Sh;DG 60 KON 1000 Imp – shield;=1FC2.G1/1.8;=1FA0.M1-X111.1:PE;=1FC2.G1+1FU1-X112.1:9;5V TTL diff. (RS-422);encoder;7i77;encoder 1 shield;;used;
+ENC1_A+_1;encoder;encoder Y Ua1;DG 60 KON 1000 Imp – A+;=1FC2.G1/1.5;=1FA0.M1-X111.1:1;=1FC2.G1+1FU1-X112.1:5;5V TTL diff. (RS-422);encoder;7i77;encoder 1 A+;hm2_7i92.0.encoder.01;used;
+ENC1_GND_2;encoder;encoder Y 0V;DG 60 KON 1000 Imp – GND;=1FC2.G1/1.8;=1FA0.M1-X111.1:2;=1FC2.G1+1FU1-X112.1:11;5V TTL diff. (RS-422);encoder;7i77;encoder 1 GND;;used;
+ENC1_B-_3;encoder;encoder Y /Ua2;DG 60 KON 1000 Imp – B-;=1FC2.G1/1.8;=1FA0.M1-X111.1:3;=1FC2.G1+1FU1-X112.1:1;5V TTL diff. (RS-422);encoder;7i77;encoder 1 B-;hm2_7i92.0.encoder.01;used;
+ENC1_Z+_4;encoder;encoder Y Ua0;DG 60 KON 1000 Imp – Z+;=1FC2.G1/1.8;=1FA0.M1-X111.1:4;=1FC2.G1+1FU1-X112.1:3;5V TTL diff. (RS-422);encoder;7i77;encoder 1 Z+;hm2_7i92.0.encoder.01;used;
+ENC1_+5V_5;encoder;encoder Y +5V;DG 60 KON 1000 Imp – +5V;=1FC2.G1/1.8;=1FA0.M1-X111.1:5;=1FC2.G1+1FU1-X112.1:2;5V TTL diff. (RS-422);encoder;7i77;encoder 1 +5V;;used;7i77 supplies +5V to the encoder
+ENC1_A-_9;encoder;encoder Y /Ua1;DG 60 KON 1000 Imp – A-;=1FC2.G1/1.8;=1FA0.M1-X111.1:9;=1FC2.G1+1FU1-X112.1:6;5V TTL diff. (RS-422);encoder;7i77;encoder 1 A-;hm2_7i92.0.encoder.01;used;
+ENC1_B+_10;encoder;encoder Y Ua2;DG 60 KON 1000 Imp – B+;=1FC2.G1/1.8;=1FA0.M1-X111.1:10;=1FC2.G1+1FU1-X112.1:8;5V TTL diff. (RS-422);encoder;7i77;encoder 1 B+;hm2_7i92.0.encoder.01;used;
+ENC1_GND_11;encoder;encoder Y 0V;DG 60 KON 1000 Imp – GND;=1FC2.G1/1.8;=1FA0.M1-X111.1:11;=1FC2.G1+1FU1-X112.1:10;5V TTL diff. (RS-422);encoder;7i77;encoder 1 GND;;used;
+ENC1_Z-_12;encoder;encoder Y /Ua0;DG 60 KON 1000 Imp – Z-;=1FC2.G1/1.8;=1FA0.M1-X111.1:12;=1FC2.G1+1FU1-X112.1:4;5V TTL diff. (RS-422);encoder;7i77;encoder 1 Z-;hm2_7i92.0.encoder.01;used;
+ENC1_+5V_14;encoder;encoder Y +5V;DG 60 KON 1000 Imp – +5V;=1FC2.G1/1.8;=1FA0.M1-X111.1:14;=1FC2.G1+1FU1-X112.1:12;5V TTL diff. (RS-422);encoder;7i77;encoder 1 +5V;;used;7i77 supplies +5V to the encoder
+ENC2_shield_PE;encoder;encoder Z Sh;DG 60 KON 1000 Imp – shield;=1FC3.G1/1.8;=1FA0.M1-X121.1:PE;=1FC3.G1+1FU1-X122.2:9;5V TTL diff. (RS-422);encoder;7i77;encoder 2 shield;;used;
+ENC2_A+_1;encoder;encoder Z Ua1;DG 60 KON 1000 Imp – A+;=1FC3.G1/1.5;=1FA0.M1-X121.1:1;=1FC3.G1+1FU1-X122.2:5;5V TTL diff. (RS-422);encoder;7i77;encoder 2 A+;hm2_7i92.0.encoder.02;used;
+ENC2_GND_2;encoder;encoder Z 0V;DG 60 KON 1000 Imp – GND;=1FC3.G1/1.8;=1FA0.M1-X121.1:2;=1FC3.G1+1FU1-X122.2:11;5V TTL diff. (RS-422);encoder;7i77;encoder 2 GND;;used;
+ENC2_B-_3;encoder;encoder Z /Ua2;DG 60 KON 1000 Imp – B-;=1FC3.G1/1.8;=1FA0.M1-X121.1:3;=1FC3.G1+1FU1-X122.2:1;5V TTL diff. (RS-422);encoder;7i77;encoder 2 B-;hm2_7i92.0.encoder.02;used;
+ENC2_Z+_4;encoder;encoder Z Ua0;DG 60 KON 1000 Imp – Z+;=1FC3.G1/1.8;=1FA0.M1-X121.1:4;=1FC3.G1+1FU1-X122.2:3;5V TTL diff. (RS-422);encoder;7i77;encoder 2 Z+;hm2_7i92.0.encoder.02;used;
+ENC2_+5V_5;encoder;encoder Z +5V;DG 60 KON 1000 Imp – +5V;=1FC3.G1/1.8;=1FA0.M1-X121.1:5;=1FC3.G1+1FU1-X122.2:2;5V TTL diff. (RS-422);encoder;7i77;encoder 2 +5V;;used;7i77 supplies +5V to the encoder
+ENC2_A-_9;encoder;encoder Z /Ua1;DG 60 KON 1000 Imp – A-;=1FC3.G1/1.8;=1FA0.M1-X121.1:9;=1FC3.G1+1FU1-X122.2:6;5V TTL diff. (RS-422);encoder;7i77;encoder 2 A-;hm2_7i92.0.encoder.02;used;
+ENC2_B+_10;encoder;encoder Z Ua2;DG 60 KON 1000 Imp – B+;=1FC3.G1/1.8;=1FA0.M1-X121.1:10;=1FC3.G1+1FU1-X122.2:8;5V TTL diff. (RS-422);encoder;7i77;encoder 2 B+;hm2_7i92.0.encoder.02;used;
+ENC2_GND_11;encoder;encoder Z 0V;DG 60 KON 1000 Imp – GND;=1FC3.G1/1.8;=1FA0.M1-X121.1:11;=1FC3.G1+1FU1-X122.2:10;5V TTL diff. (RS-422);encoder;7i77;encoder 2 GND;;used;
+ENC2_Z-_12;encoder;encoder Z /Ua0;DG 60 KON 1000 Imp – Z-;=1FC3.G1/1.8;=1FA0.M1-X121.1:12;=1FC3.G1+1FU1-X122.2:4;5V TTL diff. (RS-422);encoder;7i77;encoder 2 Z-;hm2_7i92.0.encoder.02;used;
+ENC2_+5V_14;encoder;encoder Z +5V;DG 60 KON 1000 Imp – +5V;=1FC3.G1/1.8;=1FA0.M1-X121.1:14;=1FC3.G1+1FU1-X122.2:12;5V TTL diff. (RS-422);encoder;7i77;encoder 2 +5V;;used;7i77 supplies +5V to the encoder
+ENC3_shield_PE;encoder;encoder A (TANI 125) Sh;DG 60 KON 1000 Imp – shield;=1FV2.G1/1.7;=1FA0.M1-X111.2:PE;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 shield;;used;
+ENC3_A+_1;encoder;encoder A (TANI 125) Ua1;DG 60 KON 1000 Imp – A+;=1FV2.G1/1.8;=1FA0.M1-X111.2:1;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 A+;hm2_7i92.0.encoder.03;used;
+ENC3_GND_2;encoder;encoder A (TANI 125) 0V;DG 60 KON 1000 Imp – GND;=1FV2.G1/1.8;=1FA0.M1-X111.2:2;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 GND;;used;
+ENC3_B-_3;encoder;encoder A (TANI 125) /Ua2;DG 60 KON 1000 Imp – B-;=1FV2.G1/1.8;=1FA0.M1-X111.2:3;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 B-;hm2_7i92.0.encoder.03;used;
+ENC3_Z+_4;encoder;encoder A (TANI 125) Ua0;DG 60 KON 1000 Imp – Z+;=1FV2.G1/1.8;=1FA0.M1-X111.2:4;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 Z+;hm2_7i92.0.encoder.03;used;
+ENC3_+5V_5;encoder;encoder A (TANI 125) +5V;DG 60 KON 1000 Imp – +5V;=1FV2.G1/1.8;=1FA0.M1-X111.2:5;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 +5V;;used;7i77 supplies +5V to the encoder
+ENC3_A-_9;encoder;encoder A (TANI 125) /Ua1;DG 60 KON 1000 Imp – A-;=1FV2.G1/1.8;=1FA0.M1-X111.2:9;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 A-;hm2_7i92.0.encoder.03;used;
+ENC3_B+_10;encoder;encoder A (TANI 125) Ua2;DG 60 KON 1000 Imp – B+;=1FV2.G1/1.8;=1FA0.M1-X111.2:10;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 B+;hm2_7i92.0.encoder.03;used;
+ENC3_GND_11;encoder;encoder A (TANI 125) 0V;DG 60 KON 1000 Imp – GND;=1FV2.G1/1.8;=1FA0.M1-X111.2:11;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 GND;;used;
+ENC3_Z-_12;encoder;encoder A (TANI 125) /Ua0;DG 60 KON 1000 Imp – Z-;=1FV2.G1/1.8;=1FA0.M1-X111.2:12;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 Z-;hm2_7i92.0.encoder.03;used;
+ENC3_+5V_14;encoder;encoder A (TANI 125) +5V;DG 60 KON 1000 Imp – +5V;=1FV2.G1/1.8;=1FA0.M1-X111.2:14;=1FV2.G1+1FU1-X112.2;5V TTL diff. (RS-422);encoder;7i77;encoder 3 +5V;;used;7i77 supplies +5V to the encoder
+ENC4_shield_PE;encoder;encoder Spindle Sh;Heidenhain ROD 426E 1024 Imp – shield;=1FB1.M1/1.7;=1FA0.M1-X131.2:PE;=1FB1.G1+1FU1-X132.2:2;5V TTL diff. (RS-422);encoder;7i77;encoder 4 shield;;used;
+ENC4_A+_1;encoder;encoder Spindle Ua1;Heidenhain ROD 426E 1024 Imp – A+;=1FB1.M1/1.5;=1FA0.M1-X131.2:1;=1FB1.G1+1FU1-X132.2:5;5V TTL diff. (RS-422);encoder;7i77;encoder 4 A+;hm2_7i92.0.encoder.04;used;
+ENC4_GND_2;encoder;encoder Spindle 0V;Heidenhain ROD 426E 1024 Imp – GND;=1FB1.M1/1.8;=1FA0.M1-X131.2:2;=1FB1.G1+1FU1-X132.2:11;5V TTL diff. (RS-422);encoder;7i77;encoder 4 GND;;used;
+ENC4_B-_3;encoder;encoder Spindle /Ua2;Heidenhain ROD 426E 1024 Imp – B-;=1FB1.M1/1.5;=1FA0.M1-X131.2:3;=1FB1.G1+1FU1-X132.2:1;5V TTL diff. (RS-422);encoder;7i77;encoder 4 B-;hm2_7i92.0.encoder.04;used;
+ENC4_Z+_4;encoder;encoder Spindle Ua0;Heidenhain ROD 426E 1024 Imp – Z+;=1FB1.M1/1.5;=1FA0.M1-X131.2:4;=1FB1.G1+1FU1-X132.2:3;5V TTL diff. (RS-422);encoder;7i77;encoder 4 Z+;hm2_7i92.0.encoder.04;used;
+ENC4_+5V_5;encoder;encoder Spindle +5V;Heidenhain ROD 426E 1024 Imp – +5V;=1FB1.M1/1.8;=1FA0.M1-X131.2:5;=1FB1.G1+1FU1-X132.2:2;5V TTL diff. (RS-422);encoder;7i77;encoder 4 +5V;;used;7i77 supplies +5V to the encoder
+ENC4_A-_9;encoder;encoder Spindle /Ua1;Heidenhain ROD 426E 1024 Imp – A-;=1FB1.M1/1.5;=1FA0.M1-X131.2:9;=1FB1.G1+1FU1-X132.2:6;5V TTL diff. (RS-422);encoder;7i77;encoder 4 A-;hm2_7i92.0.encoder.04;used;
+ENC4_B+_10;encoder;encoder Spindle Ua2;Heidenhain ROD 426E 1024 Imp – B+;=1FB1.M1/1.5;=1FA0.M1-X131.2:10;=1FB1.G1+1FU1-X132.2:8;5V TTL diff. (RS-422);encoder;7i77;encoder 4 B+;hm2_7i92.0.encoder.04;used;
+ENC4_GND_11;encoder;encoder Spindle 0V;Heidenhain ROD 426E 1024 Imp – GND;=1FB1.M1/1.8;=1FA0.M1-X131.2:11;=1FB1.G1+1FU1-X132.2:10;5V TTL diff. (RS-422);encoder;7i77;encoder 4 GND;;used;
+ENC4_Z-_12;encoder;encoder Spindle /Ua0;Heidenhain ROD 426E 1024 Imp – Z-;=1FB1.M1/1.8;=1FA0.M1-X131.2:12;=1FB1.G1+1FU1-X132.2:4;5V TTL diff. (RS-422);encoder;7i77;encoder 4 Z-;hm2_7i92.0.encoder.04;used;
+ENC4_+5V_14;encoder;encoder Spindle +5V;Heidenhain ROD 426E 1024 Imp – +5V;=1FB1.M1/1.8;=1FA0.M1-X131.2:14;=1FB1.G1+1FU1-X132.2:12;5V TTL diff. (RS-422);encoder;7i77;encoder 4 +5V;;used;7i77 supplies +5V to the encoder
+ENC5;encoder;handwheel -A10/-B1 A1,B1;Siemens 6FC9320-5DA handwheel;=1FA0.M1/5.9;-A10 / -XMPG1;;5V (single-ended?);encoder;7i77;encoder 5 (MPG);hm2_7i92.0.encoder.05;used;"[TBD-M] check signal level; single-ended needs the 7i77 TTL/single-ended setting"
+NEW_ESTOP;safety;+1FP1-S1 (3 NC poles);E-stop chain;=1FA0.M1/5.5;via 810M -A2 NC-ON relay;;24V DC;safety;safety relay;;;new;"E-stop + door (=1FP1.M1) into a safety relay; its output drops A2.0 contactor and the drive enables"
+NEW_MACHINE_ON;safety;-;LinuxCNC machine-on / watchdog OK to safety relay;;;;24V DC;output;7i84;output-00;hm2_7i92.0.7i84.0.2.output-00;new;in series with the safety relay start/enable
+NEW_ATC_K1;tool changer;=1FD1.M1-K1;Momentenbegrenzung: spindle torque limit while the spindle turns the carousel;=1FD1.M1/1.6, =1FB1.M1/2.8;coil driven by the 810M (no PLC output in the I/O list);;24V DC;output;7i84;output-01;hm2_7i92.0.7i84.0.2.output-01;new;"[TBD-M] coil voltage and present driver; see hal/atc.hal"

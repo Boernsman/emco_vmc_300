@@ -1,0 +1,561 @@
+{
+ "pdf_page": 40,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FL1",
+  "blatt": "3",
+  "of": "9",
+  "title_de": "STEUERSPANNUNGSVERSORGUNG CNC EB 4 - EB 7",
+  "title_en": "control voltage supply NC EB 4 - EB 7",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "06.02.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "frame": {
+  "x1": 62,
+  "x8": 1413,
+  "ytop": 62,
+  "ybottom": 1030
+ },
+ "elements": [],
+ "outlines": [
+  {
+   "x": 177,
+   "y": 113,
+   "w": 654,
+   "h": 836,
+   "label": "",
+   "dashed": false
+  }
+ ],
+ "nets": [],
+ "texts": [
+  {
+   "x": 183,
+   "y": 132,
+   "text": "Eingänge"
+  },
+  {
+   "x": 395,
+   "y": 137,
+   "text": "+1FP1"
+  },
+  {
+   "x": 410,
+   "y": 157,
+   "text": "-A51"
+  },
+  {
+   "x": 290,
+   "y": 185,
+   "text": "Funktionserklärung"
+  },
+  {
+   "x": 618,
+   "y": 133,
+   "text": "Blatt"
+  },
+  {
+   "x": 598,
+   "y": 161,
+   "text": "Strompfad"
+  },
+  {
+   "x": 760,
+   "y": 183,
+   "text": "X02405"
+  },
+  {
+   "x": 195,
+   "y": 242,
+   "text": "E4.0"
+  },
+  {
+   "x": 282,
+   "y": 242,
+   "text": "BEDIENFELD"
+  },
+  {
+   "x": 618,
+   "y": 242,
+   "text": "7.2"
+  },
+  {
+   "x": 762,
+   "y": 244,
+   "text": "PIN 3"
+  },
+  {
+   "x": 195,
+   "y": 261,
+   "text": "E4.1"
+  },
+  {
+   "x": 282,
+   "y": 261,
+   "text": "BEDIENFELD"
+  },
+  {
+   "x": 618,
+   "y": 261,
+   "text": "7.3"
+  },
+  {
+   "x": 762,
+   "y": 263,
+   "text": "PIN 4"
+  },
+  {
+   "x": 195,
+   "y": 281,
+   "text": "E4.2"
+  },
+  {
+   "x": 282,
+   "y": 281,
+   "text": "BEDIENFELD"
+  },
+  {
+   "x": 618,
+   "y": 281,
+   "text": "7.4"
+  },
+  {
+   "x": 762,
+   "y": 283,
+   "text": "PIN 5"
+  },
+  {
+   "x": 195,
+   "y": 300,
+   "text": "E4.3"
+  },
+  {
+   "x": 282,
+   "y": 300,
+   "text": "BEDIENFELD"
+  },
+  {
+   "x": 618,
+   "y": 300,
+   "text": "7.4"
+  },
+  {
+   "x": 762,
+   "y": 302,
+   "text": "PIN 6"
+  },
+  {
+   "x": 195,
+   "y": 320,
+   "text": "E4.4"
+  },
+  {
+   "x": 282,
+   "y": 320,
+   "text": "BEDIENFELD Taste Belade-start  (FREI)"
+  },
+  {
+   "x": 618,
+   "y": 320,
+   "text": "7.5"
+  },
+  {
+   "x": 762,
+   "y": 322,
+   "text": "PIN 7"
+  },
+  {
+   "x": 195,
+   "y": 339,
+   "text": "E4.5"
+  },
+  {
+   "x": 282,
+   "y": 339,
+   "text": "BEDIENFELD Schlüsselschalter"
+  },
+  {
+   "x": 618,
+   "y": 339,
+   "text": "7.5"
+  },
+  {
+   "x": 762,
+   "y": 341,
+   "text": "PIN 8"
+  },
+  {
+   "x": 195,
+   "y": 358,
+   "text": "E4.6"
+  },
+  {
+   "x": 282,
+   "y": 358,
+   "text": "BEDIENFELD Taste AUX - OFF"
+  },
+  {
+   "x": 618,
+   "y": 358,
+   "text": "7.6"
+  },
+  {
+   "x": 762,
+   "y": 360,
+   "text": "PIN 9"
+  },
+  {
+   "x": 195,
+   "y": 378,
+   "text": "E4.7"
+  },
+  {
+   "x": 282,
+   "y": 378,
+   "text": "BEDIENFELD Taste AUX - ON"
+  },
+  {
+   "x": 618,
+   "y": 378,
+   "text": "7.7"
+  },
+  {
+   "x": 762,
+   "y": 380,
+   "text": "PIN 10"
+  },
+  {
+   "x": 195,
+   "y": 417,
+   "text": "E5.0"
+  },
+  {
+   "x": 282,
+   "y": 417,
+   "text": "BEDIENFELD"
+  },
+  {
+   "x": 618,
+   "y": 417,
+   "text": "8.2"
+  },
+  {
+   "x": 762,
+   "y": 419,
+   "text": "PIN 11"
+  },
+  {
+   "x": 195,
+   "y": 436,
+   "text": "E5.1"
+  },
+  {
+   "x": 282,
+   "y": 436,
+   "text": "BEDIENFELD Cycle-Start od. Türautomatik"
+  },
+  {
+   "x": 618,
+   "y": 436,
+   "text": "8.3"
+  },
+  {
+   "x": 762,
+   "y": 438,
+   "text": "PIN 12"
+  },
+  {
+   "x": 195,
+   "y": 455,
+   "text": "E5.2"
+  },
+  {
+   "x": 282,
+   "y": 455,
+   "text": "BEDIENFELD Cycle-Start od. Türautomatik"
+  },
+  {
+   "x": 618,
+   "y": 455,
+   "text": "8.3"
+  },
+  {
+   "x": 762,
+   "y": 457,
+   "text": "PIN 13"
+  },
+  {
+   "x": 195,
+   "y": 475,
+   "text": "E5.3"
+  },
+  {
+   "x": 282,
+   "y": 475,
+   "text": "BEDIENFELD Overrideschalter Signal A"
+  },
+  {
+   "x": 618,
+   "y": 475,
+   "text": "8.4"
+  },
+  {
+   "x": 762,
+   "y": 477,
+   "text": "PIN 14"
+  },
+  {
+   "x": 195,
+   "y": 494,
+   "text": "E5.4"
+  },
+  {
+   "x": 282,
+   "y": 494,
+   "text": "BEDIENFELD Overrideschalter Signal B"
+  },
+  {
+   "x": 618,
+   "y": 494,
+   "text": "8.5"
+  },
+  {
+   "x": 762,
+   "y": 496,
+   "text": "PIN 15"
+  },
+  {
+   "x": 195,
+   "y": 514,
+   "text": "E5.5"
+  },
+  {
+   "x": 282,
+   "y": 514,
+   "text": "BEDIENFELD Overrideschalter Signal C"
+  },
+  {
+   "x": 618,
+   "y": 514,
+   "text": "8.5"
+  },
+  {
+   "x": 762,
+   "y": 516,
+   "text": "PIN 16"
+  },
+  {
+   "x": 195,
+   "y": 533,
+   "text": "E5.6"
+  },
+  {
+   "x": 282,
+   "y": 533,
+   "text": "BEDIENFELD Overrideschalter Signal D"
+  },
+  {
+   "x": 618,
+   "y": 533,
+   "text": "8.6"
+  },
+  {
+   "x": 762,
+   "y": 535,
+   "text": "PIN 17"
+  },
+  {
+   "x": 195,
+   "y": 552,
+   "text": "E5.7"
+  },
+  {
+   "x": 282,
+   "y": 552,
+   "text": "BEDIENFELD Overrideschalter Signal E"
+  },
+  {
+   "x": 618,
+   "y": 552,
+   "text": "8.6"
+  },
+  {
+   "x": 762,
+   "y": 554,
+   "text": "PIN 18"
+  },
+  {
+   "x": 195,
+   "y": 591,
+   "text": "E6.0"
+  },
+  {
+   "x": 762,
+   "y": 593,
+   "text": "PIN 19"
+  },
+  {
+   "x": 195,
+   "y": 611,
+   "text": "E6.1"
+  },
+  {
+   "x": 762,
+   "y": 613,
+   "text": "PIN 20"
+  },
+  {
+   "x": 195,
+   "y": 630,
+   "text": "E6.2"
+  },
+  {
+   "x": 762,
+   "y": 632,
+   "text": "PIN 21"
+  },
+  {
+   "x": 195,
+   "y": 649,
+   "text": "E6.3"
+  },
+  {
+   "x": 762,
+   "y": 651,
+   "text": "PIN 22"
+  },
+  {
+   "x": 195,
+   "y": 669,
+   "text": "E6.4"
+  },
+  {
+   "x": 762,
+   "y": 671,
+   "text": "PIN 23"
+  },
+  {
+   "x": 195,
+   "y": 688,
+   "text": "E6.5"
+  },
+  {
+   "x": 762,
+   "y": 690,
+   "text": "PIN 24"
+  },
+  {
+   "x": 195,
+   "y": 708,
+   "text": "E6.6"
+  },
+  {
+   "x": 762,
+   "y": 710,
+   "text": "PIN 25"
+  },
+  {
+   "x": 195,
+   "y": 727,
+   "text": "E6.7"
+  },
+  {
+   "x": 762,
+   "y": 729,
+   "text": "PIN 26"
+  },
+  {
+   "x": 195,
+   "y": 766,
+   "text": "E7.0"
+  },
+  {
+   "x": 762,
+   "y": 768,
+   "text": "PIN 27"
+  },
+  {
+   "x": 195,
+   "y": 785,
+   "text": "E7.1"
+  },
+  {
+   "x": 762,
+   "y": 787,
+   "text": "PIN 28"
+  },
+  {
+   "x": 195,
+   "y": 805,
+   "text": "E7.2"
+  },
+  {
+   "x": 762,
+   "y": 807,
+   "text": "PIN 29"
+  },
+  {
+   "x": 195,
+   "y": 824,
+   "text": "E7.3"
+  },
+  {
+   "x": 762,
+   "y": 826,
+   "text": "PIN 30"
+  },
+  {
+   "x": 195,
+   "y": 843,
+   "text": "E7.4"
+  },
+  {
+   "x": 762,
+   "y": 845,
+   "text": "PIN 31"
+  },
+  {
+   "x": 195,
+   "y": 863,
+   "text": "E7.5"
+  },
+  {
+   "x": 762,
+   "y": 865,
+   "text": "PIN 32"
+  },
+  {
+   "x": 195,
+   "y": 882,
+   "text": "E7.6"
+  },
+  {
+   "x": 762,
+   "y": 884,
+   "text": "PIN 33"
+  },
+  {
+   "x": 195,
+   "y": 902,
+   "text": "E7.7"
+  },
+  {
+   "x": 762,
+   "y": 904,
+   "text": "PIN 34"
+  },
+  {
+   "x": 1045,
+   "y": 1003,
+   "text": "<100>"
+  }
+ ],
+ "uncertain": [
+  "sheet is a table only (CNC inputs E4.0-E7.7 of +1FP1-A51 on X02405 pins 3-34); no wiring, transcribed as texts; table grid approximated by one outline",
+  "bold Blatt/Strompfad digits 6/8 ambiguous: E4.6 read 7.6, E5.6/E5.7 read 8.6",
+  "E6.0-E7.7 have no function entries; column 8 legend empty"
+ ]
+}

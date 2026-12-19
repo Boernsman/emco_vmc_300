@@ -1,0 +1,177 @@
+{
+ "pdf_page": 13,
+ "list_page": "4",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A7",
+   "path": "7.1",
+   "part_no": "Y1X061000",
+   "description": "BEDIENFELDPLATINE",
+   "order_no": "",
+   "manufacturer": "EMCO",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A20",
+   "path": "5.2",
+   "part_no": "ZME290527",
+   "description": "Ersatzteil WEGMESZKARTE SINUMERIK 810",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A21",
+   "path": "5.2",
+   "part_no": "ZEM010010",
+   "description": "SPEICHERBAUGRUPPE II SINUMERIK 810",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A22",
+   "path": "5.2",
+   "part_no": "ZME290526",
+   "description": "Ersatzteil SPEICHERBAUGRUPPE SINUMERIK 810",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A23",
+   "path": "5.2",
+   "part_no": "ZME290525",
+   "description": "Ersatzteil SCHNITTSTELLENBAUGRUPPE SINUMERIK 810",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A23",
+   "path": "5.2",
+   "part_no": "ZME290522",
+   "description": "Ersatzteil RAM-KÄRTCHEN zu ZME290525",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A24",
+   "path": "5.2",
+   "part_no": "ZME290535",
+   "description": "Ersatzteil CPU SINUMERIK 810  GA1",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A25",
+   "path": "5.2",
+   "part_no": "ZME290523",
+   "description": "Ersatzteil GRAPHIKPLATINE SINUMERIK 810",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A50",
+   "path": "2.1",
+   "part_no": "Y1A853000",
+   "description": "KLEMMLEISTENUMSETZER X 530 EINGÄNGE E 0.0-3.7",
+   "order_no": "",
+   "manufacturer": "EMCO",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A51",
+   "path": "3.1",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A52",
+   "path": "4.1",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S1",
+   "path": "5.5",
+   "part_no": "ZEL401010",
+   "description": "PILZTASTE",
+   "order_no": "GHV8710603R1",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S1",
+   "path": "5.5",
+   "part_no": "ZEE710701",
+   "description": "KUPPLUNG 45294/0",
+   "order_no": "GHV 8706602P2",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S1",
+   "path": "5.5",
+   "part_no": "ZEE308204",
+   "description": "SCHILD",
+   "order_no": "GHV 8707204P2",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S1",
+   "path": "5.5",
+   "part_no": "ZEL491040",
+   "description": "KONTAKTELEMENT AUFSCHNAPPKONTAKT 1ÖFFNER",
+   "order_no": "GHV 8706606P4",
+   "manufacturer": "BBC",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "-A51 path 3.1 and -A52 path 4.1: printed with empty SachNr./description (presumably same part as -A50 above); description left empty",
+  "'WEGMESZKARTE' printed with SZ (for ß)",
+  "-A7 Y1X061000: X vs other letter slightly unclear"
+ ]
+}

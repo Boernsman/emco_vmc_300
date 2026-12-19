@@ -1,0 +1,15 @@
+{
+  "pdf_page": 25,
+  "strip": "=1FB1.U1-X28",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "13", "of": "21",
+            "title_de": "KLEMMEN-PLAN Überwachung BUH 2-60/60-34", "title_en": "terminal strip checking BUH 2-60/60-34",
+            "date": "06.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D",
+            "revisions": ["1 HINWEIS 'VON' KL.2 NEU 27.??.89 NELWEK"]},
+  "rows": [
+    {"terminal": "1", "from": "+1FL1-X2:14", "xref": "=1FB1.G1/1.4", "to": "", "bridge": false, "signal": "N"},
+    {"terminal": "2", "from": "+1FL1-X2:5", "xref": "=1FB1.G1/1.4", "to": "", "bridge": false, "signal": "2L3"}
+  ],
+  "notes": ["Bemerkung heading above rows: 'Versorgung Überwachung BUH' (supply for BUH monitoring)"],
+  "uncertain": ["xref =1FB1.G1/1.4 on both rows: small plotter text, 'G1' blurred", "revision 1 date illegible (27.??.89)"]
+}

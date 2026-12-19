@@ -1,0 +1,43 @@
+{
+  "pdf_page": 49,
+  "sheet": {
+    "plant": "=1FB1.D1", "location": "+1FL1", "blatt": "1", "of": "1",
+    "title_de": "LÜFTER HAUPTANTRIEB", "title_en": "fan main drive",
+    "kind": "Stromlaufplan / circuit diagram", "date": "20.03.89", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D", "revisions": []
+  },
+  "frame": {"x1": 57, "x8": 1410, "ytop": 68, "ybottom": 1037},
+  "elements": [
+    {"id": "ra1", "type": "ref", "x": 268, "y": 142, "rot": 180, "label": "1L11...31/=1FA1.C1/1.4", "comment": "1L11"},
+    {"id": "ra2", "type": "ref", "x": 268, "y": 162, "rot": 180, "label": "1L11...31/=1FA1.C1/1.4", "comment": "1L21"},
+    {"id": "ra3", "type": "ref", "x": 268, "y": 182, "rot": 180, "label": "1L11...31/=1FA1.C1/1.4", "comment": "1L31"},
+    {"id": "rpe", "type": "ref", "x": 268, "y": 202, "rot": 180, "label": "PE21/=1FA1.C1/1.4", "comment": "PE"},
+    {"id": "rb1", "type": "ref", "x": 268, "y": 338, "rot": 180, "label": "1L11/=1FA1.C1/1.4"},
+    {"id": "rb2", "type": "ref", "x": 268, "y": 357, "rot": 180, "label": "1L21/=1FA1.C1/1.4"},
+    {"id": "q1", "type": "mpcb3", "x": 402, "y": 440, "label": "-Q1", "comment": "0.16-0.25A\n(0.16A)"},
+    {"id": "e1", "type": "motor3", "x": 405, "y": 762, "label": "+1FU1-E1", "comment": "220/380V\n0,11A"},
+    {"id": "pe1", "type": "pe", "x": 483, "y": 712, "label": "", "comment": "PE Motor"}
+  ],
+  "outlines": [],
+  "nets": [
+    {"nodes": ["ra1:1", "q1:1", "rb1:1"], "name": "1L11"},
+    {"nodes": ["ra2:1", "q1:3", "rb2:1"], "name": "1L21"},
+    {"nodes": ["ra3:1", "q1:5"], "name": "1L31"},
+    {"nodes": ["q1:2", "e1:U"], "name": "U"},
+    {"nodes": ["q1:4", "e1:V"], "name": "V"},
+    {"nodes": ["q1:6", "e1:W"], "name": "W"},
+    {"nodes": ["rpe:1", "pe1:PE"], "name": "PE"}
+  ],
+  "texts": [
+    {"x": 455, "y": 396, "text": "-Q1 aux: 13-14 (NO), 21-22 (NC)"},
+    {"x": 478, "y": 455, "text": "=1FB1.M0/1.2"},
+    {"x": 500, "y": 745, "text": "eingebaut in Hauptantriebsmotor (=1DB1.G1-M1)"},
+    {"x": 1040, "y": 1013, "text": "<100>"}
+  ],
+  "uncertain": [
+    "-Q1 auxiliary contacts 13-14 / 21-22 are not wired on this sheet; only cross-reference (vertical text) read as '=1FB1.M0/1.2' (M0 vs M1 unclear); kept as texts",
+    "1L11 and 1L21 arrive twice (bus refs 1L11...31 and single refs 1L11/1L21 =1FA1.C1/1.4) and join at dots on -Q1:1 and -Q1:3",
+    "fan wheel below -E1 (mechanical coupling) not transcribed; PE goes to motor housing (pe element)",
+    "built-in note reads '(=1DB1.G1-M1)'"
+  ]
+}

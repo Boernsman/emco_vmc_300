@@ -1,0 +1,20 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="60" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{4c5694c3-e1a1-2b2f-6e97-1b297935ee08}"/>
+<names><name lang="en">Device p37_x10</name><name lang="de">Gerät p37_x10</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="70" height="40" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="10" y1="-10" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="11" y="7" text="L" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="30" y1="-10" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="31" y="7" text="N" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="50" y1="-10" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="7" text="PE" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="socket" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{2a7421be-b1e1-d3ec-e552-5cf50320f0f6}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b56d7fd8-09fc-6209-83bf-e3a4f1b14ed8}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{2b2d660a-9f01-d8f7-f9ce-2c08ebbe6f9d}" name="L" x="10" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{155a8889-a703-a2a5-cc9a-2a1e0b3ee779}" name="N" x="30" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{8545f9db-15a4-ffb4-5ca4-847266428393}" name="PE" x="50" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

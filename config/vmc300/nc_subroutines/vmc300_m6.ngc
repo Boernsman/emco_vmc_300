@@ -1,0 +1,79 @@
+; EMCO VMC 300 – M6 tool change (remap, see vmc300.ini [RS274NGC] REMAP=M6)
+;
+; The carousel has no motor: with the head at the top (above the normal Z limit) the spindle
+; turns it through a bevel gear (LinuxCNC forum thread 50054, =1FD1.M1).
+;   1. spindle stop, orient for the drive dogs
+;   2. raise the Z soft limit, head up to the change height: the current tool is gripped,
+;      the bevel gear engages
+;   3. carousel to the pocket of the new tool (vmc300_atc component, spindle at low torque)
+;   4. head down: bevel gear disengages, spindle clamps the new tool, limit back to normal
+; Every wait has a timeout; any failure aborts with the machine stopped in place.
+
+o<vmc300_m6> sub
+  o100 if [#<selected_tool> EQ #<tool_in_spindle>]
+    (DEBUG, M6: T#<selected_tool> already in spindle)
+    o<vmc300_m6> return [1]
+  o100 endif
+
+  ; remember modal state
+  #<_abs> = #<_absolute>
+  #<_metric_> = #<_metric>
+  G21 G90
+
+  ; carousel position unknown (first change after power-on) and a tool in the spindle:
+  ; the head would put that tool into an unknown pocket -> refuse
+  M66 P6 L0
+  o105 if [[#5399 EQ 0] AND [#<tool_in_spindle> GT 0]]
+    (abort, M6: carousel not referenced - remove the tool by hand, set M61 Q0, then M6 again)
+  o105 endif
+
+  ; 1. stop + orient
+  M5
+  M9
+  M19 R#<_ini[ATC]ORIENT_ANGLE> Q5
+  o110 if [#5399 EQ -1]
+    (abort, M6: spindle orient timeout)
+  o110 endif
+
+  ; 2. head to change position (limit raised first)
+  M64 P3
+  G4 P0.2
+  G53 G0 Z#<_ini[ATC]CHANGE_Z>
+  M66 P3 L3 Q5
+  o120 if [#5399 EQ -1]
+    M65 P3
+    (abort, M6: head not at tool-change height, E0.3)
+  o120 endif
+
+  ; bevel gear is engaged now: end the orient loop so it does not fight the carousel move
+  M5
+  G4 P0.2
+
+  ; 3. carousel to the pocket of the new tool
+  M68 E0 Q#<selected_pocket>
+  G4 P0.1
+  M64 P4
+  M66 P4 L3 Q[#<_ini[ATC]TIMEOUT> + 5]
+  M65 P4
+  o130 if [#5399 EQ -1]
+    (abort, M6: carousel move timeout)
+  o130 endif
+  M66 P5 L0
+  o140 if [#5399 EQ 1]
+    (abort, M6: carousel fault)
+  o140 endif
+
+  ; 4. head down to the normal range, limit back
+  G53 G0 Z0
+  M65 P3
+  G4 P0.2
+
+  ; restore modal state
+  o150 if [#<_metric_> EQ 0]
+    G20
+  o150 endif
+  o160 if [#<_abs> EQ 0]
+    G91
+  o160 endif
+o<vmc300_m6> endsub [1]
+M2

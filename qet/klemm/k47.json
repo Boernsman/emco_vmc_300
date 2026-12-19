@@ -1,0 +1,188 @@
+{
+ "pdf_page": 47,
+ "strip": "=1FA0.M1-X1",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=20",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "2",
+  "title_de": "STECKERLEISTE Netzteil 24V",
+  "title_en": "frame connector power unit 24V",
+  "date": "02.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "rows": [
+  {
+   "terminal": "1",
+   "from": "=1FA0.C0-T1:18/1",
+   "xref": "=1FA0.M1/1.2",
+   "to": "",
+   "bridge": false,
+   "signal": "18V/1"
+  },
+  {
+   "terminal": "2",
+   "from": "",
+   "xref": "=1FA0.M1/1.2",
+   "to": "",
+   "bridge": false,
+   "signal": "18V/1 (Pin frei)"
+  },
+  {
+   "terminal": "3",
+   "from": "=1FA0.C0-T1:18/2",
+   "xref": "=1FA0.M1/1.2",
+   "to": "",
+   "bridge": false,
+   "signal": "18V/2"
+  },
+  {
+   "terminal": "4",
+   "from": "",
+   "xref": "=1FA0.M1/1.2",
+   "to": "",
+   "bridge": false,
+   "signal": "18V/2 (Pin frei)"
+  },
+  {
+   "terminal": "5",
+   "from": "=1FA0.C0-T1:18/3",
+   "xref": "=1FA0.M1/1.2",
+   "to": "",
+   "bridge": false,
+   "signal": "18V/3"
+  },
+  {
+   "terminal": "6",
+   "from": "",
+   "xref": "=1FA0.M1/1.2",
+   "to": "",
+   "bridge": false,
+   "signal": "18V/3 (Pin frei)"
+  },
+  {
+   "terminal": "7",
+   "from": "",
+   "xref": "=1FA0.M1/1.4",
+   "to": "=1FA0.M1-F1",
+   "bridge": false,
+   "signal": "+24V"
+  },
+  {
+   "terminal": "8",
+   "from": "",
+   "xref": "=1FA0.M1/1.5",
+   "to": "+1FL1-X10:20",
+   "bridge": false,
+   "signal": "+24V"
+  },
+  {
+   "terminal": "9",
+   "from": "",
+   "xref": "=1FA0.M1/1.5",
+   "to": "=1FA0.M1-F3",
+   "bridge": false,
+   "signal": "+24V"
+  },
+  {
+   "terminal": "10",
+   "from": "",
+   "xref": "=1FA0.M1/1.5",
+   "to": "=1FA0.M1-F4",
+   "bridge": false,
+   "signal": "+24V"
+  },
+  {
+   "terminal": "11",
+   "from": "",
+   "xref": "=1FA0.M1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "+24V (Pin frei)"
+  },
+  {
+   "terminal": "12",
+   "from": "",
+   "xref": "=1FA0.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "(Pin frei)"
+  },
+  {
+   "terminal": "13",
+   "from": "",
+   "xref": "=1FA0.M1/1.4",
+   "to": "",
+   "bridge": false,
+   "signal": "GND (Pin frei)"
+  },
+  {
+   "terminal": "14",
+   "from": "",
+   "xref": "=1FA0.M1/1.4",
+   "to": "+1FL1-X10:10",
+   "bridge": false,
+   "signal": "GND"
+  },
+  {
+   "terminal": "15",
+   "from": "",
+   "xref": "=1FA0.M1/1.5",
+   "to": "+1FL1-X10:10",
+   "bridge": false,
+   "signal": "GND"
+  },
+  {
+   "terminal": "16",
+   "from": "",
+   "xref": "=1FA0.M1/1.5",
+   "to": "",
+   "bridge": false,
+   "signal": "GND (Pin frei)"
+  },
+  {
+   "terminal": "17",
+   "from": "",
+   "xref": "=1FA0.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "GND (Pin frei)"
+  },
+  {
+   "terminal": "18",
+   "from": "",
+   "xref": "=1FA0.M1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "GND (Pin frei)"
+  },
+  {
+   "terminal": "19",
+   "from": "",
+   "xref": "=1FA0.M1/1.7",
+   "to": "",
+   "bridge": false,
+   "signal": "GND (Pin frei)"
+  },
+  {
+   "terminal": "20",
+   "from": "",
+   "xref": "=1FA0.M1/1.4",
+   "to": "",
+   "bridge": false,
+   "signal": "+24V (Pin frei)"
+  }
+ ],
+ "notes": [
+  "Signal column brackets: 18V/1 (1-2), 18V/2 (3-4), 18V/3 (5-6), +24V bracket (7-11), GND bracket (13-19), '+24V' text at bottom (20); the whole Signal column is printed ~1.4 rows below the table rows, alignment derived from the 11 '(Pin frei)' marks matching the 11 unconnected terminals 2,4,6,11,12,13,16-20"
+ ],
+ "uncertain": [
+  "xref 1.8: glyph after the dot is 8/6-ambiguous in the scan; read as 8 (k05 lists X203:2 xref =1FA0.M1/7.8 for the same glyph, k57 also reads 1.8)",
+  "signal group extents for +24V/GND (bracket ends ~ between rows); terminal 12 assigned no group; terminal 20 '+24V' assignment",
+  "xref printed as '1FA0.M1/x.y' (leading '=' not visible in tiny font), assumed '=1FA0.M1/'",
+  "terminals 14/15 both to +1FL1-X10:10 (read X1Ø:1Ø)"
+ ]
+}

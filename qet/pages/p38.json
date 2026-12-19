@@ -1,0 +1,754 @@
+{
+ "pdf_page": 38,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "9",
+  "title_de": "SPANNUNGSVERSORGUNG 24V",
+  "title_en": "voltage supply 24V",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "02.02.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "frame": {
+  "x1": 50,
+  "x8": 1407,
+  "ytop": 70,
+  "ybottom": 1035
+ },
+ "elements": [
+  {
+   "id": "ri1",
+   "type": "ref",
+   "x": 340,
+   "y": 240,
+   "rot": 180,
+   "label": "18V/=1FA0.C0/1.6 18/1"
+  },
+  {
+   "id": "ri2",
+   "type": "ref",
+   "x": 340,
+   "y": 297,
+   "rot": 180,
+   "label": "18V/=1FA0.C0/1.6 18/2"
+  },
+  {
+   "id": "ri3",
+   "type": "ref",
+   "x": 340,
+   "y": 354,
+   "rot": 180,
+   "label": "18V/=1FA0.C0/1.6 18/3"
+  },
+  {
+   "id": "xa1",
+   "type": "pin",
+   "x": 370,
+   "y": 240,
+   "rot": 270,
+   "label": "-X1:1"
+  },
+  {
+   "id": "xa2",
+   "type": "pin",
+   "x": 370,
+   "y": 258,
+   "rot": 270,
+   "label": "-X1:2"
+  },
+  {
+   "id": "xa3",
+   "type": "pin",
+   "x": 370,
+   "y": 297,
+   "rot": 270,
+   "label": "-X1:3"
+  },
+  {
+   "id": "xa4",
+   "type": "pin",
+   "x": 370,
+   "y": 315,
+   "rot": 270,
+   "label": "-X1:4"
+  },
+  {
+   "id": "xa5",
+   "type": "pin",
+   "x": 370,
+   "y": 354,
+   "rot": 270,
+   "label": "-X1:5"
+  },
+  {
+   "id": "xa6",
+   "type": "pin",
+   "x": 370,
+   "y": 372,
+   "rot": 270,
+   "label": "-X1:6"
+  },
+  {
+   "id": "rect",
+   "type": "box",
+   "x": 460,
+   "y": 218,
+   "w": 80,
+   "h": 157,
+   "label": "",
+   "comment": "",
+   "text": "rectifier",
+   "pins": [
+    {
+     "name": "L1",
+     "side": "w",
+     "x": 460,
+     "y": 240
+    },
+    {
+     "name": "L2",
+     "side": "w",
+     "x": 460,
+     "y": 297
+    },
+    {
+     "name": "L3",
+     "side": "w",
+     "x": 460,
+     "y": 354
+    },
+    {
+     "name": "+24V",
+     "side": "e",
+     "x": 540,
+     "y": 256
+    },
+    {
+     "name": "GND",
+     "side": "e",
+     "x": 540,
+     "y": 335
+    }
+   ],
+   "dashed": true
+  },
+  {
+   "id": "c1",
+   "type": "cap",
+   "x": 607,
+   "y": 295,
+   "label": "",
+   "comment": "15000uF 40V (electrolytic)"
+  },
+  {
+   "id": "c2",
+   "type": "cap",
+   "x": 655,
+   "y": 295,
+   "label": "",
+   "comment": "1uF 63V"
+  },
+  {
+   "id": "xb20",
+   "type": "pin",
+   "x": 675,
+   "y": 405,
+   "label": "-X1:20"
+  },
+  {
+   "id": "xb13",
+   "type": "pin",
+   "x": 715,
+   "y": 405,
+   "label": "-X1:13"
+  },
+  {
+   "id": "xb7",
+   "type": "pin",
+   "x": 752,
+   "y": 405,
+   "label": "-X1:7"
+  },
+  {
+   "id": "xb14",
+   "type": "pin",
+   "x": 790,
+   "y": 405,
+   "label": "-X1:14"
+  },
+  {
+   "id": "xb8",
+   "type": "pin",
+   "x": 830,
+   "y": 405,
+   "label": "-X1:8"
+  },
+  {
+   "id": "xb15",
+   "type": "pin",
+   "x": 868,
+   "y": 405,
+   "label": "-X1:15"
+  },
+  {
+   "id": "xb9",
+   "type": "pin",
+   "x": 906,
+   "y": 405,
+   "label": "-X1:9"
+  },
+  {
+   "id": "xb16",
+   "type": "pin",
+   "x": 945,
+   "y": 405,
+   "label": "-X1:16"
+  },
+  {
+   "id": "xb10",
+   "type": "pin",
+   "x": 983,
+   "y": 405,
+   "label": "-X1:10"
+  },
+  {
+   "id": "xb17",
+   "type": "pin",
+   "x": 1022,
+   "y": 405,
+   "label": "-X1:17"
+  },
+  {
+   "id": "xb11",
+   "type": "pin",
+   "x": 1061,
+   "y": 405,
+   "label": "-X1:11"
+  },
+  {
+   "id": "xb18",
+   "type": "pin",
+   "x": 1100,
+   "y": 405,
+   "label": "-X1:18"
+  },
+  {
+   "id": "xb12",
+   "type": "pin",
+   "x": 1137,
+   "y": 405,
+   "label": "-X1:12"
+  },
+  {
+   "id": "xb19",
+   "type": "pin",
+   "x": 1216,
+   "y": 405,
+   "label": "-X1:19"
+  },
+  {
+   "id": "rpe1",
+   "type": "ref",
+   "x": 345,
+   "y": 462,
+   "rot": 180,
+   "label": "PE1/=1FA0.E0/1.7"
+  },
+  {
+   "id": "rpe2",
+   "type": "ref",
+   "x": 590,
+   "y": 462,
+   "label": "PE1/5.2"
+  },
+  {
+   "id": "f1",
+   "type": "fuse",
+   "x": 752,
+   "y": 470,
+   "label": "-F1",
+   "comment": "2,5A"
+  },
+  {
+   "id": "f2",
+   "type": "fuse",
+   "x": 830,
+   "y": 470,
+   "label": "-F2",
+   "comment": "6,3A"
+  },
+  {
+   "id": "f3",
+   "type": "fuse",
+   "x": 906,
+   "y": 470,
+   "label": "-F3",
+   "comment": "6,3A"
+  },
+  {
+   "id": "f4",
+   "type": "fuse",
+   "x": 983,
+   "y": 470,
+   "label": "-F4",
+   "comment": "6,3A"
+  },
+  {
+   "id": "t1",
+   "type": "terminal",
+   "x": 755,
+   "y": 567,
+   "label": "-X10:1"
+  },
+  {
+   "id": "t2",
+   "type": "terminal",
+   "x": 755,
+   "y": 597,
+   "label": "-X10:2"
+  },
+  {
+   "id": "t10a",
+   "type": "terminal",
+   "x": 792,
+   "y": 548,
+   "label": "-X10:10"
+  },
+  {
+   "id": "t10b",
+   "type": "terminal",
+   "x": 870,
+   "y": 548,
+   "label": "-X10:10"
+  },
+  {
+   "id": "t11a",
+   "type": "terminal",
+   "x": 948,
+   "y": 548,
+   "label": "-X10:11"
+  },
+  {
+   "id": "t11b",
+   "type": "terminal",
+   "x": 1027,
+   "y": 548,
+   "label": "-X10:11"
+  },
+  {
+   "id": "p1",
+   "type": "box",
+   "x": 397,
+   "y": 588,
+   "w": 40,
+   "h": 40,
+   "label": "-P1",
+   "comment": "",
+   "text": "h",
+   "pins": [
+    {
+     "name": "x1",
+     "side": "n",
+     "x": 407,
+     "y": 588
+    },
+    {
+     "name": "x2",
+     "side": "n",
+     "x": 427,
+     "y": 588
+    }
+   ]
+  },
+  {
+   "id": "o2p",
+   "type": "ref",
+   "x": 757,
+   "y": 815,
+   "rot": 90,
+   "label": "+24V 2L+/6.2"
+  },
+  {
+   "id": "o2g",
+   "type": "ref",
+   "x": 796,
+   "y": 815,
+   "rot": 90,
+   "label": "GND 2L+/6.2"
+  },
+  {
+   "id": "o3",
+   "type": "ref",
+   "x": 834,
+   "y": 815,
+   "rot": 90,
+   "label": "3L+/5.5"
+  },
+  {
+   "id": "o4p",
+   "type": "ref",
+   "x": 911,
+   "y": 815,
+   "rot": 90,
+   "label": "+24V 4L+/6.2"
+  },
+  {
+   "id": "o4g",
+   "type": "ref",
+   "x": 950,
+   "y": 815,
+   "rot": 90,
+   "label": "GND 4L+/6.2"
+  },
+  {
+   "id": "o51p",
+   "type": "ref",
+   "x": 990,
+   "y": 815,
+   "rot": 90,
+   "label": "+24V 51L+/5.3"
+  },
+  {
+   "id": "o51g",
+   "type": "ref",
+   "x": 1028,
+   "y": 815,
+   "rot": 90,
+   "label": "GND 51L+/5.3"
+  },
+  {
+   "id": "o52p",
+   "type": "ref",
+   "x": 1068,
+   "y": 815,
+   "rot": 90,
+   "label": "+24V 52L+/8.2"
+  },
+  {
+   "id": "o52g",
+   "type": "ref",
+   "x": 1107,
+   "y": 815,
+   "rot": 90,
+   "label": "GND 52L+/8.2"
+  }
+ ],
+ "outlines": [
+  {
+   "x": 372,
+   "y": 200,
+   "w": 908,
+   "h": 205,
+   "label": "-V1",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "ri1:1",
+    "xa1:1"
+   ],
+   "name": "18/1"
+  },
+  {
+   "nodes": [
+    "xa1:2",
+    "xa2:2",
+    "rect:L1"
+   ]
+  },
+  {
+   "nodes": [
+    "ri2:1",
+    "xa3:1"
+   ],
+   "name": "18/2"
+  },
+  {
+   "nodes": [
+    "xa3:2",
+    "xa4:2",
+    "rect:L2"
+   ]
+  },
+  {
+   "nodes": [
+    "ri3:1",
+    "xa5:1"
+   ],
+   "name": "18/3"
+  },
+  {
+   "nodes": [
+    "xa5:2",
+    "xa6:2",
+    "rect:L3"
+   ]
+  },
+  {
+   "nodes": [
+    "rect:+24V",
+    "c1:1",
+    "c2:1",
+    "xb20:1",
+    "xb7:1",
+    "xb8:1",
+    "xb9:1",
+    "xb10:1",
+    "xb11:1",
+    "xb12:1"
+   ],
+   "name": "U+ 24V"
+  },
+  {
+   "nodes": [
+    "rect:GND",
+    "c1:2",
+    "c2:2",
+    "xb13:1",
+    "xb14:1",
+    "xb15:1",
+    "xb16:1",
+    "xb17:1",
+    "xb18:1",
+    "xb19:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "rect:GND",
+    "rpe1:1",
+    "rpe2:1"
+   ],
+   "name": "PE1"
+  },
+  {
+   "nodes": [
+    "xb7:2",
+    "f1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "xb8:2",
+    "f2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "xb9:2",
+    "f3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "xb10:2",
+    "f4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "f1:2",
+    "t1:1"
+   ],
+   "name": "2L+"
+  },
+  {
+   "nodes": [
+    "t1:2",
+    "p1:x2",
+    "t2:1"
+   ],
+   "name": "2L+"
+  },
+  {
+   "nodes": [
+    "t2:2",
+    "o2p:1"
+   ],
+   "name": "2L+"
+  },
+  {
+   "nodes": [
+    "xb14:2",
+    "t10a:1"
+   ]
+  },
+  {
+   "nodes": [
+    "xb15:2",
+    "t10b:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p1:x1",
+    "t10a:2",
+    "t10b:2",
+    "t11a:1",
+    "t11b:1",
+    "o52g:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "t10a:2",
+    "o2g:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "t11a:2",
+    "o4g:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "t11b:2",
+    "o51g:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "f2:2",
+    "o3:1"
+   ],
+   "name": "3L+"
+  },
+  {
+   "nodes": [
+    "f3:2",
+    "o4p:1"
+   ],
+   "name": "4L+"
+  },
+  {
+   "nodes": [
+    "f4:2",
+    "o51p:1",
+    "o52p:1"
+   ],
+   "name": "5L+"
+  }
+ ],
+ "texts": [
+  {
+   "x": 395,
+   "y": 168,
+   "text": "-V1"
+  },
+  {
+   "x": 1210,
+   "y": 233,
+   "text": "U+ 24V"
+  },
+  {
+   "x": 1222,
+   "y": 312,
+   "text": "GND"
+  },
+  {
+   "x": 570,
+   "y": 522,
+   "text": "GND"
+  },
+  {
+   "x": 658,
+   "y": 530,
+   "text": "+1FL1-X10"
+  },
+  {
+   "x": 725,
+   "y": 776,
+   "text": "2L+ | GND | 3L+"
+  },
+  {
+   "x": 880,
+   "y": 776,
+   "text": "4L+ | GND | 51L+ | GND | 52L+ | GND"
+  },
+  {
+   "x": 410,
+   "y": 698,
+   "text": "<1>"
+  },
+  {
+   "x": 750,
+   "y": 988,
+   "text": "<2>"
+  },
+  {
+   "x": 828,
+   "y": 988,
+   "text": "<3>"
+  },
+  {
+   "x": 905,
+   "y": 988,
+   "text": "<4>"
+  },
+  {
+   "x": 983,
+   "y": 988,
+   "text": "<5>"
+  },
+  {
+   "x": 1061,
+   "y": 988,
+   "text": "<6>"
+  },
+  {
+   "x": 1056,
+   "y": 1008,
+   "text": "<100>"
+  },
+  {
+   "x": 1425,
+   "y": 122,
+   "text": "1 Betriebsstundenzähler / Hour meter"
+  },
+  {
+   "x": 1425,
+   "y": 160,
+   "text": "2 Spannungsversorgung Eingänge / Voltage supply inputs"
+  },
+  {
+   "x": 1425,
+   "y": 200,
+   "text": "3 Spannungsversorgung Not-Aus / Voltage supply emergency stop"
+  },
+  {
+   "x": 1425,
+   "y": 240,
+   "text": "4 Spannungsversorgung Ausgänge / Voltage supply outputs"
+  },
+  {
+   "x": 1425,
+   "y": 278,
+   "text": "5 Spannungsversorgung SIN 810T / Voltage supply SIN 810T"
+  },
+  {
+   "x": 1425,
+   "y": 317,
+   "text": "6 Spannungsversorgung E/A Board / Voltage supply I/O Board"
+  }
+ ],
+ "uncertain": [
+  "input reference read as '18V/=1FA0.C0/1.6' (last digit could be 1.8)",
+  "X1 pin numbers 10 and 18 printed like '1B'; sequence 20,13,7,14,8,15,9,16,10,17,11,18,12,19 assumed",
+  "-X1:16,17,18,19,13,20,11,12 have no outgoing wire on this sheet",
+  "-X10:10 and -X10:11 each appear twice on the GND rail (printed so)",
+  "X10:1/X10:2 arrangement: P1 x2 joins at terminal 1, path continues through terminal 2 - exact bridging unclear",
+  "bottom reference 52L+/8.2 last digit possibly 6.2"
+ ]
+}

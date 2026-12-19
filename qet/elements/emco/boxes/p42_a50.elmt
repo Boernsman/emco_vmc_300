@@ -1,0 +1,14 @@
+<definition version="0.100.0" type="element" link_type="simple" width="130" height="60" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{ca57036b-5e35-9fc0-215e-7e2f8eceb4fd}"/>
+<names><name lang="en">Device p42_a50</name><name lang="de">Gerät p42_a50</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="110" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="60" y1="-10" x2="60" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="7" text="E0.0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="E0.0" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{dd7f5102-4dee-c16d-da55-b1d2f6855973}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b154e24a-41d1-ee3d-0f7a-0ee57928b5fb}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{ceb98e16-adc4-a47f-efe6-475baf263e6a}" name="E0.0" x="60" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

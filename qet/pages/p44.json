@@ -1,0 +1,1026 @@
+{
+ "pdf_page": 44,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FP1",
+  "blatt": "7",
+  "of": "9",
+  "title_de": "EMCO - MASCHINENSTEUERTAFEL",
+  "title_en": "EMCO - operating panel",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "frame": {
+  "x1": 59,
+  "x8": 1468,
+  "ytop": 92,
+  "ybottom": 1091
+ },
+ "elements": [
+  {
+   "id": "rlg",
+   "type": "ref",
+   "x": 768,
+   "y": 174,
+   "rot": 180,
+   "label": "2L+/6.4",
+   "comment": "GND"
+  },
+  {
+   "id": "rlp",
+   "type": "ref",
+   "x": 768,
+   "y": 211,
+   "rot": 180,
+   "label": "2L+/6.4",
+   "comment": "+24V"
+  },
+  {
+   "id": "rrg",
+   "type": "ref",
+   "x": 1000,
+   "y": 174,
+   "rot": 0,
+   "label": "GND/=1FD1.M1/1.1"
+  },
+  {
+   "id": "rrp",
+   "type": "ref",
+   "x": 1000,
+   "y": 211,
+   "rot": 0,
+   "label": "2L+/=1FP1.M1/1.2"
+  },
+  {
+   "id": "t13",
+   "type": "terminal",
+   "x": 945,
+   "y": 174,
+   "label": "+1FL1-X10:13"
+  },
+  {
+   "id": "t2",
+   "type": "terminal",
+   "x": 906,
+   "y": 211,
+   "label": "+1FL1-X10:2"
+  },
+  {
+   "id": "c3",
+   "type": "pin",
+   "x": 906,
+   "y": 280,
+   "label": "-X203:3"
+  },
+  {
+   "id": "c1",
+   "type": "pin",
+   "x": 946,
+   "y": 280,
+   "label": "-X203:1"
+  },
+  {
+   "id": "c5",
+   "type": "pin",
+   "x": 988,
+   "y": 280,
+   "label": "-X203:5"
+  },
+  {
+   "id": "psu24",
+   "type": "box",
+   "x": 885,
+   "y": 332,
+   "w": 81,
+   "h": 58,
+   "label": "",
+   "comment": "",
+   "text": "+24V GND\n+24V",
+   "pins": [
+    {
+     "name": "+24V",
+     "side": "n",
+     "x": 906,
+     "y": 332
+    },
+    {
+     "name": "GND",
+     "side": "n",
+     "x": 946,
+     "y": 332
+    },
+    {
+     "name": "+24Vout",
+     "side": "s",
+     "x": 946,
+     "y": 390
+    }
+   ]
+  },
+  {
+   "id": "psu12",
+   "type": "box",
+   "x": 279,
+   "y": 331,
+   "w": 81,
+   "h": 61,
+   "label": "",
+   "comment": "",
+   "text": "+12V",
+   "pins": [
+    {
+     "name": "+12V",
+     "side": "s",
+     "x": 299,
+     "y": 392
+    }
+   ]
+  },
+  {
+   "id": "ref2",
+   "type": "ref",
+   "x": 1190,
+   "y": 258,
+   "rot": 270,
+   "label": "siehe Blatt =1FB1.M1 Bl.2"
+  },
+  {
+   "id": "ref4",
+   "type": "ref",
+   "x": 1230,
+   "y": 258,
+   "rot": 270,
+   "label": "siehe Blatt =1FB1.M1 Bl.2"
+  },
+  {
+   "id": "d2",
+   "type": "pin",
+   "x": 1190,
+   "y": 280,
+   "label": "2"
+  },
+  {
+   "id": "d4",
+   "type": "pin",
+   "x": 1230,
+   "y": 280,
+   "label": "4"
+  },
+  {
+   "id": "anz",
+   "type": "box",
+   "x": 1169,
+   "y": 332,
+   "w": 83,
+   "h": 58,
+   "label": "",
+   "comment": "",
+   "text": "ANZEIGE\nHAUPT-\nANTRIEB",
+   "pins": [
+    {
+     "name": "GND",
+     "side": "n",
+     "x": 1190,
+     "y": 332
+    },
+    {
+     "name": "4",
+     "side": "n",
+     "x": 1230,
+     "y": 332
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "type": "pb_no",
+   "x": 299,
+   "y": 450,
+   "label": "-S201",
+   "comment": ""
+  },
+  {
+   "id": "s2",
+   "type": "pb_no",
+   "x": 380,
+   "y": 450,
+   "label": "-S202",
+   "comment": ""
+  },
+  {
+   "id": "s3",
+   "type": "pb_no",
+   "x": 461,
+   "y": 450,
+   "label": "-S203",
+   "comment": ""
+  },
+  {
+   "id": "s4",
+   "type": "pb_no",
+   "x": 541,
+   "y": 450,
+   "label": "-S204",
+   "comment": ""
+  },
+  {
+   "id": "s5",
+   "type": "pb_no",
+   "x": 624,
+   "y": 450,
+   "label": "-S205",
+   "comment": ""
+  },
+  {
+   "id": "s6",
+   "type": "pb_no",
+   "x": 705,
+   "y": 450,
+   "label": "-S206",
+   "comment": ""
+  },
+  {
+   "id": "s7",
+   "type": "pb_no",
+   "x": 785,
+   "y": 450,
+   "label": "-S207",
+   "comment": ""
+  },
+  {
+   "id": "s8",
+   "type": "pb_no",
+   "x": 865,
+   "y": 450,
+   "label": "-S208",
+   "comment": ""
+  },
+  {
+   "id": "s9",
+   "type": "pb_no",
+   "x": 946,
+   "y": 450,
+   "label": "-S209",
+   "comment": ""
+  },
+  {
+   "id": "s10",
+   "type": "key_no",
+   "x": 1028,
+   "y": 450,
+   "label": "-S212",
+   "comment": ""
+  },
+  {
+   "id": "s11",
+   "type": "pb_no",
+   "x": 1150,
+   "y": 450,
+   "label": "-S211",
+   "comment": ""
+  },
+  {
+   "id": "s12",
+   "type": "pb_no",
+   "x": 1271,
+   "y": 450,
+   "label": "-S210",
+   "comment": ""
+  },
+  {
+   "id": "mx",
+   "type": "box",
+   "x": 401,
+   "y": 551,
+   "w": 364,
+   "h": 201,
+   "label": "",
+   "comment": "",
+   "dashed": true,
+   "text": "Codierung S201..S208\n(table: 1/0 codes, see uncertain)",
+   "pins": [
+    {
+     "name": "I1",
+     "side": "n",
+     "x": 441,
+     "y": 551
+    },
+    {
+     "name": "I2",
+     "side": "n",
+     "x": 482,
+     "y": 551
+    },
+    {
+     "name": "I3",
+     "side": "n",
+     "x": 523,
+     "y": 551
+    },
+    {
+     "name": "I4",
+     "side": "n",
+     "x": 563,
+     "y": 551
+    },
+    {
+     "name": "I5",
+     "side": "n",
+     "x": 602,
+     "y": 551
+    },
+    {
+     "name": "I6",
+     "side": "n",
+     "x": 643,
+     "y": 551
+    },
+    {
+     "name": "I7",
+     "side": "n",
+     "x": 684,
+     "y": 551
+    },
+    {
+     "name": "I8",
+     "side": "n",
+     "x": 724,
+     "y": 551
+    },
+    {
+     "name": "O1",
+     "side": "s",
+     "x": 542,
+     "y": 752
+    },
+    {
+     "name": "O2",
+     "side": "s",
+     "x": 583,
+     "y": 752
+    },
+    {
+     "name": "O3",
+     "side": "s",
+     "x": 622,
+     "y": 752
+    },
+    {
+     "name": "O4",
+     "side": "s",
+     "x": 663,
+     "y": 752
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "type": "pin",
+   "x": 420,
+   "y": 825,
+   "label": "-X201:3"
+  },
+  {
+   "id": "p3",
+   "type": "pin",
+   "x": 420,
+   "y": 852,
+   "label": "X02405:3"
+  },
+  {
+   "id": "x4",
+   "type": "pin",
+   "x": 541,
+   "y": 825,
+   "label": "-X201:4"
+  },
+  {
+   "id": "p4",
+   "type": "pin",
+   "x": 541,
+   "y": 852,
+   "label": "X02405:4"
+  },
+  {
+   "id": "x5",
+   "type": "pin",
+   "x": 663,
+   "y": 825,
+   "label": "-X201:5"
+  },
+  {
+   "id": "p5",
+   "type": "pin",
+   "x": 663,
+   "y": 852,
+   "label": "X02405:5"
+  },
+  {
+   "id": "x6",
+   "type": "pin",
+   "x": 783,
+   "y": 825,
+   "label": "-X201:6"
+  },
+  {
+   "id": "p6",
+   "type": "pin",
+   "x": 783,
+   "y": 852,
+   "label": "X02405:6"
+  },
+  {
+   "id": "x7",
+   "type": "pin",
+   "x": 906,
+   "y": 825,
+   "label": "-X201:7"
+  },
+  {
+   "id": "p7",
+   "type": "pin",
+   "x": 906,
+   "y": 852,
+   "label": "X02405:7"
+  },
+  {
+   "id": "x8",
+   "type": "pin",
+   "x": 1029,
+   "y": 825,
+   "label": "-X201:8"
+  },
+  {
+   "id": "p8",
+   "type": "pin",
+   "x": 1029,
+   "y": 852,
+   "label": "X02405:8"
+  },
+  {
+   "id": "x9",
+   "type": "pin",
+   "x": 1150,
+   "y": 825,
+   "label": "-X201:9"
+  },
+  {
+   "id": "p9",
+   "type": "pin",
+   "x": 1150,
+   "y": 852,
+   "label": "X02405:9"
+  },
+  {
+   "id": "x10",
+   "type": "pin",
+   "x": 1272,
+   "y": 825,
+   "label": "-X201:10"
+  },
+  {
+   "id": "p10",
+   "type": "pin",
+   "x": 1272,
+   "y": 852,
+   "label": "X02405:10"
+  },
+  {
+   "id": "a51",
+   "type": "box",
+   "x": 360,
+   "y": 890,
+   "w": 975,
+   "h": 40,
+   "label": "-A51",
+   "comment": "/3.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E4.0",
+     "side": "n",
+     "x": 420,
+     "y": 890
+    },
+    {
+     "name": "E4.1",
+     "side": "n",
+     "x": 541,
+     "y": 890
+    },
+    {
+     "name": "E4.2",
+     "side": "n",
+     "x": 663,
+     "y": 890
+    },
+    {
+     "name": "E4.3",
+     "side": "n",
+     "x": 783,
+     "y": 890
+    },
+    {
+     "name": "E4.4",
+     "side": "n",
+     "x": 906,
+     "y": 890
+    },
+    {
+     "name": "E4.5",
+     "side": "n",
+     "x": 1029,
+     "y": 890
+    },
+    {
+     "name": "E4.6",
+     "side": "n",
+     "x": 1150,
+     "y": 890
+    },
+    {
+     "name": "E4.7",
+     "side": "n",
+     "x": 1272,
+     "y": 890
+    }
+   ]
+  }
+ ],
+ "outlines": [
+  {
+   "x": 220,
+   "y": 280,
+   "w": 1112,
+   "h": 545,
+   "label": "-A7",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "rlg:1",
+    "t13:1",
+    "rrg:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "rlp:1",
+    "t2:1",
+    "rrp:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "t2:2",
+    "c3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "c3:2",
+    "psu24:+24V"
+   ]
+  },
+  {
+   "nodes": [
+    "t13:2",
+    "c1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "c1:2",
+    "c5:2",
+    "psu24:GND"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "ref2:1",
+    "d2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "d2:2",
+    "anz:GND"
+   ]
+  },
+  {
+   "nodes": [
+    "ref4:1",
+    "d4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "d4:2",
+    "anz:4"
+   ]
+  },
+  {
+   "nodes": [
+    "psu12:+12V",
+    "s1:1",
+    "s2:1",
+    "s3:1",
+    "s4:1",
+    "s5:1",
+    "s6:1",
+    "s7:1",
+    "s8:1"
+   ],
+   "name": "+12V"
+  },
+  {
+   "nodes": [
+    "psu24:+24Vout",
+    "s9:1",
+    "s10:1",
+    "s11:1",
+    "s12:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "s1:2",
+    "mx:I1"
+   ]
+  },
+  {
+   "nodes": [
+    "s2:2",
+    "mx:I2"
+   ]
+  },
+  {
+   "nodes": [
+    "s3:2",
+    "mx:I3"
+   ]
+  },
+  {
+   "nodes": [
+    "s4:2",
+    "mx:I4"
+   ]
+  },
+  {
+   "nodes": [
+    "s5:2",
+    "mx:I5"
+   ]
+  },
+  {
+   "nodes": [
+    "s6:2",
+    "mx:I6"
+   ]
+  },
+  {
+   "nodes": [
+    "s7:2",
+    "mx:I7"
+   ]
+  },
+  {
+   "nodes": [
+    "s8:2",
+    "mx:I8"
+   ]
+  },
+  {
+   "nodes": [
+    "x3:2",
+    "p3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p3:2",
+    "a51:E4.0"
+   ]
+  },
+  {
+   "nodes": [
+    "x4:2",
+    "p4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p4:2",
+    "a51:E4.1"
+   ]
+  },
+  {
+   "nodes": [
+    "x5:2",
+    "p5:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p5:2",
+    "a51:E4.2"
+   ]
+  },
+  {
+   "nodes": [
+    "x6:2",
+    "p6:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p6:2",
+    "a51:E4.3"
+   ]
+  },
+  {
+   "nodes": [
+    "x7:2",
+    "p7:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p7:2",
+    "a51:E4.4"
+   ]
+  },
+  {
+   "nodes": [
+    "x8:2",
+    "p8:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p8:2",
+    "a51:E4.5"
+   ]
+  },
+  {
+   "nodes": [
+    "x9:2",
+    "p9:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p9:2",
+    "a51:E4.6"
+   ]
+  },
+  {
+   "nodes": [
+    "x10:2",
+    "p10:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p10:2",
+    "a51:E4.7"
+   ]
+  },
+  {
+   "nodes": [
+    "mx:O1",
+    "x3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "mx:O2",
+    "x4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "mx:O3",
+    "x5:1"
+   ]
+  },
+  {
+   "nodes": [
+    "mx:O4",
+    "x6:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s9:2",
+    "x7:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s10:2",
+    "x8:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s11:2",
+    "x9:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s12:2",
+    "x10:1"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 249,
+   "y": 425,
+   "text": "<1>"
+  },
+  {
+   "x": 330,
+   "y": 425,
+   "text": "<2>"
+  },
+  {
+   "x": 411,
+   "y": 425,
+   "text": "<3>"
+  },
+  {
+   "x": 491,
+   "y": 425,
+   "text": "<4>"
+  },
+  {
+   "x": 574,
+   "y": 425,
+   "text": "<5>"
+  },
+  {
+   "x": 655,
+   "y": 425,
+   "text": "<6>"
+  },
+  {
+   "x": 735,
+   "y": 425,
+   "text": "<7>"
+  },
+  {
+   "x": 815,
+   "y": 425,
+   "text": "<8>"
+  },
+  {
+   "x": 896,
+   "y": 425,
+   "text": "<9>"
+  },
+  {
+   "x": 978,
+   "y": 425,
+   "text": "<10>"
+  },
+  {
+   "x": 1100,
+   "y": 425,
+   "text": "<11>"
+  },
+  {
+   "x": 1221,
+   "y": 425,
+   "text": "<12>"
+  },
+  {
+   "x": 1482,
+   "y": 150,
+   "text": "1 Futter AUF/ZU (FREI) / chuck OPEN/CLOSE (free)"
+  },
+  {
+   "x": 1482,
+   "y": 170,
+   "text": "2 Pinole vor (FREI) / quill forward (free)"
+  },
+  {
+   "x": 1482,
+   "y": 190,
+   "text": "3 Pinole zurück (FREI) / quill backward (free)"
+  },
+  {
+   "x": 1482,
+   "y": 210,
+   "text": "4 (FREI) / (free)"
+  },
+  {
+   "x": 1482,
+   "y": 230,
+   "text": "5 Späneförderer (FREI) / chip conveyor (free)"
+  },
+  {
+   "x": 1482,
+   "y": 250,
+   "text": "6 Werkzeugwender / tool turret"
+  },
+  {
+   "x": 1482,
+   "y": 270,
+   "text": "7 Kühlmittelpumpe / coolant pump"
+  },
+  {
+   "x": 1482,
+   "y": 290,
+   "text": "8 Einzelstück (FREI) / single part (free)"
+  },
+  {
+   "x": 1482,
+   "y": 310,
+   "text": "9 Beladestart (FREI) / handling start (free)"
+  },
+  {
+   "x": 1482,
+   "y": 330,
+   "text": "10 Schlüsselschalter / key operated switch"
+  },
+  {
+   "x": 1482,
+   "y": 350,
+   "text": "11 AUX - OFF / AUX-OFF"
+  },
+  {
+   "x": 1482,
+   "y": 370,
+   "text": "12 AUX - ON / AUX-ON"
+  },
+  {
+   "x": 1096,
+   "y": 1064,
+   "text": "<100>"
+  },
+  {
+   "x": 1168,
+   "y": 224,
+   "text": "siehe Blatt =1FB1.M1 Bl.2"
+  },
+  {
+   "x": 484,
+   "y": 574,
+   "text": "S201 1 0 0 0"
+  },
+  {
+   "x": 484,
+   "y": 594,
+   "text": "S202 1 1 0 0"
+  },
+  {
+   "x": 484,
+   "y": 614,
+   "text": "S203 1 0 1 0"
+  },
+  {
+   "x": 484,
+   "y": 634,
+   "text": "S204 1 1 1 0"
+  },
+  {
+   "x": 484,
+   "y": 654,
+   "text": "S205 1 0 0 1"
+  },
+  {
+   "x": 484,
+   "y": 674,
+   "text": "S206 1 1 0 1"
+  },
+  {
+   "x": 484,
+   "y": 694,
+   "text": "S207 1 0 1 1"
+  },
+  {
+   "x": 484,
+   "y": 714,
+   "text": "S208 1 1 1 1"
+  }
+ ],
+ "uncertain": [
+  "left reference printed '2L+/8.4' or '2L+/6.4' (6/8 indistinguishable); 6.4 chosen since p43 (Blatt 6) points to 2L+/7.4",
+  "S201..S208 feed a coding block (dashed box) whose 4 outputs go to -X201:3..6; internal logic only given as the printed table (texts); output order assumed left->right = X201:3..6 per drawn routing",
+  "connector of pins 2/4 at 'ANZEIGE HAUPTANTRIEB' has no printed tag; pins labelled '2'/'4', the upward stubs end at refs 'siehe Blatt =1FB1.M1 Bl.2'",
+  "-X203:5 is only bridged to -X203:1 inside -A7, its outer side is unwired",
+  "S201-S211 typed pb_no (operator buttons), S212 key_no (key switch, legend 10)"
+ ]
+}

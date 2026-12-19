@@ -1,0 +1,102 @@
+{
+ "pdf_page": 65,
+ "strip": "=1FA0.M1-X141.2",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=21",
+  "location": "+1FP1",
+  "blatt": "8",
+  "of": "8",
+  "title_de": "STECKERLEISTE Sollwert Meßkreisbaugruppe II",
+  "title_en": "frame connector command value measur.circuitII",
+  "date": "08.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Klemme 5,8,18,21 neu 18.12.89 Nelwek"
+  ]
+ },
+ "rows": [
+  {
+   "terminal": "GND",
+   "from": "",
+   "xref": "=1FB1.M1/2.2",
+   "to": "+1FL1-X11:25",
+   "bridge": false,
+   "signal": "Schirm Hauptantrieb"
+  },
+  {
+   "terminal": "1",
+   "from": "",
+   "xref": "=1FB1.M1/2.2",
+   "to": "+1FL1-X11:1",
+   "bridge": false,
+   "signal": "RFG +24V Hauptantrieb"
+  },
+  {
+   "terminal": "4",
+   "from": "",
+   "xref": "=1FB1.M1/2.3",
+   "to": "+1FL1-X11:23",
+   "bridge": false,
+   "signal": "Sollwert + Hauptantrieb"
+  },
+  {
+   "terminal": "5",
+   "from": "",
+   "xref": "=1FV2.M1/1.2",
+   "to": "+1FL1-X11:26",
+   "bridge": false,
+   "signal": "Sollwert - Teilapparat TANI 125"
+  },
+  {
+   "terminal": "8",
+   "from": "",
+   "xref": "=1FV2.M1/1.3",
+   "to": "+1FL1-X11:27",
+   "bridge": false,
+   "signal": "RFG Teilapparat TANI 125"
+  },
+  {
+   "terminal": "14",
+   "from": "",
+   "xref": "=1FB1.M1/2.3",
+   "to": "+1FL1-X11:24",
+   "bridge": false,
+   "signal": "RFG Hauptantrieb"
+  },
+  {
+   "terminal": "17",
+   "from": "",
+   "xref": "=1FB1.M1/2.2",
+   "to": "+1FL1-X11:22",
+   "bridge": false,
+   "signal": "Sollwert - Hauptantrieb"
+  },
+  {
+   "terminal": "18",
+   "from": "",
+   "xref": "=1FV2.M1/1.3",
+   "to": "+1FL1-X11:28",
+   "bridge": false,
+   "signal": "Sollwert + Teilapparat TANI 125"
+  },
+  {
+   "terminal": "21",
+   "from": "",
+   "xref": "=1FV2.M1/1.3",
+   "to": "+1FL1-X11:4",
+   "bridge": false,
+   "signal": "RFG +24V Teilapparat TANI 125"
+  }
+ ],
+ "notes": [
+  "Bemerkung column bracket labels: 'Hauptantrieb' spans GND,1,4 and 14,17; 'Teilapparat TANI 125' spans 5,8 and 18,21 (appended to signal)."
+ ],
+ "uncertain": [
+  "xref digits tiny: /2.2 vs /2.3 and /1.2 vs /1.3 per row as read",
+  "xref device read =1FB1.M1 / =1FV2.M1",
+  "revision date read 18.12.89 (could be 16.12.89); title date printed 88.03.89 read 08.03.89",
+  "terminal 18 to pin read X11:28 (plotter 0/8 ambiguity -> could be 20, but 20 is used on X141.1)"
+ ]
+}

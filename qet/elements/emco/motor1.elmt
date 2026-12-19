@@ -1,0 +1,16 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="40" hotspot_x="20" hotspot_y="10">
+<uuid uuid="{e2c8501a-4585-29c6-1559-4b1866e9ecd5}"/>
+<names><name lang="en">Motor 1~</name><name lang="de">Wechselstrommotor</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<ellipse x="-15.0" y="-5.0" width="30" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="-5" y="8" text="M" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="-5" y="18" text="1~" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="-10" y1="-10" x2="-10" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="-10" x2="10" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="18" y="-6" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{bf9b6f40-8d13-1171-7c13-eb3c92f057cc}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="18" y="3" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{53d70543-1c58-c247-5434-b1b4485dfbb7}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{79a1b9cd-87c7-2bfe-e772-ad893ec37a3f}" name="1" x="-10" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{0ec28a3f-c056-e54a-4feb-c30306b195ff}" name="2" x="10" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

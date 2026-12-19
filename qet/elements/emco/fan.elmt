@@ -1,0 +1,15 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="40" hotspot_x="20" hotspot_y="10">
+<uuid uuid="{5e5fd11e-e70f-2add-374b-2f93c78d5f19}"/>
+<names><name lang="en">Fan</name><name lang="de">Lüfter</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<ellipse x="-15.0" y="-5.0" width="30" height="30" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<arc x="-8" y="2" width="16" height="16" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-10" y1="-10" x2="-10" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="-10" x2="10" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="18" y="-6" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3e81d80a-63f4-13ae-bb32-445b9a91c4fc}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="18" y="3" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{eb16a4a6-c9aa-6ab4-8f16-c60fbfdf5edc}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{36fd5f23-e196-7391-598e-57b8113250da}" name="1" x="-10" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{ffc80050-682e-2261-1285-ac1091ff0c2e}" name="2" x="10" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

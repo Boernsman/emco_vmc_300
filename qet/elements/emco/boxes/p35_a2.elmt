@@ -1,0 +1,38 @@
+<definition version="0.100.0" type="element" link_type="simple" width="460" height="100" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{3b1beafb-9647-2b61-6459-0619e5471321}"/>
+<names><name lang="en">Device p35_a2</name><name lang="de">Gerät p35_a2</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="440" height="80" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="20" y1="-10" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="21" y="7" text="PE" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="20" y1="80" x2="20" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="21" y="78" text="S1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="80" y1="80" x2="80" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="81" y="78" text="S2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="140" y1="80" x2="140" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="141" y="78" text="S3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="190" y1="80" x2="190" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="191" y="78" text="S4" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="250" y1="80" x2="250" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="251" y="78" text="S5" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="310" y1="80" x2="310" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="311" y="78" text="S6" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="360" y1="80" x2="360" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="361" y="78" text="S7" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="420" y1="80" x2="420" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="421" y="78" text="S8" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="SINUMERIK 810T" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3c5f4f6f-9c56-c1ab-4c4c-86cc681efabf}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{d7ecc644-4b52-108e-da0c-52f51c959f92}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{59ce943f-e124-d8c7-a1b2-cb7aaae48372}" name="PE" x="20" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{8711149a-c650-3c7f-baf2-b68a5a826978}" name="S1" x="20" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{5c00e796-b68d-6306-7ca1-b0ed8c0acf45}" name="S2" x="80" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{28fc5dc9-5025-a98a-1e3c-fb81aae4107f}" name="S3" x="140" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{313b0975-bbc4-3708-d4a0-e027fe54af03}" name="S4" x="190" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{c9a6def9-8203-79fb-20b5-344c5c4dd5cb}" name="S5" x="250" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{871d5437-c4b2-520f-eb58-52d31a57f5c9}" name="S6" x="310" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{256bb9d4-f889-0203-7bba-b6c4c947b550}" name="S7" x="360" y="90" orientation="s" type="Generic"/>
+<terminal uuid="{a49a674d-95b9-0be0-7d51-134b3e32954e}" name="S8" x="420" y="90" orientation="s" type="Generic"/>
+</description>
+</definition>

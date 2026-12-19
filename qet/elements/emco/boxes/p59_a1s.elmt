@@ -1,0 +1,20 @@
+<definition version="0.100.0" type="element" link_type="simple" width="290" height="140" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{8fbafbfa-04d4-9771-ebd4-937177941d9b}"/>
+<names><name lang="en">Device p59_a1s</name><name lang="de">Gerät p59_a1s</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="270" height="120" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="131" y="7" text="X8:5 RFG" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="170" y1="-10" x2="170" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="171" y="7" text="X8:3 -" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="210" y1="-10" x2="210" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="211" y="7" text="X8:2 +" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="Drehzahlsollwert" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{baf8d2bd-a569-3bf9-1325-0f545dfd0f4c}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="132" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{976dad54-fcc7-d7cd-fa36-2efdd68623ad}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{106049d2-8454-a9ea-37c5-5d3b6d0cfd76}" name="X8:5 RFG" x="130" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{857ad988-bc68-33a9-e011-4bdc2ad23ad3}" name="X8:3 -" x="170" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{55cf016d-ba82-71d6-4d84-010ada7de7a8}" name="X8:2 +" x="210" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

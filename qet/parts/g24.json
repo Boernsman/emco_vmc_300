@@ -1,0 +1,66 @@
+{
+ "pdf_page": 24,
+ "list_page": "15",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FV2.M1",
+   "location": "+1FL1",
+   "bmk": "-Y1",
+   "path": "2.6",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FV2.M1",
+   "location": "+1FU1",
+   "bmk": "-B1",
+   "path": "2.2",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FV2.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM510103",
+   "description": "3BUS 21-7.5/15-30-001 SERVOEINHEIT Nennstrom 7.5 A",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FV2.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM550211",
+   "description": "BEDAS FÜR BUS 21-7.5/15-30-001 DS45M",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=",
+   "location": "+",
+   "bmk": "-",
+   "path": "",
+   "part_no": "ZEE710801",
+   "description": "SCHUCCOSTECKDOSE E2037KB AUFSCHNAPPBAR AUF TS35",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "=1FV2.M1 -Y1 and -B1 are blank (no part number/description).",
+  "Last row has placeholder designation '=' '+' '-' with no path (Schuko socket, not assigned to a device). Page says next page 16, but this is the last list page (rest of PDF page empty)."
+ ]
+}

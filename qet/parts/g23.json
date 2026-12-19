@@ -1,0 +1,187 @@
+{
+ "pdf_page": 23,
+ "list_page": "14",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-S1",
+   "path": "2.2",
+   "part_no": "ZES020201",
+   "description": "FUSZSCHALTER F2-U1-UN",
+   "order_no": "606.2610.014",
+   "manufacturer": "BERNSTEIN",
+   "function": ""
+  },
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-S2",
+   "path": "2.3",
+   "part_no": "ZES020201",
+   "description": "FUSZSCHALTER F2-U1-UN",
+   "order_no": "606.2610.014",
+   "manufacturer": "BERNSTEIN",
+   "function": ""
+  },
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-Y1",
+   "path": "1.2",
+   "part_no": "ZME290063",
+   "description": "Ersatzteil 4/2-WEGEVENTIL",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-Y1",
+   "path": "1.2",
+   "part_no": "ZME290062",
+   "description": "Ersatzteil DRUCKREDUZIERVENTIL",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-Y2",
+   "path": "1.3",
+   "part_no": "ZME290063",
+   "description": "Ersatzteil 4/2-WEGEVENTIL",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-Y2",
+   "path": "1.3",
+   "part_no": "ZME290062",
+   "description": "Ersatzteil DRUCKREDUZIERVENTIL",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FV1.D1",
+   "location": "+1FL1",
+   "bmk": "-Q1",
+   "path": "1.2",
+   "part_no": "ZES010250",
+   "description": "MOTORSCHUTZSCHALTER TYP M25-TM-1,6 (1.0-1.6 A) MIT 1S + 1Ö",
+   "order_no": "GJM6250001R25",
+   "manufacturer": "ABB",
+   "function": ""
+  },
+  {
+   "plant": "=1FV1.D1",
+   "location": "+1FL1",
+   "bmk": "-T1",
+   "path": "1.2",
+   "part_no": "ZET040150",
+   "description": "TRENNTRANSFORMATOR DYY IP00 1,5KVA PRIM. 3X380 +/- 5%  SEK.3X380V/N 3X18V/115V",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FV1.D1",
+   "location": "+1FU1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "Steuerung^Teilapp. TARM125"
+  },
+  {
+   "plant": "=1FV1.D1",
+   "location": "+1FU1",
+   "bmk": "-A2",
+   "path": "1.2",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "Antrieb^Teilapp. TARM125"
+  },
+  {
+   "plant": "=1FV1.M1",
+   "location": "+1FL1",
+   "bmk": "-K1",
+   "path": "1.6",
+   "part_no": "ZER813921",
+   "description": "INDUSTRIERELAIS TEC 1010-3921/24V  3WECHSLER",
+   "order_no": "",
+   "manufacturer": "ZETTLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FV1.M1",
+   "location": "+1FL1",
+   "bmk": "-K1",
+   "path": "1.6",
+   "part_no": "ZER880111",
+   "description": "RELAISFASSUNG 111 PGS",
+   "order_no": "",
+   "manufacturer": "ZETTLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FV2.G1",
+   "location": "+1FU1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "Teilapparat^TANI 125"
+  },
+  {
+   "plant": "=1FV2.G1",
+   "location": "+1FU1",
+   "bmk": "-B1",
+   "path": "1.3",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "eingebaut in Antriebsmotor^(=1DV2.G1-M1)"
+  },
+  {
+   "plant": "=1FV2.G1",
+   "location": "+1FU1",
+   "bmk": "-B2",
+   "path": "1.5",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "eingebaut in Antriebsmotor^(=1DV2.G1-M1)"
+  },
+  {
+   "plant": "=1FV2.G1",
+   "location": "+1FU1",
+   "bmk": "-M1",
+   "path": "1.2",
+   "part_no": "ZM0910346",
+   "description": "AC-VORSCHUBMOTOR DSF 45M",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "Rows =1FV1.D1 -A1/-A2 and =1FV2.G1 -A1/-B1/-B2 have no part number; their only text is on the Funktionstext line, put in `function` with '^' kept as printed (description empty).",
+  "Last row (=1FV2.G1 -M1) printed in a different typeface (added later); part_no 'ZM0910346' - 0 vs O uncertain."
+ ]
+}

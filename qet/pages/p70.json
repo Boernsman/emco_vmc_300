@@ -1,0 +1,67 @@
+{
+  "pdf_page": 70,
+  "sheet": {
+    "plant": "=1FR1.M1", "location": "+1FL1", "blatt": "2", "of": "2",
+    "title_de": "AUTOMATISCHES SPANNMITTEL", "title_en": "automatic chuck",
+    "kind": "Stromlaufplan / circuit diagram", "date": "11.04.90", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D",
+    "revisions": ["1 Blatt neu (X530) 05.04.90 Nelwek 014252"]
+  },
+  "frame": {"x1": 33, "x8": 1445, "ytop": 105, "ybottom": 1105},
+  "elements": [
+    {"id": "s1", "type": "pb_no", "x": 250, "y": 425, "label": "+1FU1-S1", "comment": "13-14 foot switch"},
+    {"id": "x530a", "type": "box", "x": 222, "y": 733, "w": 140, "h": 85, "label": "=1FA0.M1-X530.",
+     "comment": "/2.4", "text": "+24V", "dashed": true, "pins": [
+       {"name": "X0:16", "side": "n", "x": 250, "y": 733}, {"name": "X0:17", "side": "n", "x": 330, "y": 733},
+       {"name": "X1:10", "side": "s", "x": 250, "y": 818}]},
+    {"id": "e10", "type": "pin", "x": 250, "y": 852, "label": "X02404:10"},
+    {"id": "a50a", "type": "box", "x": 190, "y": 885, "w": 120, "h": 40, "label": "=1FA0.M1+1FP1-A50",
+     "comment": "/2.1", "text": "", "pins": [{"name": "E0.7", "side": "n", "x": 250, "y": 885}]},
+
+    {"id": "s2", "type": "pb_no", "x": 532, "y": 425, "label": "+1FU1-S2", "comment": "13-14 foot switch"},
+    {"id": "x530b", "type": "box", "x": 503, "y": 733, "w": 140, "h": 85, "label": "=1FA0.M1-X530.",
+     "comment": "/2.4", "text": "+24V", "dashed": true, "pins": [
+       {"name": "X0:14", "side": "n", "x": 532, "y": 733}, {"name": "X0:15", "side": "n", "x": 613, "y": 733},
+       {"name": "X1:9", "side": "s", "x": 532, "y": 818}]},
+    {"id": "e9", "type": "pin", "x": 532, "y": 852, "label": "X02404:9"},
+    {"id": "a50b", "type": "box", "x": 472, "y": 885, "w": 120, "h": 40, "label": "=1FA0.M1+1FP1-A50",
+     "comment": "/2.1", "text": "", "pins": [{"name": "E0.6", "side": "n", "x": 532, "y": 885}]},
+
+    {"id": "x530c", "type": "box", "x": 787, "y": 733, "w": 142, "h": 85, "label": "=1FA0.M1-X530.",
+     "comment": "/2.4", "text": "+24V", "dashed": true, "pins": [
+       {"name": "X0:18", "side": "n", "x": 817, "y": 733}, {"name": "X0:19", "side": "n", "x": 898, "y": 733},
+       {"name": "X1:11", "side": "s", "x": 817, "y": 818}]},
+    {"id": "e11", "type": "pin", "x": 817, "y": 852, "label": "X02404:11"},
+    {"id": "a50c", "type": "box", "x": 757, "y": 885, "w": 120, "h": 40, "label": "=1FA0.M1+1FP1-A50",
+     "comment": "/2.1", "text": "", "pins": [{"name": "E1.0", "side": "n", "x": 817, "y": 885}]}
+  ],
+  "outlines": [],
+  "nets": [
+    {"nodes": ["x530a:X0:17", "s1:1"], "name": "+24V"},
+    {"nodes": ["s1:2", "x530a:X0:16"]},
+    {"nodes": ["x530a:X1:10", "e10:1"]},
+    {"nodes": ["e10:2", "a50a:E0.7"]},
+
+    {"nodes": ["x530b:X0:15", "s2:1"], "name": "+24V"},
+    {"nodes": ["s2:2", "x530b:X0:14"]},
+    {"nodes": ["x530b:X1:9", "e9:1"]},
+    {"nodes": ["e9:2", "a50b:E0.6"]},
+
+    {"nodes": ["x530c:X0:19", "x530c:X0:18"], "name": "+24V"},
+    {"nodes": ["x530c:X1:11", "e11:1"]},
+    {"nodes": ["e11:2", "a50c:E1.0"]}
+  ],
+  "texts": [
+    {"x": 240, "y": 1018, "text": "<1>"},
+    {"x": 522, "y": 1018, "text": "<2>"},
+    {"x": 1063, "y": 1080, "text": "<100>"},
+    {"x": 1340, "y": 1130, "text": "OP. F5Z 170"},
+    {"x": 1497, "y": 168, "text": "1 Fußtaster Spannmittel zu / foot switch chuck clamp"},
+    {"x": 1497, "y": 208, "text": "2 Fußtaster Spannmittel auf / foot switch chuck untie"}
+  ],
+  "uncertain": [
+    "Third path (X0:18-X0:19 -> E1.0) is a plain wire bridge with no device and no path number",
+    "X0:16 read as 16 (6/8 glyph ambiguity); E0.7, E0.6, E1.0 inputs",
+    "Foot switches S1/S2 drawn as NO contacts 13-14, transcribed as pb_no"
+  ]
+}

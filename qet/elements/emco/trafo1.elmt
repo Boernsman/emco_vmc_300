@@ -1,0 +1,23 @@
+<definition version="0.100.0" type="element" link_type="simple" width="100" height="60" hotspot_x="20" hotspot_y="30">
+<uuid uuid="{be568ef6-625f-cf8d-a3a4-b37e92c73bb2}"/>
+<names><name lang="en">Transformer 1-phase</name><name lang="de">Transformator 1-phasig</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<ellipse x="-11.0" y="-19.0" width="22" height="22" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<ellipse x="-11.0" y="-3.0" width="22" height="22" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-10" y1="-30" x2="-10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="-30" x2="10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-10" y1="-20" x2="-4" y2="-16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="-20" x2="4" y2="-16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-10" y1="30" x2="-10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="30" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-10" y1="20" x2="-4" y2="16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="20" x2="4" y2="16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="18" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c4d8fb5a-da66-d008-8a89-d5fe83e17842}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="18" y="-15" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{36d0c35d-f706-a153-8c4a-5161320e6203}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{d0e4f1b6-9904-452b-02f2-97da578717e9}" name="1" x="-10" y="-30" orientation="n" type="Generic"/>
+<terminal uuid="{93ab11d7-3e6d-1c05-92c8-bcdf1704cdd0}" name="2" x="10" y="-30" orientation="n" type="Generic"/>
+<terminal uuid="{bbead36b-9c98-51d3-fe53-0bd77374dfd1}" name="3" x="-10" y="30" orientation="s" type="Generic"/>
+<terminal uuid="{0b221ff8-410f-d315-5890-9a9439d6b15d}" name="4" x="10" y="30" orientation="s" type="Generic"/>
+</description>
+</definition>

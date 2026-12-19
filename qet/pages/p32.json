@@ -1,0 +1,47 @@
+{
+  "pdf_page": 32,
+  "sheet": {
+    "plant": "=1FA0.B1", "location": "", "blatt": "2", "of": "5",
+    "title_de": "HILFSANTRIEBE 3X380V", "title_en": "auxiliary drives 3x380V",
+    "kind": "Übersichtsschaltplan / summary circuit diagram", "date": "22.12.88", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D",
+    "revisions": ["1 Teilapp. TARM 125 neu 18.12.89 Nelwek"]
+  },
+  "frame": {"x1": 63, "x8": 1410, "ytop": 54, "ybottom": 1027},
+  "elements": [
+    {"id": "r1", "type": "ref", "x": 309, "y": 200, "rot": 270, "label": "1L/1.7"},
+    {"id": "q1", "type": "cb", "x": 309, "y": 498, "label": "=1FG1.D1-Q1", "comment": "1-1.6A (1.1A), motor protection, 3-phase single-line"},
+    {"id": "k1", "type": "no", "x": 309, "y": 650, "label": "=1FG1.D1-K1", "comment": "3-phase single-line"},
+    {"id": "m1", "type": "motor3", "x": 309, "y": 852, "label": "=1FG1.D1-M1", "comment": "220/380V 0.55kW\n1.7/1.0A"},
+    {"id": "q2", "type": "cb", "x": 541, "y": 498, "label": "=1FG2.D1-Q1", "comment": "motor protection, 3-phase single-line"},
+    {"id": "k2", "type": "no", "x": 541, "y": 650, "label": "=1FG2.D1-K1", "comment": "3-phase single-line"},
+    {"id": "m2", "type": "motor3", "x": 541, "y": 852, "label": "=1FG2.D1-M1", "comment": ""},
+    {"id": "q3", "type": "cb", "x": 773, "y": 498, "label": "=1FV1.D1-Q1", "comment": "motor protection, 3-phase single-line"},
+    {"id": "t1", "type": "box", "x": 748, "y": 615, "w": 82, "h": 80, "label": "=1FV1.D1-T1",
+     "comment": "1.5kVA 50/60Hz 380V +/-5% 2.28A\n380/115V 1.25/1.52A, 18V 16.1A", "text": "3-winding\ntransformer", "pins": [
+       {"name": "PRI", "side": "n", "x": 773, "y": 615}, {"name": "SEC", "side": "s", "x": 773, "y": 695}]},
+    {"id": "a1", "type": "box", "x": 712, "y": 829, "w": 119, "h": 58, "label": "=1FV1.D1-A1 / =1FV1.D1-A2", "dashed": true,
+     "comment": "", "text": "", "pins": [{"name": "IN", "side": "n", "x": 773, "y": 829}]}
+  ],
+  "outlines": [],
+  "nets": [
+    {"nodes": ["r1:1", "q1:1", "q2:1", "q3:1"], "name": "1L1...3"},
+    {"nodes": ["q1:2", "k1:1"]}, {"nodes": ["k1:2", "m1:V"]},
+    {"nodes": ["q2:2", "k2:1"]}, {"nodes": ["k2:2", "m2:V"]},
+    {"nodes": ["q3:2", "t1:PRI"]}, {"nodes": ["t1:SEC", "a1:IN"]}
+  ],
+  "texts": [
+    {"x": 325, "y": 237, "text": "1L1...3  380V  3/PE ~ 50Hz"},
+    {"x": 300, "y": 915, "text": "<1>"}, {"x": 530, "y": 915, "text": "<2>"}, {"x": 762, "y": 918, "text": "<3>"},
+    {"x": 1050, "y": 1000, "text": "<100>"},
+    {"x": 1418, "y": 118, "text": "1 Kühlmittelpumpe 1 / coolant pump 1"},
+    {"x": 1418, "y": 157, "text": "2 Kühlmittelpumpe 2 / coolant pump 2"},
+    {"x": 1418, "y": 196, "text": "3 Teilapparat TARM 125 / indexing heat TARM 125"}
+  ],
+  "uncertain": [
+    "Overview sheet: 3-phase single-line; Q1 motor protection breakers drawn as cb, K1 contacts as no",
+    "=1FV1.D1-T1 three-winding transformer as box; third (right) winding has no drawn connection",
+    "-A1/-A2 dashed box carries both tags =1FV1.D1-A1 and =1FV1.D1-A2",
+    "ref at top read as 1L/1.7 (rotated text)"
+  ]
+}

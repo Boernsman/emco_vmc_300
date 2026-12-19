@@ -1,0 +1,12 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="60" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{a9c86302-048a-c6b6-5eff-4363fec00315}"/>
+<names><name lang="en">Device p31_eb3</name><name lang="de">Gerät p31_eb3</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="40" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<text x="4" y="12" text="n/⎍" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b1b744f8-0b70-33c6-2163-f76dbbf8796f}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3be04204-07da-351b-5a5f-0563b6146293}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+
+</description>
+</definition>

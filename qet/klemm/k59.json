@@ -1,0 +1,117 @@
+{
+ "pdf_page": 59,
+ "strip": "=1FA0.M1-X111.2",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=21",
+  "location": "+1FP1",
+  "blatt": "5",
+  "of": "8",
+  "title_de": "STECKERLEISTE Drehgeber Teilapparat TANI 125",
+  "title_en": "frame connector rotary encoder indexing head TANI 125",
+  "date": "16.12.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Blatt neu 18.12.89 Nelwek"
+  ]
+ },
+ "rows": [
+  {
+   "terminal": "PE",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.7",
+   "to": "",
+   "bridge": false,
+   "signal": "Sh"
+  },
+  {
+   "terminal": "1",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua1"
+  },
+  {
+   "terminal": "2",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "0V"
+  },
+  {
+   "terminal": "3",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua2"
+  },
+  {
+   "terminal": "4",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua0"
+  },
+  {
+   "terminal": "5",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "+5V"
+  },
+  {
+   "terminal": "9",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua1"
+  },
+  {
+   "terminal": "10",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "Ua2"
+  },
+  {
+   "terminal": "11",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "0V"
+  },
+  {
+   "terminal": "12",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "/Ua0"
+  },
+  {
+   "terminal": "14",
+   "from": "=1FV2.G1+1FU1-X112.2",
+   "xref": "=1FV2.G1/1.8",
+   "to": "",
+   "bridge": false,
+   "signal": "+5V"
+  }
+ ],
+ "notes": [
+  "Signal names with leading '/' are printed with an overbar (inverted signal).",
+  "'von' entries carry no pin number (connector X112.2 only)."
+ ],
+ "uncertain": [
+  "xref digits tiny: PE read /1.7, others /1.8",
+  "revision date read 18.12.89 (could be 16.12.89)"
+ ]
+}

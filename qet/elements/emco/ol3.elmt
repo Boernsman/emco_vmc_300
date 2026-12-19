@@ -1,0 +1,25 @@
+<definition version="0.100.0" type="element" link_type="master" width="110" height="40" hotspot_x="30" hotspot_y="20">
+<uuid uuid="{de957ec6-bb03-0468-2bbb-85949fc76b03}"/>
+<names><name lang="en">Thermal overload relay 3-pole</name><name lang="de">Thermisches Überstromrelais 3-polig</name></names>
+<kindInformations><kindInformation name="type">protection</kindInformation></kindInformations>
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="-20" y1="-20" x2="-20" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-20" y1="8" x2="-20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<polygon x1="-20" y1="-8" x2="-24" y2="-8" x3="-24" y3="8" x4="-20" y4="8" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="-20" x2="0" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="8" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<polygon x1="0" y1="-8" x2="-4" y2="-8" x3="-4" y3="8" x4="0" y4="8" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="-20" x2="20" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="8" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<polygon x1="20" y1="-8" x2="16" y2="-8" x3="16" y3="8" x4="20" y4="8" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="-28" y="-12" width="52" height="24" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<dynamic_text x="28" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{419d970c-d066-fa24-a834-76465bd8d4d7}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="28" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{927fa157-b171-bd05-34ae-9b5366b9c079}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{9cd41c42-8e79-9c85-b4e1-20e2794c31f0}" name="1" x="-20" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{0249b4e5-9bab-34eb-b611-4062df2769ce}" name="3" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{b38852df-8be3-a7e0-6320-d3f5e86c2d20}" name="5" x="20" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{e898ef31-98a5-54df-d5c8-ab9fe83f9cfb}" name="2" x="-20" y="20" orientation="s" type="Generic"/>
+<terminal uuid="{91b3a06c-ea28-72ad-7b97-e4f4e17253d9}" name="4" x="0" y="20" orientation="s" type="Generic"/>
+<terminal uuid="{aa323df3-d5fa-18b2-f0b0-cec56252ec6b}" name="6" x="20" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

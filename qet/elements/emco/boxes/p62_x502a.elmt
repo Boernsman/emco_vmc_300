@@ -1,0 +1,21 @@
+<definition version="0.100.0" type="element" link_type="simple" width="210" height="160" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{5a7c45a0-399c-9888-8dd0-12dfa0e5453a}"/>
+<names><name lang="en">Device p62_x502a</name><name lang="de">Gerät p62_x502a</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="190" height="140" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="131" y="7" text="X1:20" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="60" y1="140" x2="60" y2="150" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="138" text="X0:5" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="130" y1="140" x2="130" y2="150" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="131" y="138" text="X0:7" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="Verstärker / amplifier" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="35" text="+24V  LED  GND" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c5e99a35-e5bb-f2e5-eefc-74d0b2d471e3}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="152" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ad1fc0ed-458a-d95a-6632-87c5e9da5f86}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{511d8b53-7da1-5da1-330c-0ef3bfe5ef87}" name="X1:20" x="130" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{205fef5a-913f-c82f-1a5a-51bfdbd66fd4}" name="X0:5" x="60" y="150" orientation="s" type="Generic"/>
+<terminal uuid="{3730c2a7-5c6b-175f-bc84-256b2e4b0b1a}" name="X0:7" x="130" y="150" orientation="s" type="Generic"/>
+</description>
+</definition>

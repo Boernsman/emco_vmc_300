@@ -1,0 +1,177 @@
+{
+ "pdf_page": 12,
+ "list_page": "3",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F3",
+   "path": "1.5",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F3",
+   "path": "1.5",
+   "part_no": "ZEE750081",
+   "description": "GLASROHRSICHERUNG 6,3A M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F4",
+   "path": "1.5",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-F4",
+   "path": "1.5",
+   "part_no": "ZEE750081",
+   "description": "GLASROHRSICHERUNG 6,3A M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-P1",
+   "path": "1.2",
+   "part_no": "ZEB000622",
+   "description": "BETRIEBSSTUNDENZÄHLER TYPE 621 24VDC AUFSCHNAPPBAR AUF TS 35",
+   "order_no": "",
+   "manufacturer": "PAUSER",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-V1",
+   "path": "1.2",
+   "part_no": "R5A129000",
+   "description": "24V - NETZGERÄT",
+   "order_no": "",
+   "manufacturer": "EMCO",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-X502",
+   "path": "4.5",
+   "part_no": "R5A121000",
+   "description": "KLEMMLEISTENUMSETZER X 502 AUSGÄNGE VERST. A 2.0-2.7",
+   "order_no": "",
+   "manufacturer": "EMCO",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-X502",
+   "path": "6.2",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-X503",
+   "path": "4.6",
+   "part_no": "R3Y975000",
+   "description": "KLEMMLEISTENUMSETZER X503 RELAIS AUSGÄNGE VERST. A 3.0-3.7",
+   "order_no": "",
+   "manufacturer": "EMCO",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-X530",
+   "path": "6.2",
+   "part_no": "Y1A853000",
+   "description": "KLEMMLEISTENUMSETZER X 530 EINGÄNGE E 0.0-3.7",
+   "order_no": "",
+   "manufacturer": "EMCO",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FL1",
+   "bmk": "-X530",
+   "path": "2.4",
+   "part_no": "",
+   "description": "",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A2",
+   "path": "5.2",
+   "part_no": "ZEG000730",
+   "description": "Steuerung SINUMERIK 810M GA1 VMC300",
+   "order_no": "",
+   "manufacturer": "SIEMENS",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A2",
+   "path": "5.2",
+   "part_no": "ZME290507",
+   "description": "Ersatzteil PUFFER BATTERIE zu SINUMERIK 810",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A2",
+   "path": "5.2",
+   "part_no": "ZME290528",
+   "description": "Ersatzteil NETZGERÄT zu SINUMERIK 810",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-A5",
+   "path": "6.2",
+   "part_no": "ZEE750044",
+   "description": "Ersatzteil SICHERUNG 6.3A/250V zu I/O BOARD enthalten bei^Steuerung 810T^(=1DA0.M1-A2)",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "-X502 path 6.2 and -X530 path 2.4: printed with empty SachNr./description (second use of the same part as the row above); description left empty",
+  "-A5: '^' characters printed literally in 'enthalten bei^Steuerung 810T^(=1DA0.M1-A2)' (probably typesetting artefacts for spaces); note says 810T and =1DA0 although list is VMC301/810M",
+  "ZME290507, ZME290528, ZEE750044 Ersatzteil rows: no manufacturer printed"
+ ]
+}

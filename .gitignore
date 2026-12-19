@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+qet/build/stage_*.qet
+.DS_Store
+# EMCO's original documentation scans are not published (see NOTICE.md)
+BRN3C2AF484E5BC_*.pdf
+qet/scans/

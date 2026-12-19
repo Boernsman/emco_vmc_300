@@ -1,0 +1,97 @@
+# EMCO VMC 300 – machine I/O (7i77 field I/O = original E0.0–E3.7 / A2.x, A0.x)
+# Addresses in comments are the original SINUMERIK 810M PLC addresses (docs/io-map.csv).
+# Input polarity (NO/NC, "Störung" active high or low) is NOT shown in the drawings: every
+# fault input below is marked [POL] – verify with halshow before trusting it.
+
+loadrt and2   names=and.estop1,and.estop2,and.xamp,and.yamp,and.zamp
+loadrt not    names=not.xrdy,not.yrdy,not.zrdy,not.door
+loadrt timedelay names=td.amp
+loadrt message names=msg.drvsupply,msg.thermspindle,msg.thermfan,msg.thermcool,msg.thermlube messages="Drive power supply fault (E2.3),Spindle drive over-temperature (E1.2),Spindle fan over-temperature (E1.1),Coolant pump over-temperature (E1.3),Lube pump over-temperature (E1.4)"
+
+addf and.estop1 servo-thread
+addf and.estop2 servo-thread
+addf and.xamp   servo-thread
+addf and.yamp   servo-thread
+addf and.zamp   servo-thread
+addf not.xrdy   servo-thread
+addf not.yrdy   servo-thread
+addf not.zrdy   servo-thread
+addf not.door   servo-thread
+addf td.amp     servo-thread
+addf msg.drvsupply   servo-thread
+addf msg.thermspindle servo-thread
+addf msg.thermfan    servo-thread
+addf msg.thermcool   servo-thread
+addf msg.thermlube   servo-thread
+
+# ---------------------------------------------------------------- E-stop chain
+# Hardwired: E-stop +1FP1-S1 + door -> safety relay -> drive contactor =1FA1.C1-K1 and RFG lines.
+# LinuxCNC only sees the result and adds its own enable in series (7i84 output-00, see panel.hal).
+net safety-ok        <= [HMOT](CARD0).7i77.0.0.input-00          # E0.0 safety relay OK (was "Not-Aus Numerik")
+net drv-supply-fault <= [HMOT](CARD0).7i77.0.0.input-19          # E2.3 Störung Stromversorgung  [POL]
+net drv-supply-ok    <= [HMOT](CARD0).7i77.0.0.input-19-not
+net safety-ok        => and.estop1.in0
+net drv-supply-ok    => and.estop1.in1
+net estop-chain      <= and.estop1.out => and.estop2.in0
+net drive-power-on   <= iocontrol.0.user-enable-out => and.estop2.in1
+net estop-ok         <= and.estop2.out => iocontrol.0.emc-enable-in
+net drv-supply-fault => msg.drvsupply.trigger
+
+# Drive power contactor K1 (A2.0 "Stromversorgung Antriebe EIN") follows machine-on
+net drive-power-on   => [HMOT](CARD0).7i77.0.0.output-00   # A2.0
+
+# ---------------------------------------------------------------- drive ready -> amp fault
+# "Ready Bb" of the BUS drives is only valid shortly after enable: check 1 s after machine-is-enabled
+setp td.amp.on-delay 1.0
+setp td.amp.off-delay 0.0
+net machine-is-enabled => td.amp.in
+net amp-check        <= td.amp.out => and.xamp.in0 and.yamp.in0 and.zamp.in0
+net x-ready          <= [HMOT](CARD0).7i77.0.0.input-20 => not.xrdy.in   # E2.4 Ready Bb X
+net y-ready          <= [HMOT](CARD0).7i77.0.0.input-21 => not.yrdy.in   # E2.5 Ready Bb Y
+net z-ready          <= [HMOT](CARD0).7i77.0.0.input-22 => not.zrdy.in   # E2.6 Ready Bb Z
+net x-notready       <= not.xrdy.out => and.xamp.in1
+net y-notready       <= not.yrdy.out => and.yamp.in1
+net z-notready       <= not.zrdy.out => and.zamp.in1
+net x-amp-fault      <= and.xamp.out
+net y-amp-fault      <= and.yamp.out
+net z-amp-fault      <= and.zamp.out
+
+# ---------------------------------------------------------------- home / reference switches
+net x-home-sw        <= [HMOT](CARD0).7i77.0.0.input-29          # E3.5 Endschalter Referenzpunkt X  [POL]
+net y-home-sw        <= [HMOT](CARD0).7i77.0.0.input-30          # E3.6 Referenzpunkt Y
+net z-home-sw        <= [HMOT](CARD0).7i77.0.0.input-31          # E3.7 Referenzpunkt Z
+# No hard-limit inputs exist in the original I/O list (PLAN.md §14 q10) – soft limits only for now.
+
+# ---------------------------------------------------------------- door
+net door-closed      <= [HMOT](CARD0).7i77.0.0.input-26 => not.door.in   # E3.2 Sicherheitsschaltung Tür  [POL]
+net door-open        <= not.door.out => motion.feed-inhibit spindle.0.inhibit
+
+# ---------------------------------------------------------------- thermal / process faults -> messages
+net therm-spindle    <= [HMOT](CARD0).7i77.0.0.input-10 => msg.thermspindle.trigger   # E1.2 [POL]
+net therm-fan        <= [HMOT](CARD0).7i77.0.0.input-09 => msg.thermfan.trigger       # E1.1 [POL]
+net therm-coolant    <= [HMOT](CARD0).7i77.0.0.input-11 => msg.thermcool.trigger      # E1.3 [POL]
+net therm-lube       <= [HMOT](CARD0).7i77.0.0.input-12 => msg.thermlube.trigger      # E1.4 [POL]
+
+# ---------------------------------------------------------------- tool changer ("Werkzeugwender", =1FD1.M1)
+# Carousel turned by the spindle (see hal/atc.hal). Signals used by the atc component and the screen.
+net atc-strobe       <= [HMOT](CARD0).7i77.0.0.input-01          # E0.1 B1 strobe
+net atc-pos1         <= [HMOT](CARD0).7i77.0.0.input-02          # E0.2 B2 position 1
+net atc-zpos         <= [HMOT](CARD0).7i77.0.0.input-03          # E0.3 Positionsüberwachung Z
+net atc-precontrol   <= [HMOT](CARD0).7i77.0.0.input-04          # E0.4 B3 Vorsteuerung
+net atc-cleaning     <= motion.digital-out-00 => [HMOT](CARD0).7i77.0.0.output-04   # A2.4 Y1 cleaning (M64/M65 P0)
+# Automatic carousel: hal/atc.hal + nc_subroutines/vmc300_m6.ngc
+
+# ---------------------------------------------------------------- workholding (=1FA1.M1 / =1FR1.M1)
+net clamp-foot-1     <= [HMOT](CARD0).7i77.0.0.input-06          # E0.6 Fußschalter Spannmittel
+net clamp-foot-2     <= [HMOT](CARD0).7i77.0.0.input-07          # E0.7 Fußschalter Spannmittel
+net clamp-press-coll <= [HMOT](CARD0).7i77.0.0.input-13          # E1.5 Druckschalter Spannmittel Zange
+net clamp-press-chuck <= [HMOT](CARD0).7i77.0.0.input-14         # E1.6 Druckschalter Spannmittel Futter
+
+# ---------------------------------------------------------------- coolant, beacon, 4th axis
+net coolant-flood    <= iocontrol.0.coolant-flood => [HMOT](CARD0).7i77.0.0.output-01  # A2.1 Kühlmittelpumpe 1 (M8)
+net coolant-mist     <= iocontrol.0.coolant-mist  => [HMOT](CARD0).7i77.0.0.output-03  # A2.3 Kühlmittelpumpe 2 (M7)
+net beacon           <= motion.digital-out-02     => [HMOT](CARD0).7i77.0.0.output-06  # A2.6 Rundumwarnleuchte (M64/M65 P2)
+net tani-clamp       <= motion.digital-out-01     => [HMOT](CARD0).7i77.0.0.output-05  # A2.5 TANI Klemmung / TARM Start (M64 P1)
+net tani-ref         <= [HMOT](CARD0).7i77.0.0.input-16 => motion.digital-in-00         # E2.0 TANI Ref / TARM fertig (M66 P0)
+net tani-clamped     <= [HMOT](CARD0).7i77.0.0.input-17 => motion.digital-in-01         # E2.1 TANI Klemmung
+net tani-ready       <= [HMOT](CARD0).7i77.0.0.input-18 => motion.digital-in-02         # E2.2 TANI Ready Bb

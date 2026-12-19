@@ -1,0 +1,50 @@
+{
+  "pdf_page": 33,
+  "sheet": {
+    "plant": "=1FA0.B1", "location": "", "blatt": "3", "of": "5",
+    "title_de": "VERBRAUCHER 220V", "title_en": "consumer 220V",
+    "kind": "Übersichtsschaltplan / summary circuit diagram", "date": "09.03.89", "drawn_by": "Nelwek",
+    "drawing_no": "VMC300/810M/ST/D", "revisions": []
+  },
+  "frame": {"x1": 73, "x8": 1420, "ytop": 60, "ybottom": 1032},
+  "elements": [
+    {"id": "r1", "type": "ref", "x": 352, "y": 230, "rot": 270, "label": "2L/1.7"},
+    {"id": "r2", "type": "ref", "x": 1105, "y": 354, "label": "2L3N/4.1"},
+    {"id": "f1", "type": "fuse", "x": 352, "y": 427, "label": "=1FA0.E1-F1", "comment": "2.5A"},
+    {"id": "q1", "type": "cb", "x": 352, "y": 590, "label": "=1FH1.E1-Q1", "comment": "0.63-1A (0.65A), motor protection"},
+    {"id": "k1", "type": "no", "x": 352, "y": 680, "label": "=1FH1.E1-K1", "comment": ""},
+    {"id": "m1", "type": "motor1", "x": 352, "y": 847, "label": "=1FH1.E1-M1", "comment": "220V 0.65A\n150W"},
+    {"id": "l1", "type": "choke", "x": 567, "y": 670, "label": "=1FA0.E1-L1", "comment": "220V\n0.395A"},
+    {"id": "e1", "type": "lamp", "x": 567, "y": 847, "label": "=1FA0.E1-E1", "comment": "220V 14W (fluorescent)"},
+    {"id": "f2", "type": "fuse", "x": 795, "y": 427, "label": "=1FA0.E2-F1", "comment": "2.5A"},
+    {"id": "l2", "type": "choke", "x": 795, "y": 670, "label": "=1FA0.E2-L1", "comment": "220V\n0.395A"},
+    {"id": "e2", "type": "lamp", "x": 795, "y": 847, "label": "=1FA0.E2-E1", "comment": "220V 14W (fluorescent)"},
+    {"id": "x10", "type": "pin", "x": 1010, "y": 862, "label": "=1FA0.E2-X10", "comment": "220V socket"}
+  ],
+  "outlines": [],
+  "nets": [
+    {"nodes": ["r1:1", "f1:1", "f2:1", "r2:1"], "name": "380/220V 3/N/PE"},
+    {"nodes": ["f1:2", "q1:1", "l1:1"], "name": "2L1"},
+    {"nodes": ["q1:2", "k1:1"]}, {"nodes": ["k1:2", "m1:1"]},
+    {"nodes": ["l1:2", "e1:1"]},
+    {"nodes": ["f2:2", "l2:1", "x10:1"], "name": "2L2"},
+    {"nodes": ["l2:2", "e2:1"]}
+  ],
+  "texts": [
+    {"x": 380, "y": 325, "text": "380/220V 3/N/PE ~ 50/60Hz"},
+    {"x": 323, "y": 363, "text": "2L1"}, {"x": 756, "y": 363, "text": "2L2"},
+    {"x": 346, "y": 965, "text": "<1>"}, {"x": 560, "y": 965, "text": "<2>"},
+    {"x": 788, "y": 967, "text": "<3>"}, {"x": 1002, "y": 967, "text": "<4>"},
+    {"x": 1055, "y": 1008, "text": "<100>"},
+    {"x": 1428, "y": 124, "text": "1 Schmiermittelpumpe / lubrication pump"},
+    {"x": 1428, "y": 163, "text": "2 Maschinenlampe / machine lamp"},
+    {"x": 1428, "y": 202, "text": "3 Maschinenlampe / machine lamp"},
+    {"x": 1428, "y": 241, "text": "4 Steckdose 220V / socket 220V"}
+  ],
+  "uncertain": [
+    "Overview single-line: neutral/return conductors not drawn; motor/lamps/socket second pins left open",
+    "right ref read as 2L3N/4.1 (could be 2L3/4.1)",
+    "lamps -E1 are fluorescent tubes (oval with XXX) mapped to lamp; -L1 are their ballast chokes",
+    "socket -X10 mapped to pin type"
+  ]
+}

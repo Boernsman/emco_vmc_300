@@ -1,0 +1,17 @@
+{
+  "pdf_page": 23,
+  "strip": "=1FB1.U1-X11",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "12", "of": "21",
+            "title_de": "STECKER-LEISTE Lüfter BUH 2-60/60-34", "title_en": "frame connector fan BUH 2-60/60-34",
+            "date": "06.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": []},
+  "rows": [
+    {"terminal": "PE", "from": "=1FL1-PE:2", "xref": "=1FB1.G1/1.7", "to": "=1FB1.E3-E1:PE", "bridge": false, "signal": "PE"},
+    {"terminal": "1", "from": "=1FA1.C1-X11:2", "xref": "=1FB1.G1/1.8", "to": "=1FB1.E3-E1", "bridge": false, "signal": "2L3"},
+    {"terminal": "2", "from": "", "xref": "=1FB1.G1/1.8", "to": "", "bridge": false, "signal": "2L3"},
+    {"terminal": "3", "from": "=1FA1.C1-X11:4", "xref": "=1FB1.G1/1.7", "to": "=1FB1.E3-E1", "bridge": false, "signal": "N"},
+    {"terminal": "4", "from": "", "xref": "=1FB1.G1/1.7", "to": "", "bridge": false, "signal": "N"}
+  ],
+  "notes": ["header prints 'Anschlußleiste', title block prints 'STECKER-LEISTE / frame connector'", "Bemerkung markers '2L3 ┬' and 'N ┬' are brackets; applied to terminals 1-2 and 3-4"],
+  "uncertain": ["PE row from printed '=1FL1-PE:2' (with '=', page 9 prints '+1FL1-PE:2'); kept as printed", "xrefs 1.7/1.8 small print, 7/8 read from glyph shape", "bracket span of 2L3 (1-2) and N (3-4) inferred"]
+}

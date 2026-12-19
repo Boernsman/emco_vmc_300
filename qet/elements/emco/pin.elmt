@@ -1,0 +1,15 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="20" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{050d3066-f821-1e83-f047-bc7c5851379c}"/>
+<names><name lang="en">Plug connector pin</name><name lang="de">Steckverbinder-Kontakt</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-10" x2="0" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<arc x="-5" y="-6" width="10" height="8" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="2" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-1" y1="2" x2="1" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="6" y="-10" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{61500596-201c-cfcb-4f3a-2a77f69e9b21}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="6" y="-2" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{e9041bfb-a817-8d8e-7495-1d5ee10e7896}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{2650b08f-5b5c-20ea-6dbd-c6af806c5c77}" name="1" x="0" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{9bdcd5e7-c95a-a786-79f4-54b221905038}" name="2" x="0" y="10" orientation="s" type="Generic"/>
+</description>
+</definition>

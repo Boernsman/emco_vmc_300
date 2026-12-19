@@ -1,0 +1,167 @@
+{
+ "pdf_page": 10,
+ "list_page": "1",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.2",
+   "part_no": "ZEL683250",
+   "description": "SICHERUNGSAUTOMAT S 273 K25 3POLIG KAR.K",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-F2",
+   "path": "1.4",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-F2",
+   "path": "1.4",
+   "part_no": "ZEE750082",
+   "description": "GLASROHRSICHERUNG 4,0A M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-F3",
+   "path": "1.4",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-F3",
+   "path": "1.4",
+   "part_no": "ZEE750082",
+   "description": "GLASROHRSICHERUNG 4,0A M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-F4",
+   "path": "1.4",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-F4",
+   "path": "1.4",
+   "part_no": "ZEE750082",
+   "description": "GLASROHRSICHERUNG 4,0A M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-Q0",
+   "path": "1.2",
+   "part_no": "ZES040010",
+   "description": "HAUPTSCHALTER KG41 VDE0113 FÜR VORHÄNGESCHLOSS",
+   "order_no": "KG41-C51840E",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.C0",
+   "location": "+1FL1",
+   "bmk": "-T1",
+   "path": "1.4",
+   "part_no": "ZET040150",
+   "description": "TRENNTRANSFORMATOR DYY IP00 1,5KVA PRIM. 3X380 +/- 5%  SEK.3X380V/N 3X18V/115V",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E1",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E1",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEE750080",
+   "description": "GLASROHRSICHERUNG 2,5A/M 5X30",
+   "order_no": "",
+   "manufacturer": "WICKMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E1",
+   "location": "+1FL1",
+   "bmk": "-L1",
+   "path": "1.3",
+   "part_no": "ZEG200114",
+   "description": "VORSCHALTGERÄT FÜR LAMPE SRL114",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E1",
+   "location": "+1FU1",
+   "bmk": "-E1",
+   "path": "1.3",
+   "part_no": "ZEE531140",
+   "description": "WALDMANNLEUCHTE OHNE DROSSEL  SRL 114 MIT LEUCHTSTOFFRÖHRE 14WATT",
+   "order_no": "",
+   "manufacturer": "HILLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.E2",
+   "location": "+1FL1",
+   "bmk": "-F1",
+   "path": "1.4",
+   "part_no": "ZEK222001",
+   "description": "SICHERUNGSKLEMME  UK5 HESI",
+   "order_no": "",
+   "manufacturer": "PHÖNIX",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "Page starts with a list title block: 'GERÄTESTÜCKLISTE/appliance list VMC301 06.04.90', Projektbez: ELEKTR. DOKUMENTATION, Zeichn.Nr.: VMC300/810M/ST/D, AuftragsNr: 530060",
+  "-F1 ZEL683250 (Sicherungsautomat): no manufacturer printed",
+  "-Q0: digit zero vs letter O ambiguous in this font; same for 'IP00'",
+  "-L1 ZEG200114: no manufacturer printed"
+ ]
+}

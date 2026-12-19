@@ -1,0 +1,14 @@
+{
+  "pdf_page": 15,
+  "strip": "=1FA1.C1-X30",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "8", "of": "21",
+            "title_de": "KLEMMEN-PLAN Synchronisation BUC 2-60/60-34", "title_en": "terminal strip synchronisation BUC 2-60/60-34",
+            "date": "07.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": []},
+  "rows": [
+    {"terminal": "L1", "from": "=1FA1.C1-F1", "xref": "=1FA1.C1/1.4", "to": "", "bridge": false, "signal": "380V BUC Sync."},
+    {"terminal": "L2", "from": "=1FA1.C1-F2", "xref": "=1FA1.C1/1.4", "to": "", "bridge": false, "signal": "380V BUC Sync."}
+  ],
+  "notes": [],
+  "uncertain": []
+}

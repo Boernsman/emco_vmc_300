@@ -1,0 +1,500 @@
+{
+ "pdf_page": 61,
+ "sheet": {
+  "plant": "=1FG0.D1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "KÜHLMITTELPUMPE 1+2 LEISTUNG",
+  "title_en": "power coolant pumps 1+2",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "16.12.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Signalquerv. 1L1..3 ab neu 16.12.89 Nelwek"
+  ]
+ },
+ "frame": {
+  "x1": 60,
+  "x8": 1403,
+  "ytop": 64,
+  "ybottom": 1034
+ },
+ "elements": [
+  {
+   "id": "rl1",
+   "type": "ref",
+   "x": 302,
+   "y": 141,
+   "rot": 180,
+   "label": "1L1...3/=1FR1.C1/1.4"
+  },
+  {
+   "id": "rr1",
+   "type": "ref",
+   "x": 1160,
+   "y": 145,
+   "rot": 0,
+   "label": "1L1...3/=1FV1.D1/1.2"
+  },
+  {
+   "id": "rl2",
+   "type": "ref",
+   "x": 302,
+   "y": 160,
+   "rot": 180,
+   "label": "1L1...3/=1FR1.C1/1.4"
+  },
+  {
+   "id": "rr2",
+   "type": "ref",
+   "x": 1160,
+   "y": 164,
+   "rot": 0,
+   "label": "1L1...3/=1FV1.D1/1.2"
+  },
+  {
+   "id": "rl3",
+   "type": "ref",
+   "x": 302,
+   "y": 180,
+   "rot": 180,
+   "label": "1L1...3/=1FR1.C1/1.4"
+  },
+  {
+   "id": "rr3",
+   "type": "ref",
+   "x": 1160,
+   "y": 184,
+   "rot": 0,
+   "label": "1L1...3/=1FV1.D1/1.2"
+  },
+  {
+   "id": "rpel",
+   "type": "ref",
+   "x": 285,
+   "y": 199,
+   "rot": 180,
+   "label": "PE2/=1FC3.G1/1.5"
+  },
+  {
+   "id": "rper",
+   "type": "ref",
+   "x": 1190,
+   "y": 205,
+   "rot": 0,
+   "label": "PE2/=1FH1.E1/1.2"
+  },
+  {
+   "id": "x2_32",
+   "type": "terminal",
+   "x": 323,
+   "y": 141,
+   "label": "+1FL1-X2:32"
+  },
+  {
+   "id": "x2_42",
+   "type": "terminal",
+   "x": 361,
+   "y": 160,
+   "label": "+1FL1-X2:42"
+  },
+  {
+   "id": "x2_52",
+   "type": "terminal",
+   "x": 400,
+   "y": 180,
+   "label": "+1FL1-X2:52"
+  },
+  {
+   "id": "q1",
+   "type": "mpcb3",
+   "x": 361,
+   "y": 370,
+   "label": "=1FG1.D1-Q1",
+   "comment": "In=1,1A\n1-1.6A"
+  },
+  {
+   "id": "k1",
+   "type": "no_power3",
+   "x": 361,
+   "y": 510,
+   "label": "=1FG1.D1-K1",
+   "comment": "=1FG0.M1/1.2"
+  },
+  {
+   "id": "m1",
+   "type": "motor3",
+   "x": 361,
+   "y": 838,
+   "label": "=1FG1.D1+1FU1-M1",
+   "comment": "220/380V\n1.7/1.0A 0.55kW"
+  },
+  {
+   "id": "pe1",
+   "type": "pe",
+   "x": 438,
+   "y": 805,
+   "label": ""
+  },
+  {
+   "id": "a1",
+   "type": "box",
+   "x": 582,
+   "y": 676,
+   "w": 98,
+   "h": 96,
+   "label": "=1FG1.D1-A1",
+   "comment": "RC",
+   "text": "RC",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "U",
+     "side": "n",
+     "x": 592,
+     "y": 676
+    },
+    {
+     "name": "V",
+     "side": "n",
+     "x": 631,
+     "y": 676
+    },
+    {
+     "name": "W",
+     "side": "n",
+     "x": 672,
+     "y": 676
+    }
+   ]
+  },
+  {
+   "id": "x2_33",
+   "type": "terminal",
+   "x": 901,
+   "y": 143,
+   "label": "+1FL1-X2:33"
+  },
+  {
+   "id": "x2_43",
+   "type": "terminal",
+   "x": 939,
+   "y": 163,
+   "label": "+1FL1-X2:43"
+  },
+  {
+   "id": "x2_53",
+   "type": "terminal",
+   "x": 978,
+   "y": 183,
+   "label": "+1FL1-X2:53"
+  },
+  {
+   "id": "q2",
+   "type": "mpcb3",
+   "x": 939,
+   "y": 370,
+   "label": "=1FG2.D1-Q1",
+   "comment": "In=1,1A\n1-1.6A"
+  },
+  {
+   "id": "k2",
+   "type": "no_power3",
+   "x": 939,
+   "y": 510,
+   "label": "=1FG2.D1-K1",
+   "comment": "=1FG0.M1/1.3"
+  },
+  {
+   "id": "m2",
+   "type": "motor3",
+   "x": 939,
+   "y": 838,
+   "label": "=1FG2.D1+1FU1-M1",
+   "comment": "220/380V\n4.67/2.7A 1.1kW"
+  },
+  {
+   "id": "pe2",
+   "type": "pe",
+   "x": 1015,
+   "y": 805,
+   "label": ""
+  },
+  {
+   "id": "a2",
+   "type": "box",
+   "x": 1159,
+   "y": 681,
+   "w": 98,
+   "h": 96,
+   "label": "=1FG2.D1-A2",
+   "comment": "RC",
+   "text": "RC",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "U",
+     "side": "n",
+     "x": 1170,
+     "y": 681
+    },
+    {
+     "name": "V",
+     "side": "n",
+     "x": 1207,
+     "y": 681
+    },
+    {
+     "name": "W",
+     "side": "n",
+     "x": 1249,
+     "y": 681
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "x2_32:2",
+    "q1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "q1:2",
+    "k1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x2_42:2",
+    "q1:3"
+   ]
+  },
+  {
+   "nodes": [
+    "q1:4",
+    "k1:3"
+   ]
+  },
+  {
+   "nodes": [
+    "x2_52:2",
+    "q1:5"
+   ]
+  },
+  {
+   "nodes": [
+    "q1:6",
+    "k1:5"
+   ]
+  },
+  {
+   "nodes": [
+    "k1:2",
+    "m1:U",
+    "a1:U"
+   ],
+   "name": "U"
+  },
+  {
+   "nodes": [
+    "k1:4",
+    "m1:V",
+    "a1:V"
+   ],
+   "name": "V"
+  },
+  {
+   "nodes": [
+    "k1:6",
+    "m1:W",
+    "a1:W"
+   ],
+   "name": "W"
+  },
+  {
+   "nodes": [
+    "x2_33:2",
+    "q2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "q2:2",
+    "k2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x2_43:2",
+    "q2:3"
+   ]
+  },
+  {
+   "nodes": [
+    "q2:4",
+    "k2:3"
+   ]
+  },
+  {
+   "nodes": [
+    "x2_53:2",
+    "q2:5"
+   ]
+  },
+  {
+   "nodes": [
+    "q2:6",
+    "k2:5"
+   ]
+  },
+  {
+   "nodes": [
+    "k2:2",
+    "m2:U",
+    "a2:U"
+   ],
+   "name": "U"
+  },
+  {
+   "nodes": [
+    "k2:4",
+    "m2:V",
+    "a2:V"
+   ],
+   "name": "V"
+  },
+  {
+   "nodes": [
+    "k2:6",
+    "m2:W",
+    "a2:W"
+   ],
+   "name": "W"
+  },
+  {
+   "nodes": [
+    "rl1:1",
+    "x2_32:1",
+    "x2_33:1",
+    "rr1:1"
+   ],
+   "name": "1L1"
+  },
+  {
+   "nodes": [
+    "rl2:1",
+    "x2_42:1",
+    "x2_43:1",
+    "rr2:1"
+   ],
+   "name": "1L2"
+  },
+  {
+   "nodes": [
+    "rl3:1",
+    "x2_52:1",
+    "x2_53:1",
+    "rr3:1"
+   ],
+   "name": "1L3"
+  },
+  {
+   "nodes": [
+    "rpel:1",
+    "pe1:PE",
+    "pe2:PE",
+    "rper:1"
+   ],
+   "name": "PE"
+  }
+ ],
+ "texts": [
+  {
+   "x": 331,
+   "y": 442,
+   "text": "13/14 21/22 =1FG0.M1/1.5"
+  },
+  {
+   "x": 909,
+   "y": 442,
+   "text": "13/14 21/22 =1FG0.M1/1.5"
+  },
+  {
+   "x": 328,
+   "y": 775,
+   "text": "U"
+  },
+  {
+   "x": 366,
+   "y": 775,
+   "text": "V"
+  },
+  {
+   "x": 404,
+   "y": 775,
+   "text": "W"
+  },
+  {
+   "x": 442,
+   "y": 775,
+   "text": "PE"
+  },
+  {
+   "x": 906,
+   "y": 778,
+   "text": "U"
+  },
+  {
+   "x": 944,
+   "y": 778,
+   "text": "V"
+  },
+  {
+   "x": 982,
+   "y": 778,
+   "text": "W"
+  },
+  {
+   "x": 1020,
+   "y": 778,
+   "text": "PE"
+  },
+  {
+   "x": 350,
+   "y": 968,
+   "text": "<1>"
+  },
+  {
+   "x": 925,
+   "y": 970,
+   "text": "<2>"
+  },
+  {
+   "x": 1040,
+   "y": 1012,
+   "text": "<100>"
+  },
+  {
+   "x": 1455,
+   "y": 138,
+   "text": "1 Motor Kühlmittelpumpe 1 / motor coolant pump 1"
+  },
+  {
+   "x": 1455,
+   "y": 176,
+   "text": "2 Motor Kühlmittelpumpe 2 / motor coolant pump 2"
+  }
+ ],
+ "uncertain": [
+  "Q1 auxiliary contacts 13/14 (NO) and 21/22 (NC) are unwired here (cross ref =1FG0.M1/1.5); kept as text only",
+  "RC suppressor networks -A1/-A2 (star of 3 R-C legs) simplified to boxes with pins U/V/W",
+  "pump 2 motor current read as 4.67/2.7A (odd value, as printed)",
+  "left supply ref read as 1L1...3/=1FR1.C1/1.4"
+ ]
+}

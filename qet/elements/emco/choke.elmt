@@ -1,0 +1,14 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="40" hotspot_x="20" hotspot_y="20">
+<uuid uuid="{e756874f-c1d6-dc19-9bbf-f8faae6b7042}"/>
+<names><name lang="en">Choke</name><name lang="de">Drossel</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="-4" y="-10" width="8" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
+<dynamic_text x="8" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{a6b5cec8-35d2-f325-66af-757afde29462}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="8" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ff9d14d3-5abd-6673-2a68-2090a02c9a67}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{b3be5346-85fa-18dd-b546-ec32c0337309}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{576f052b-be9b-370a-0749-3a4cf913deb7}" name="2" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

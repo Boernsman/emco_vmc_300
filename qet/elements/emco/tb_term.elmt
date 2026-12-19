@@ -1,0 +1,14 @@
+<definition version="0.100.0" type="element" link_type="terminal" width="70" height="16" hotspot_x="10" hotspot_y="8">
+<uuid uuid="{f6ce7d1a-281d-6742-b886-cb10bea037a0}"/>
+<names><name lang="en">Terminal (terminal plan)</name><name lang="de">Klemme (Klemmenplan)</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="-10" y1="0" x2="-3" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="3" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<ellipse x="-3.0" y="-3.0" width="6" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="13" y="-7" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{bb04d130-86bf-a2be-97eb-7f9cb261eabb}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="13" y="20" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{a9e02c75-4ebc-5892-bbae-c8ff27ae2215}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{456e19f0-26af-9c34-c2f5-850a2c27f5a9}" name="1" x="-10" y="0" orientation="w" type="Generic"/>
+<terminal uuid="{cae65988-d988-9684-242d-f9663c7cb4e4}" name="2" x="10" y="0" orientation="e" type="Generic"/>
+</description>
+</definition>

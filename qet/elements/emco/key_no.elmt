@@ -1,0 +1,17 @@
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="40" hotspot_x="30" hotspot_y="20">
+<uuid uuid="{cbce1f99-2d06-b066-2348-3e1cd1b76a32}"/>
+<names><name lang="en">Key switch NO</name><name lang="de">Schlüsselschalter Schließer</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="-8" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-4" y1="0" x2="-16" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="true"/>
+<ellipse x="-22.0" y="-3.0" width="6" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-16" y1="0" x2="-16" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="4" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b4a02569-7e93-b037-ac26-497e01c7a954}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="4" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b2c3a4a4-62ad-00d0-c44d-91de2ac125a9}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{456e4f82-e9b9-64ee-7047-11ad1f996c6a}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{f5a0e5f7-da32-765c-f9bb-4da1e88165bd}" name="2" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

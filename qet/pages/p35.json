@@ -1,0 +1,564 @@
+{
+ "pdf_page": 35,
+ "sheet": {
+  "plant": "=1FA0.B1",
+  "location": "",
+  "blatt": "5",
+  "of": "5",
+  "title_de": "SCHUTZLEITERSYSTEM",
+  "title_en": "protective ground system",
+  "kind": "Übersichtsschaltplan / summary circuit diagram",
+  "date": "16.12.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Steuerung/Motor/Steller 18.12.89? Nelwek"
+  ]
+ },
+ "frame": {
+  "x1": 60,
+  "x8": 1409,
+  "ytop": 62,
+  "ybottom": 1034
+ },
+ "elements": [
+  {
+   "id": "rin",
+   "type": "ref",
+   "x": 182,
+   "y": 125,
+   "rot": 270,
+   "label": "EINSPEISUNG"
+  },
+  {
+   "id": "a2",
+   "type": "box",
+   "x": 235,
+   "y": 259,
+   "w": 445,
+   "h": 76,
+   "label": "=1FA0.M1-A2",
+   "comment": "",
+   "text": "SINUMERIK 810T",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 253,
+     "y": 259
+    },
+    {
+     "name": "S1",
+     "side": "s",
+     "x": 255,
+     "y": 335
+    },
+    {
+     "name": "S2",
+     "side": "s",
+     "x": 311,
+     "y": 335
+    },
+    {
+     "name": "S3",
+     "side": "s",
+     "x": 371,
+     "y": 335
+    },
+    {
+     "name": "S4",
+     "side": "s",
+     "x": 428,
+     "y": 335
+    },
+    {
+     "name": "S5",
+     "side": "s",
+     "x": 486,
+     "y": 335
+    },
+    {
+     "name": "S6",
+     "side": "s",
+     "x": 544,
+     "y": 335
+    },
+    {
+     "name": "S7",
+     "side": "s",
+     "x": 602,
+     "y": 335
+    },
+    {
+     "name": "S8",
+     "side": "s",
+     "x": 660,
+     "y": 335
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "pin",
+   "x": 255,
+   "y": 400,
+   "label": "=1FA0.M1+1FP1-X112.2",
+   "comment": "SH Drehgeber Teilapparat"
+  },
+  {
+   "id": "p2",
+   "type": "pin",
+   "x": 311,
+   "y": 400,
+   "label": "=1FA0.M1+1FP1-X132.2",
+   "comment": "SH Drehgeber Hauptantrieb"
+  },
+  {
+   "id": "p3",
+   "type": "pin",
+   "x": 371,
+   "y": 400,
+   "label": "=1FA0.M1+1FP1-X141.2",
+   "comment": ""
+  },
+  {
+   "id": "p4",
+   "type": "pin",
+   "x": 428,
+   "y": 400,
+   "label": "=1FA0.M1+1FP1-X112.1",
+   "comment": "SH Drehgeber Y-Achse"
+  },
+  {
+   "id": "p5",
+   "type": "pin",
+   "x": 486,
+   "y": 400,
+   "label": "=1FA0.M1+1FP1-X122.1",
+   "comment": "SH Drehgeber Z-Achse"
+  },
+  {
+   "id": "p6",
+   "type": "pin",
+   "x": 544,
+   "y": 400,
+   "label": "=1FA0.M1+1FP1-X132.1",
+   "comment": "SH Drehgeber X-Achse"
+  },
+  {
+   "id": "p7",
+   "type": "pin",
+   "x": 602,
+   "y": 400,
+   "label": "=1FA0.M1+1FP1-X141.1",
+   "comment": ""
+  },
+  {
+   "id": "a5",
+   "type": "terminal",
+   "x": 660,
+   "y": 403,
+   "label": "=1FA0.M1+1FP1-A5:PE",
+   "comment": "Erdung E/A-Board"
+  },
+  {
+   "id": "x10",
+   "type": "pin",
+   "x": 735,
+   "y": 360,
+   "label": "=1FA0.E2-X10",
+   "comment": "Schaltschranksteckdose"
+  },
+  {
+   "id": "v1",
+   "type": "terminal",
+   "x": 793,
+   "y": 365,
+   "label": "=1FA0.M1-V1",
+   "comment": "24V-Netzteil, PE"
+  },
+  {
+   "id": "e1",
+   "type": "lamp",
+   "x": 186,
+   "y": 812,
+   "label": "=1FA0.E1-E1",
+   "comment": "Maschinenleuchte 1"
+  },
+  {
+   "id": "e2",
+   "type": "lamp",
+   "x": 260,
+   "y": 812,
+   "label": "=1FA0.E2-E1",
+   "comment": "Maschinenleuchte 2"
+  },
+  {
+   "id": "h1",
+   "type": "lamp",
+   "x": 336,
+   "y": 800,
+   "label": "=1FN1.E1-H1",
+   "comment": "Rundumwarnleuchte"
+  },
+  {
+   "id": "t1",
+   "type": "box",
+   "x": 389,
+   "y": 782,
+   "w": 50,
+   "h": 60,
+   "label": "=1FA0.C1-T1",
+   "comment": "Transformator",
+   "text": "Trafo",
+   "pins": [
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 414,
+     "y": 782
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "box",
+   "x": 446,
+   "y": 782,
+   "w": 50,
+   "h": 60,
+   "label": "=1FA1.C1-T1",
+   "comment": "Transformator",
+   "text": "Trafo",
+   "pins": [
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 471,
+     "y": 782
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "box",
+   "x": 504,
+   "y": 782,
+   "w": 50,
+   "h": 60,
+   "label": "=1FV1.D1-T1",
+   "comment": "Transformator Teilapparat TARM 125",
+   "text": "Trafo",
+   "pins": [
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 529,
+     "y": 782
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "type": "box",
+   "x": 600,
+   "y": 782,
+   "w": 50,
+   "h": 60,
+   "label": "=1FA1.C1-L1",
+   "comment": "Drossel 1,5mH 30A",
+   "text": "L",
+   "pins": [
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 625,
+     "y": 782
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "type": "box",
+   "x": 676,
+   "y": 782,
+   "w": 50,
+   "h": 60,
+   "label": "=1FA1.C1-L2",
+   "comment": "Drossel 1,5mH 12/45A",
+   "text": "L",
+   "pins": [
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 701,
+     "y": 782
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "motor3",
+   "x": 817,
+   "y": 810,
+   "label": "=1FG1.D1-M1",
+   "comment": "Kühlmittelpumpe 1 (PE)"
+  },
+  {
+   "id": "m2",
+   "type": "motor3",
+   "x": 893,
+   "y": 810,
+   "label": "=1FG2.D1-M1",
+   "comment": "Kühlmittelpumpe 2 (PE)"
+  },
+  {
+   "id": "m3",
+   "type": "motor3",
+   "x": 970,
+   "y": 810,
+   "label": "=1FB1.D1-E1",
+   "comment": "Lüfter Hauptantrieb (PE)"
+  },
+  {
+   "id": "m4",
+   "type": "motor1",
+   "x": 1048,
+   "y": 810,
+   "label": "=1FH1.E1-M1",
+   "comment": "Schmiermittelpumpe (PE)"
+  },
+  {
+   "id": "m5",
+   "type": "motor1",
+   "x": 1127,
+   "y": 810,
+   "label": "=1FA0.E3-E1",
+   "comment": "Schranklüfter (PE)"
+  },
+  {
+   "id": "m6",
+   "type": "motor3",
+   "x": 1205,
+   "y": 810,
+   "label": "=1FB1.G1-M1",
+   "comment": "Motor Hauptantrieb (PE)"
+  },
+  {
+   "id": "m7",
+   "type": "motor3",
+   "x": 1283,
+   "y": 810,
+   "label": "=1FC1.G1-M1",
+   "comment": "Motor X-Achse (PE)"
+  },
+  {
+   "id": "m8",
+   "type": "motor3",
+   "x": 1361,
+   "y": 810,
+   "label": "=1FC2.G1-M1",
+   "comment": "Motor Y-Achse (PE)"
+  },
+  {
+   "id": "m9",
+   "type": "motor3",
+   "x": 1438,
+   "y": 810,
+   "label": "=1FC3.G1-M1",
+   "comment": "Motor Z-Achse (PE)"
+  },
+  {
+   "id": "m10",
+   "type": "motor3",
+   "x": 1516,
+   "y": 810,
+   "label": "=1FV2.G1-M1",
+   "comment": "Motor Teilapparat TANI 125 (PE)"
+  },
+  {
+   "id": "t10",
+   "type": "terminal",
+   "x": 970,
+   "y": 557,
+   "label": "+1FL1-X1:10",
+   "comment": "Klemmleiste 220V-Versorgung"
+  },
+  {
+   "id": "ta1",
+   "type": "terminal",
+   "x": 1048,
+   "y": 557,
+   "label": "=1FA1.U1-A1",
+   "comment": "Steller Versorgung BUC"
+  },
+  {
+   "id": "tb1",
+   "type": "terminal",
+   "x": 1127,
+   "y": 557,
+   "label": "=1FB1.U1-A1",
+   "comment": "Steller Hauptantrieb BUH"
+  },
+  {
+   "id": "tc1",
+   "type": "terminal",
+   "x": 1205,
+   "y": 557,
+   "label": "=1FC1.U1-A1",
+   "comment": "Steller X-Achse BUS"
+  },
+  {
+   "id": "tc2",
+   "type": "terminal",
+   "x": 1283,
+   "y": 557,
+   "label": "=1FC2.U1-A1",
+   "comment": "Steller Y-Achse BUS"
+  },
+  {
+   "id": "tc3",
+   "type": "terminal",
+   "x": 1361,
+   "y": 557,
+   "label": "=1FC3.U1-A1",
+   "comment": "Steller Z-Achse BUS"
+  },
+  {
+   "id": "tv2",
+   "type": "terminal",
+   "x": 1438,
+   "y": 557,
+   "label": "=1FV2.U1-A1",
+   "comment": "Steller BUS Teilapparat TANI 125"
+  },
+  {
+   "id": "tv1",
+   "type": "terminal",
+   "x": 1516,
+   "y": 557,
+   "label": "=1FV1.D1-A1",
+   "comment": "Teilapparat TARM 125"
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "a2:S1",
+    "p1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a2:S2",
+    "p2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a2:S3",
+    "p3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a2:S4",
+    "p4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a2:S5",
+    "p5:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a2:S6",
+    "p6:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a2:S7",
+    "p7:1"
+   ]
+  },
+  {
+   "nodes": [
+    "a2:S8",
+    "a5:1"
+   ]
+  },
+  {
+   "nodes": [
+    "rin:1",
+    "a2:PE",
+    "x10:1",
+    "v1:1"
+   ],
+   "name": "+1DL1-PE:1"
+  },
+  {
+   "nodes": [
+    "rin:1",
+    "e1:1",
+    "e2:1",
+    "h1:1",
+    "t1:PE",
+    "t2:PE",
+    "t3:PE",
+    "l1:PE",
+    "l2:PE",
+    "m1:V",
+    "m2:V",
+    "t10:2",
+    "m3:V",
+    "ta1:2",
+    "m4:1",
+    "tb1:2",
+    "m5:1",
+    "tc1:2",
+    "m6:V",
+    "tc2:2",
+    "m7:V",
+    "tc3:2",
+    "m8:V",
+    "tv2:2",
+    "m9:V",
+    "tv1:2",
+    "m10:V"
+   ],
+   "name": "+1DL1-PE:2"
+  }
+ ],
+ "texts": [
+  {
+   "x": 278,
+   "y": 172,
+   "text": "Schutzleiterschiene Montageplatte (+1DL1-PE:1)"
+  },
+  {
+   "x": 296,
+   "y": 640,
+   "text": "Schutzleiterschiene Montageplatte (+1DL1-PE:2)"
+  },
+  {
+   "x": 815,
+   "y": 358,
+   "text": "PE"
+  }
+ ],
+ "uncertain": [
+  "Protective-earth overview: all lines are PE (dash-dot). Motor PE connections mapped to motor pin V / pin 1 (housing PE terminal), lamps to pin 1",
+  "Transformers/chokes drawn as winding pairs with the PE line between them; modelled as small boxes with one PE pin",
+  "No legend in column 8 (sheet uses all 8 columns as drawing area); x8 set to nominal column-8 border",
+  "Bottom label reads =1FA0.C1-T1 (sheet 1 has =1FA0.C0-T1) - transcribed as printed",
+  "plug contacts -X112.2 ... -X141.1 are cable-shield (SH) connections; their far side is open",
+  "top PE rail has an open right end (~x=985) without text",
+  "-A2 box pin names PE/S1..S8 invented (not printed)",
+  "revision 1 text/date small: 'Steuerung/Motor/Steller 18.12.89?'"
+ ]
+}

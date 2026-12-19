@@ -1,0 +1,1037 @@
+{
+ "pdf_page": 39,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FL1",
+  "blatt": "2",
+  "of": "9",
+  "title_de": "STEUERSPANNUNGSVERSORGUNG CNC EB 0 - EB 3",
+  "title_en": "control voltage supply NC EB 0 - EB 3",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 E 0.4 Neu 30.10.89 Nelwek",
+   "2 E 2.0/2.1/2.2 Neu 18.12.89 Nelwek",
+   "3 X511/X512 entf. X530 neu 05.04.90 Nelwek 014252"
+  ]
+ },
+ "frame": {
+  "x1": 22,
+  "x8": 1440,
+  "ytop": 83,
+  "ybottom": 1095
+ },
+ "elements": [],
+ "outlines": [
+  {
+   "x": 103,
+   "y": 152,
+   "w": 992,
+   "h": 862,
+   "label": "",
+   "dashed": false
+  }
+ ],
+ "nets": [],
+ "texts": [
+  {
+   "x": 108,
+   "y": 175,
+   "text": "Eingänge"
+  },
+  {
+   "x": 330,
+   "y": 188,
+   "text": "+1FP1"
+  },
+  {
+   "x": 337,
+   "y": 207,
+   "text": "-A50"
+  },
+  {
+   "x": 205,
+   "y": 230,
+   "text": "Funktionserklärung"
+  },
+  {
+   "x": 560,
+   "y": 172,
+   "text": "Blatt"
+  },
+  {
+   "x": 540,
+   "y": 203,
+   "text": "Strompfad"
+  },
+  {
+   "x": 712,
+   "y": 222,
+   "text": "X02404"
+  },
+  {
+   "x": 795,
+   "y": 162,
+   "text": "Klemmleistenumsetzer EB0 - EB3"
+  },
+  {
+   "x": 885,
+   "y": 183,
+   "text": "EINGÄNGE"
+  },
+  {
+   "x": 895,
+   "y": 232,
+   "text": "-X530."
+  },
+  {
+   "x": 795,
+   "y": 264,
+   "text": "STECKER X0"
+  },
+  {
+   "x": 110,
+   "y": 286,
+   "text": "E0.0"
+  },
+  {
+   "x": 220,
+   "y": 286,
+   "text": "Not - Aus Numerik"
+  },
+  {
+   "x": 562,
+   "y": 286,
+   "text": "5.5"
+  },
+  {
+   "x": 712,
+   "y": 286,
+   "text": "PIN 3"
+  },
+  {
+   "x": 815,
+   "y": 286,
+   "text": "PIN 2"
+  },
+  {
+   "x": 935,
+   "y": 286,
+   "text": "+24V PIN 3"
+  },
+  {
+   "x": 110,
+   "y": 306,
+   "text": "E0.1"
+  },
+  {
+   "x": 220,
+   "y": 306,
+   "text": "Werkzeugwender Strobe"
+  },
+  {
+   "x": 562,
+   "y": 306,
+   "text": "=1FD1.M1/1.2"
+  },
+  {
+   "x": 712,
+   "y": 306,
+   "text": "PIN 4"
+  },
+  {
+   "x": 815,
+   "y": 306,
+   "text": "PIN 4"
+  },
+  {
+   "x": 935,
+   "y": 306,
+   "text": "+24V PIN 5"
+  },
+  {
+   "x": 110,
+   "y": 326,
+   "text": "E0.2"
+  },
+  {
+   "x": 220,
+   "y": 326,
+   "text": "Werkzeugwender Position 1"
+  },
+  {
+   "x": 562,
+   "y": 326,
+   "text": "=1FD1.M1/1.2"
+  },
+  {
+   "x": 712,
+   "y": 326,
+   "text": "PIN 5"
+  },
+  {
+   "x": 815,
+   "y": 326,
+   "text": "PIN 6"
+  },
+  {
+   "x": 935,
+   "y": 326,
+   "text": "+24V PIN 7"
+  },
+  {
+   "x": 110,
+   "y": 346,
+   "text": "E0.3"
+  },
+  {
+   "x": 220,
+   "y": 346,
+   "text": "Positionsüberwachung Z-Achse"
+  },
+  {
+   "x": 562,
+   "y": 346,
+   "text": "=1FD1.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 346,
+   "text": "PIN 6"
+  },
+  {
+   "x": 815,
+   "y": 346,
+   "text": "PIN 8"
+  },
+  {
+   "x": 935,
+   "y": 346,
+   "text": "+24V PIN 9"
+  },
+  {
+   "x": 110,
+   "y": 366,
+   "text": "E0.4"
+  },
+  {
+   "x": 220,
+   "y": 366,
+   "text": "Vorsteuerung B2"
+  },
+  {
+   "x": 562,
+   "y": 366,
+   "text": "=1FD1.M1/1.3"
+  },
+  {
+   "x": 712,
+   "y": 366,
+   "text": "PIN 7"
+  },
+  {
+   "x": 815,
+   "y": 366,
+   "text": "PIN 10"
+  },
+  {
+   "x": 935,
+   "y": 366,
+   "text": "+24V PIN 11"
+  },
+  {
+   "x": 110,
+   "y": 386,
+   "text": "E0.5"
+  },
+  {
+   "x": 712,
+   "y": 386,
+   "text": "PIN 8"
+  },
+  {
+   "x": 815,
+   "y": 386,
+   "text": "PIN 12"
+  },
+  {
+   "x": 935,
+   "y": 386,
+   "text": "+24V PIN 13"
+  },
+  {
+   "x": 110,
+   "y": 406,
+   "text": "E0.6"
+  },
+  {
+   "x": 220,
+   "y": 406,
+   "text": "Fußschalter Spannmittel"
+  },
+  {
+   "x": 562,
+   "y": 406,
+   "text": "=1FA1.M1/2.3"
+  },
+  {
+   "x": 712,
+   "y": 406,
+   "text": "PIN 9"
+  },
+  {
+   "x": 815,
+   "y": 406,
+   "text": "PIN 14"
+  },
+  {
+   "x": 935,
+   "y": 406,
+   "text": "+24V PIN 15"
+  },
+  {
+   "x": 110,
+   "y": 426,
+   "text": "E0.7"
+  },
+  {
+   "x": 220,
+   "y": 426,
+   "text": "Fußschalter Spannmittel"
+  },
+  {
+   "x": 562,
+   "y": 426,
+   "text": "=1FA1.M1/2.2"
+  },
+  {
+   "x": 712,
+   "y": 426,
+   "text": "PIN 10"
+  },
+  {
+   "x": 815,
+   "y": 426,
+   "text": "PIN 16"
+  },
+  {
+   "x": 935,
+   "y": 426,
+   "text": "+24V PIN 17"
+  },
+  {
+   "x": 110,
+   "y": 466,
+   "text": "E1.0"
+  },
+  {
+   "x": 220,
+   "y": 466,
+   "text": "Brücke --> 24V"
+  },
+  {
+   "x": 562,
+   "y": 466,
+   "text": "=1FA1.M1/2.4"
+  },
+  {
+   "x": 712,
+   "y": 466,
+   "text": "PIN 11"
+  },
+  {
+   "x": 815,
+   "y": 466,
+   "text": "PIN 18"
+  },
+  {
+   "x": 935,
+   "y": 466,
+   "text": "+24V PIN 19"
+  },
+  {
+   "x": 110,
+   "y": 486,
+   "text": "E1.1"
+  },
+  {
+   "x": 220,
+   "y": 486,
+   "text": "Thermische Störung Hauptantrieb Lüfter"
+  },
+  {
+   "x": 562,
+   "y": 486,
+   "text": "=1FB1.M1/1.2"
+  },
+  {
+   "x": 712,
+   "y": 486,
+   "text": "PIN 12"
+  },
+  {
+   "x": 815,
+   "y": 486,
+   "text": "PIN 20"
+  },
+  {
+   "x": 935,
+   "y": 486,
+   "text": "+24V PIN 21"
+  },
+  {
+   "x": 110,
+   "y": 506,
+   "text": "E1.2"
+  },
+  {
+   "x": 220,
+   "y": 506,
+   "text": "Thermische Störung Hauptantrieb"
+  },
+  {
+   "x": 562,
+   "y": 506,
+   "text": "=1FB1.M1/1.3"
+  },
+  {
+   "x": 712,
+   "y": 506,
+   "text": "PIN 13"
+  },
+  {
+   "x": 815,
+   "y": 506,
+   "text": "PIN 22"
+  },
+  {
+   "x": 935,
+   "y": 506,
+   "text": "+24V PIN 23"
+  },
+  {
+   "x": 110,
+   "y": 526,
+   "text": "E1.3"
+  },
+  {
+   "x": 220,
+   "y": 526,
+   "text": "Thermische Störung Kühlmittelpumpe 1+2"
+  },
+  {
+   "x": 562,
+   "y": 526,
+   "text": "=1FG0.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 526,
+   "text": "PIN 14"
+  },
+  {
+   "x": 815,
+   "y": 526,
+   "text": "PIN 24"
+  },
+  {
+   "x": 935,
+   "y": 526,
+   "text": "+24V PIN 25"
+  },
+  {
+   "x": 110,
+   "y": 546,
+   "text": "E1.4"
+  },
+  {
+   "x": 220,
+   "y": 546,
+   "text": "Thermische Störung Schmiermittelpumpe"
+  },
+  {
+   "x": 562,
+   "y": 546,
+   "text": "=1FH1.M1/1.7"
+  },
+  {
+   "x": 712,
+   "y": 546,
+   "text": "PIN 15"
+  },
+  {
+   "x": 815,
+   "y": 546,
+   "text": "PIN 26"
+  },
+  {
+   "x": 935,
+   "y": 546,
+   "text": "+24V PIN 27"
+  },
+  {
+   "x": 110,
+   "y": 566,
+   "text": "E1.5"
+  },
+  {
+   "x": 220,
+   "y": 566,
+   "text": "Druckschalter Spannmittel Zange"
+  },
+  {
+   "x": 562,
+   "y": 566,
+   "text": "=1FA1.M1/1.6"
+  },
+  {
+   "x": 712,
+   "y": 566,
+   "text": "PIN 16"
+  },
+  {
+   "x": 815,
+   "y": 566,
+   "text": "PIN 28"
+  },
+  {
+   "x": 935,
+   "y": 566,
+   "text": "+24V PIN 29"
+  },
+  {
+   "x": 110,
+   "y": 586,
+   "text": "E1.6"
+  },
+  {
+   "x": 220,
+   "y": 586,
+   "text": "Druckschalter Spannmittel Futter"
+  },
+  {
+   "x": 562,
+   "y": 586,
+   "text": "=1FA1.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 586,
+   "text": "PIN 17"
+  },
+  {
+   "x": 815,
+   "y": 586,
+   "text": "PIN 30"
+  },
+  {
+   "x": 935,
+   "y": 586,
+   "text": "+24V PIN 31"
+  },
+  {
+   "x": 110,
+   "y": 606,
+   "text": "E1.7"
+  },
+  {
+   "x": 712,
+   "y": 606,
+   "text": "PIN 18"
+  },
+  {
+   "x": 815,
+   "y": 606,
+   "text": "PIN 32"
+  },
+  {
+   "x": 935,
+   "y": 606,
+   "text": "+24V PIN 33"
+  },
+  {
+   "x": 110,
+   "y": 646,
+   "text": "E2.0"
+  },
+  {
+   "x": 220,
+   "y": 646,
+   "text": "Teilapp. Ref TANI 125/ fertig TARM 125"
+  },
+  {
+   "x": 562,
+   "y": 646,
+   "text": "=1FV2.M1/2.3"
+  },
+  {
+   "x": 712,
+   "y": 646,
+   "text": "PIN 19"
+  },
+  {
+   "x": 815,
+   "y": 646,
+   "text": "PIN 34"
+  },
+  {
+   "x": 935,
+   "y": 646,
+   "text": "+24V PIN 35"
+  },
+  {
+   "x": 110,
+   "y": 666,
+   "text": "E2.1"
+  },
+  {
+   "x": 220,
+   "y": 666,
+   "text": "Teilapparat Klemmung   TANI 125"
+  },
+  {
+   "x": 562,
+   "y": 666,
+   "text": "=1FV2.M1/2.2"
+  },
+  {
+   "x": 712,
+   "y": 666,
+   "text": "PIN 20"
+  },
+  {
+   "x": 815,
+   "y": 666,
+   "text": "PIN 36"
+  },
+  {
+   "x": 935,
+   "y": 666,
+   "text": "+24V PIN 37"
+  },
+  {
+   "x": 110,
+   "y": 686,
+   "text": "E2.2"
+  },
+  {
+   "x": 220,
+   "y": 686,
+   "text": "Teilapparat Ready Bb   TANI 125"
+  },
+  {
+   "x": 562,
+   "y": 686,
+   "text": "=1FV2.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 686,
+   "text": "PIN 21"
+  },
+  {
+   "x": 815,
+   "y": 686,
+   "text": "PIN 38"
+  },
+  {
+   "x": 935,
+   "y": 686,
+   "text": "+24V PIN 39"
+  },
+  {
+   "x": 110,
+   "y": 706,
+   "text": "E2.3"
+  },
+  {
+   "x": 220,
+   "y": 706,
+   "text": "Störung Stromversorgung Antriebe"
+  },
+  {
+   "x": 562,
+   "y": 706,
+   "text": "=1FA1.M1/1.2"
+  },
+  {
+   "x": 712,
+   "y": 706,
+   "text": "PIN 22"
+  },
+  {
+   "x": 815,
+   "y": 706,
+   "text": "PIN 40"
+  },
+  {
+   "x": 935,
+   "y": 706,
+   "text": "+24V PIN 41"
+  },
+  {
+   "x": 110,
+   "y": 726,
+   "text": "E2.4"
+  },
+  {
+   "x": 220,
+   "y": 726,
+   "text": "Ready Bb Achssteller X"
+  },
+  {
+   "x": 562,
+   "y": 726,
+   "text": "=1FC1.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 726,
+   "text": "PIN 23"
+  },
+  {
+   "x": 815,
+   "y": 726,
+   "text": "PIN 42"
+  },
+  {
+   "x": 935,
+   "y": 726,
+   "text": "+24V PIN 43"
+  },
+  {
+   "x": 110,
+   "y": 746,
+   "text": "E2.5"
+  },
+  {
+   "x": 220,
+   "y": 746,
+   "text": "Ready Bb Achssteller Y"
+  },
+  {
+   "x": 562,
+   "y": 746,
+   "text": "=1FC2.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 746,
+   "text": "PIN 24"
+  },
+  {
+   "x": 815,
+   "y": 746,
+   "text": "PIN 44"
+  },
+  {
+   "x": 935,
+   "y": 746,
+   "text": "+24V PIN 45"
+  },
+  {
+   "x": 110,
+   "y": 766,
+   "text": "E2.6"
+  },
+  {
+   "x": 220,
+   "y": 766,
+   "text": "Ready Bb Achssteller Z"
+  },
+  {
+   "x": 562,
+   "y": 766,
+   "text": "=1FC3.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 766,
+   "text": "PIN 25"
+  },
+  {
+   "x": 815,
+   "y": 766,
+   "text": "PIN 46"
+  },
+  {
+   "x": 935,
+   "y": 766,
+   "text": "+24V PIN 47"
+  },
+  {
+   "x": 110,
+   "y": 786,
+   "text": "E2.7"
+  },
+  {
+   "x": 220,
+   "y": 786,
+   "text": "Hauptantrieb Ready Bb"
+  },
+  {
+   "x": 562,
+   "y": 786,
+   "text": "=1FB1.M1/3.6"
+  },
+  {
+   "x": 712,
+   "y": 786,
+   "text": "PIN 26"
+  },
+  {
+   "x": 815,
+   "y": 786,
+   "text": "PIN 48"
+  },
+  {
+   "x": 935,
+   "y": 786,
+   "text": "+24V PIN 49"
+  },
+  {
+   "x": 110,
+   "y": 826,
+   "text": "E3.0"
+  },
+  {
+   "x": 220,
+   "y": 826,
+   "text": "Hauptantrieb n = 0"
+  },
+  {
+   "x": 562,
+   "y": 826,
+   "text": "=1FB1.M1/3.4"
+  },
+  {
+   "x": 712,
+   "y": 826,
+   "text": "PIN 27"
+  },
+  {
+   "x": 815,
+   "y": 826,
+   "text": "PIN 51"
+  },
+  {
+   "x": 935,
+   "y": 826,
+   "text": "+24V PIN 52"
+  },
+  {
+   "x": 110,
+   "y": 846,
+   "text": "E3.1"
+  },
+  {
+   "x": 712,
+   "y": 846,
+   "text": "PIN 28"
+  },
+  {
+   "x": 815,
+   "y": 846,
+   "text": "PIN 53"
+  },
+  {
+   "x": 935,
+   "y": 846,
+   "text": "+24V PIN 54"
+  },
+  {
+   "x": 110,
+   "y": 866,
+   "text": "E3.2"
+  },
+  {
+   "x": 220,
+   "y": 866,
+   "text": "Sicherheitsschaltung Tür"
+  },
+  {
+   "x": 562,
+   "y": 866,
+   "text": "=1FP1.M1/1.6"
+  },
+  {
+   "x": 712,
+   "y": 866,
+   "text": "PIN 29"
+  },
+  {
+   "x": 815,
+   "y": 866,
+   "text": "PIN 55"
+  },
+  {
+   "x": 935,
+   "y": 866,
+   "text": "+24V PIN 56"
+  },
+  {
+   "x": 110,
+   "y": 886,
+   "text": "E3.3"
+  },
+  {
+   "x": 220,
+   "y": 886,
+   "text": "Schwimmerschalter Schmiermittelpumpe"
+  },
+  {
+   "x": 562,
+   "y": 886,
+   "text": "=1FH1.M1/1.4"
+  },
+  {
+   "x": 712,
+   "y": 886,
+   "text": "PIN 30"
+  },
+  {
+   "x": 815,
+   "y": 886,
+   "text": "PIN 57"
+  },
+  {
+   "x": 935,
+   "y": 886,
+   "text": "+24V PIN 58"
+  },
+  {
+   "x": 110,
+   "y": 906,
+   "text": "E3.4"
+  },
+  {
+   "x": 220,
+   "y": 906,
+   "text": "Druckschalter Zentralschmierung"
+  },
+  {
+   "x": 562,
+   "y": 906,
+   "text": "=1FH1.M1/1.5"
+  },
+  {
+   "x": 712,
+   "y": 906,
+   "text": "PIN 31"
+  },
+  {
+   "x": 815,
+   "y": 906,
+   "text": "PIN 59"
+  },
+  {
+   "x": 935,
+   "y": 906,
+   "text": "+24V PIN 60"
+  },
+  {
+   "x": 110,
+   "y": 926,
+   "text": "E3.5"
+  },
+  {
+   "x": 220,
+   "y": 926,
+   "text": "Endschalter Referenzpunkt X-Achse"
+  },
+  {
+   "x": 562,
+   "y": 926,
+   "text": "=1FC1.M1/1.7"
+  },
+  {
+   "x": 712,
+   "y": 926,
+   "text": "PIN 32"
+  },
+  {
+   "x": 815,
+   "y": 926,
+   "text": "PIN 61"
+  },
+  {
+   "x": 935,
+   "y": 926,
+   "text": "+24V PIN 62"
+  },
+  {
+   "x": 110,
+   "y": 946,
+   "text": "E3.6"
+  },
+  {
+   "x": 220,
+   "y": 946,
+   "text": "Endschalter Referenzpunkt Y-Achse"
+  },
+  {
+   "x": 562,
+   "y": 946,
+   "text": "=1FC2.M1/1.7"
+  },
+  {
+   "x": 712,
+   "y": 946,
+   "text": "PIN 33"
+  },
+  {
+   "x": 815,
+   "y": 946,
+   "text": "PIN 63"
+  },
+  {
+   "x": 935,
+   "y": 946,
+   "text": "+24V PIN 64"
+  },
+  {
+   "x": 110,
+   "y": 966,
+   "text": "E3.7"
+  },
+  {
+   "x": 220,
+   "y": 966,
+   "text": "Endschalter Referenzpunkt Z-Achse"
+  },
+  {
+   "x": 562,
+   "y": 966,
+   "text": "=1FC3.M1/1.7"
+  },
+  {
+   "x": 712,
+   "y": 966,
+   "text": "PIN 34"
+  },
+  {
+   "x": 815,
+   "y": 966,
+   "text": "PIN 65"
+  },
+  {
+   "x": 935,
+   "y": 966,
+   "text": "+24V PIN 66"
+  },
+  {
+   "x": 1058,
+   "y": 1068,
+   "text": "<100>"
+  }
+ ],
+ "uncertain": [
+  "sheet is a table only (CNC inputs E0.0-E3.7 of +1FP1-A50 via X02404 to terminal converter -X530 / connector X0); no wiring drawn, transcribed as texts; table grid approximated by one solid outline",
+  "plotter font draws A like R: '=1FR1' read as =1FA1",
+  "6/8 ambiguous in bold refs: E1.5 =1FA1.M1/1.6, E2.7 =1FB1.M1/3.6, E3.2 =1FP1.M1/1.6 (could be .8); E0.4 /1.3 could be /1.8",
+  "E1.3 reference read =1FG0.M1/1.5",
+  "column 8 legend empty (only '1' markers)"
+ ]
+}

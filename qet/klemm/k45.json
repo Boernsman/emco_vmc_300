@@ -1,0 +1,14 @@
+{
+  "pdf_page": 45,
+  "strip": "=1FA0.M1-X131",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=11", "location": "+1FP1", "blatt": "2", "of": "2",
+            "title_de": "KLEMMENPLAN NC-On SINUMERIK 810M", "title_en": "terminal strip NC-on SINUMERIC 810M",
+            "date": "08.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": []},
+  "rows": [
+    {"terminal": "4", "from": "", "xref": "=1FA0.M1/5.2", "to": "", "bridge": true, "signal": "Steuerung SINUMERIK 810M NC-ON"},
+    {"terminal": "5", "from": "", "xref": "=1FA0.M1/5.2", "to": "", "bridge": false, "signal": "Steuerung SINUMERIK 810M NC-ON"}
+  ],
+  "notes": [],
+  "uncertain": ["xref plant blurred, 'M1' assumed from strip designation", "date '08.03.89' (first digit 6 or 8)"]
+}

@@ -1,0 +1,15 @@
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="40" hotspot_x="30" hotspot_y="20">
+<uuid uuid="{9cd00ddd-e623-58b8-3332-ca3a4da5e674}"/>
+<names><name lang="en">Solenoid valve coil</name><name lang="de">Magnetventil</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<rect x="-10" y="-10" width="20" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="-10" y1="10" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="13" y="-12" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{6d02082f-9c26-9f6c-5d86-391c721d872e}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="13" y="-3" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{56c8a787-9676-cb6d-62c0-a01cd2af2c5b}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{a60bfe3c-ec95-4c53-b004-8fd0cf1a7006}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{f5b3a89e-43ef-08f4-cd4b-bfcca62de264}" name="2" x="0" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

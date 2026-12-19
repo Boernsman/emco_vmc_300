@@ -1,0 +1,11 @@
+<definition version="0.100.0" type="element" link_type="simple" width="4" height="4" hotspot_x="2" hotspot_y="2">
+<uuid uuid="{41f6e729-7e89-9c72-39e2-17d426a77c4b}"/>
+<names><name lang="en">Junction</name><name lang="de">Verbindungspunkt</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<ellipse x="-1.5" y="-1.5" width="3" height="3" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
+
+<terminal uuid="{93de16ae-d587-1784-8d22-9e4dbf11b69c}" name="1" x="0" y="0" orientation="n" type="Generic"/>
+</description>
+</definition>

@@ -1,0 +1,13 @@
+<definition version="0.100.0" type="element" link_type="simple" width="150" height="80" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{f84441ec-7cd7-86de-8241-617009964dce}"/>
+<names><name lang="en">Device p73_ta</name><name lang="de">Gerät p73_ta</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="130" height="60" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<text x="4" y="12" text="Teilapparat" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="19" text="TANI 125" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{f7c98876-40b4-fdc2-b102-29ae05d39713}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="72" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ceebddf5-32b1-f642-26f5-87392e3199aa}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+
+</description>
+</definition>

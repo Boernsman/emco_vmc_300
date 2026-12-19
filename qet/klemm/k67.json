@@ -1,0 +1,125 @@
+{
+ "pdf_page": 67,
+ "strip": "=1FB1.G1-X50",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=22",
+  "location": "+1FU1",
+  "blatt": "1",
+  "of": "6",
+  "title_de": "STECKERLEISTE Tacho-Lagegeber Hauptantrieb",
+  "title_en": "frame connector tacho-shaft encoder main drive",
+  "date": "06.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "rows": [
+  {
+   "terminal": "1",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.4",
+   "to": "=1FB1.U1+1FL1-X53:7",
+   "bridge": false,
+   "signal": "BSd"
+  },
+  {
+   "terminal": "2",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.3",
+   "to": "=1FB1.U1+1FL1-X53:4",
+   "bridge": false,
+   "signal": "Uklm"
+  },
+  {
+   "terminal": "3",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.3",
+   "to": "=1FB1.U1+1FL1-X53:1",
+   "bridge": false,
+   "signal": "k"
+  },
+  {
+   "terminal": "4",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.3",
+   "to": "=1FB1.U1+1FL1-X53:5",
+   "bridge": false,
+   "signal": "m"
+  },
+  {
+   "terminal": "5",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.3",
+   "to": "=1FB1.U1+1FL1-X53:2",
+   "bridge": false,
+   "signal": "l"
+  },
+  {
+   "terminal": "6",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.4",
+   "to": "=1FB1.U1+1FL1-X53:6",
+   "bridge": false,
+   "signal": "BSn3"
+  },
+  {
+   "terminal": "7",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.3",
+   "to": "=1FB1.U1+1FL1-X53:3",
+   "bridge": false,
+   "signal": "U3"
+  },
+  {
+   "terminal": "8",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.4",
+   "to": "=1FB1.U1+1FL1-X53:9",
+   "bridge": false,
+   "signal": "BSn1"
+  },
+  {
+   "terminal": "9",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.4",
+   "to": "=1FB1.U1+1FL1-X53:10",
+   "bridge": false,
+   "signal": "U1"
+  },
+  {
+   "terminal": "10",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.4",
+   "to": "=1FB1.U1+1FL1-X53:11",
+   "bridge": false,
+   "signal": "U2"
+  },
+  {
+   "terminal": "11",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.4",
+   "to": "=1FB1.U1+1FL1-X53:12",
+   "bridge": false,
+   "signal": "BSn2"
+  },
+  {
+   "terminal": "12",
+   "from": "=1FB1.G1-B1",
+   "xref": "=1FB1.G1/1.4",
+   "to": "=1FB1.U1+1FL1-X53:7",
+   "bridge": false,
+   "signal": "BSd"
+  }
+ ],
+ "notes": [
+  "Bemerkung: bracket 'Tacho-Lagegeber' spans all rows 1-12."
+ ],
+ "uncertain": [
+  "terminal 4 signal blotted, read 'm'; terminal 2 signal read 'Uklm' (could be 'Ukl m')",
+  "terminals 1 and 12 both read to X53:7",
+  "xref digits tiny: /1.3 vs /1.4 per row as read",
+  "to pin of terminal 9 read X53:10 (printed like 18)",
+  "date printed 86.03.89 read 06.03.89"
+ ]
+}

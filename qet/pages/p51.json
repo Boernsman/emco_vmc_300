@@ -1,0 +1,700 @@
+{
+ "pdf_page": 51,
+ "sheet": {
+  "plant": "=1FB1.M1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "3",
+  "title_de": "HAUPTANTRIEB STEUERUNG",
+  "title_en": "control main drive",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 X511 entf. X530 neu 05.04.90 Nelwek 014252"
+  ]
+ },
+ "frame": {
+  "x1": 11,
+  "x8": 1425,
+  "ytop": 92,
+  "ybottom": 1100
+ },
+ "elements": [
+  {
+   "id": "q1",
+   "type": "no",
+   "x": 257,
+   "y": 368,
+   "label": "=1FB1.D1-Q1",
+   "comment": "13-14 /1.2"
+  },
+  {
+   "id": "x530a",
+   "type": "box",
+   "x": 230,
+   "y": 755,
+   "w": 142,
+   "h": 84,
+   "label": "=1FA0.M1-X530.",
+   "comment": "/2.4",
+   "text": "",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X0:20",
+     "side": "n",
+     "x": 260,
+     "y": 755
+    },
+    {
+     "name": "X0:21 +24V",
+     "side": "n",
+     "x": 340,
+     "y": 755
+    },
+    {
+     "name": "X1:12",
+     "side": "s",
+     "x": 260,
+     "y": 839
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "pin",
+   "x": 260,
+   "y": 872,
+   "label": "X02404:12"
+  },
+  {
+   "id": "a50a",
+   "type": "box",
+   "x": 202,
+   "y": 905,
+   "w": 118,
+   "h": 42,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "E1.1",
+   "pins": [
+    {
+     "name": "E1.1",
+     "side": "n",
+     "x": 260,
+     "y": 905
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "ts_nc",
+   "x": 540,
+   "y": 357,
+   "label": "=1FB1.G1+1FU1-F1",
+   "comment": "P1-P2, eingebaut in Hauptantriebsmotor (=1DB1.G1-M1)"
+  },
+  {
+   "id": "x530b",
+   "type": "box",
+   "x": 512,
+   "y": 750,
+   "w": 143,
+   "h": 85,
+   "label": "=1FA0.M1-X530.",
+   "comment": "/2.4",
+   "text": "",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X0:22",
+     "side": "n",
+     "x": 540,
+     "y": 750
+    },
+    {
+     "name": "X0:23 +24V",
+     "side": "n",
+     "x": 620,
+     "y": 750
+    },
+    {
+     "name": "X1:13",
+     "side": "s",
+     "x": 540,
+     "y": 835
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "pin",
+   "x": 540,
+   "y": 868,
+   "label": "X02404:13"
+  },
+  {
+   "id": "a50b",
+   "type": "box",
+   "x": 482,
+   "y": 902,
+   "w": 123,
+   "h": 43,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "E1.2",
+   "pins": [
+    {
+     "name": "E1.2",
+     "side": "n",
+     "x": 540,
+     "y": 902
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "type": "box",
+   "x": 782,
+   "y": 375,
+   "w": 443,
+   "h": 145,
+   "label": "=1FB1.G1+1FU1-B2",
+   "comment": "ROD 420\n1024 Imp./Umdr.",
+   "text": "Inkrementalgeber\nrotary encoder",
+   "pins": [
+    {
+     "name": "Ua1",
+     "side": "s",
+     "x": 825,
+     "y": 520
+    },
+    {
+     "name": "/Ua1",
+     "side": "s",
+     "x": 864,
+     "y": 520
+    },
+    {
+     "name": "Ua2",
+     "side": "s",
+     "x": 905,
+     "y": 520
+    },
+    {
+     "name": "/Ua2",
+     "side": "s",
+     "x": 945,
+     "y": 520
+    },
+    {
+     "name": "Ua0",
+     "side": "s",
+     "x": 985,
+     "y": 520
+    },
+    {
+     "name": "/Ua0",
+     "side": "s",
+     "x": 1025,
+     "y": 520
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 1066,
+     "y": 520
+    },
+    {
+     "name": "+5Vb",
+     "side": "s",
+     "x": 1106,
+     "y": 520
+    },
+    {
+     "name": "0V",
+     "side": "s",
+     "x": 1146,
+     "y": 520
+    },
+    {
+     "name": "0Vb",
+     "side": "s",
+     "x": 1186,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "id": "a21",
+   "type": "box",
+   "x": 762,
+   "y": 817,
+   "w": 530,
+   "h": 83,
+   "label": "=1FA0.M1+1FP1-A21",
+   "comment": "",
+   "text": "MESZKREISBAUGRUPPE II",
+   "pins": [
+    {
+     "name": "X131.2:1",
+     "side": "n",
+     "x": 825,
+     "y": 817
+    },
+    {
+     "name": "X131.2:9",
+     "side": "n",
+     "x": 864,
+     "y": 817
+    },
+    {
+     "name": "X131.2:10",
+     "side": "n",
+     "x": 905,
+     "y": 817
+    },
+    {
+     "name": "X131.2:3",
+     "side": "n",
+     "x": 945,
+     "y": 817
+    },
+    {
+     "name": "X131.2:4",
+     "side": "n",
+     "x": 985,
+     "y": 817
+    },
+    {
+     "name": "X131.2:12",
+     "side": "n",
+     "x": 1025,
+     "y": 817
+    },
+    {
+     "name": "X131.2:5",
+     "side": "n",
+     "x": 1066,
+     "y": 817
+    },
+    {
+     "name": "X131.2:14",
+     "side": "n",
+     "x": 1106,
+     "y": 817
+    },
+    {
+     "name": "X131.2:2",
+     "side": "n",
+     "x": 1146,
+     "y": 817
+    },
+    {
+     "name": "X131.2:11",
+     "side": "n",
+     "x": 1186,
+     "y": 817
+    },
+    {
+     "name": "X131.2:PE",
+     "side": "n",
+     "x": 1227,
+     "y": 817
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "pin",
+   "x": 825,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:5"
+  },
+  {
+   "id": "p6",
+   "type": "pin",
+   "x": 864,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:6"
+  },
+  {
+   "id": "p8",
+   "type": "pin",
+   "x": 905,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:8"
+  },
+  {
+   "id": "p1",
+   "type": "pin",
+   "x": 945,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:1"
+  },
+  {
+   "id": "p3",
+   "type": "pin",
+   "x": 985,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:3"
+  },
+  {
+   "id": "p4",
+   "type": "pin",
+   "x": 1025,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:4"
+  },
+  {
+   "id": "p2",
+   "type": "pin",
+   "x": 1066,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:2"
+  },
+  {
+   "id": "p12",
+   "type": "pin",
+   "x": 1106,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:12"
+  },
+  {
+   "id": "p11",
+   "type": "pin",
+   "x": 1146,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:11"
+  },
+  {
+   "id": "p10",
+   "type": "pin",
+   "x": 1186,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:10"
+  },
+  {
+   "id": "p9",
+   "type": "pin",
+   "x": 1227,
+   "y": 650,
+   "label": "=1FB1.G1+1FU1-X132.2:9"
+  },
+  {
+   "id": "rsh",
+   "type": "ref",
+   "x": 1218,
+   "y": 580,
+   "rot": 180,
+   "label": "Schirm / shield"
+  }
+ ],
+ "outlines": [
+  {
+   "x": 792,
+   "y": 577,
+   "w": 425,
+   "h": 25,
+   "label": "",
+   "dashed": true
+  },
+  {
+   "x": 792,
+   "y": 700,
+   "w": 425,
+   "h": 19,
+   "label": "",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "x530a:X0:21 +24V",
+    "q1:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "q1:2",
+    "x530a:X0:20"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X0:20",
+    "x530a:X1:12"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X1:12",
+    "s12:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s12:2",
+    "a50a:E1.1"
+   ]
+  },
+  {
+   "nodes": [
+    "x530b:X0:23 +24V",
+    "f1:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "f1:2",
+    "x530b:X0:22"
+   ]
+  },
+  {
+   "nodes": [
+    "x530b:X0:22",
+    "x530b:X1:13"
+   ]
+  },
+  {
+   "nodes": [
+    "x530b:X1:13",
+    "s13:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s13:2",
+    "a50b:E1.2"
+   ]
+  },
+  {
+   "nodes": [
+    "b2:Ua1",
+    "p5:1"
+   ],
+   "name": "Ua1"
+  },
+  {
+   "nodes": [
+    "p5:2",
+    "a21:X131.2:1"
+   ],
+   "name": "rt"
+  },
+  {
+   "nodes": [
+    "b2:/Ua1",
+    "p6:1"
+   ],
+   "name": "/Ua1"
+  },
+  {
+   "nodes": [
+    "p6:2",
+    "a21:X131.2:9"
+   ],
+   "name": "bl"
+  },
+  {
+   "nodes": [
+    "b2:Ua2",
+    "p8:1"
+   ],
+   "name": "Ua2"
+  },
+  {
+   "nodes": [
+    "p8:2",
+    "a21:X131.2:10"
+   ],
+   "name": "gr"
+  },
+  {
+   "nodes": [
+    "b2:/Ua2",
+    "p1:1"
+   ],
+   "name": "/Ua2"
+  },
+  {
+   "nodes": [
+    "p1:2",
+    "a21:X131.2:3"
+   ],
+   "name": "rs"
+  },
+  {
+   "nodes": [
+    "b2:Ua0",
+    "p3:1"
+   ],
+   "name": "Ua0"
+  },
+  {
+   "nodes": [
+    "p3:2",
+    "a21:X131.2:4"
+   ],
+   "name": "ge"
+  },
+  {
+   "nodes": [
+    "b2:/Ua0",
+    "p4:1"
+   ],
+   "name": "/Ua0"
+  },
+  {
+   "nodes": [
+    "p4:2",
+    "a21:X131.2:12"
+   ],
+   "name": "gn"
+  },
+  {
+   "nodes": [
+    "b2:+5V",
+    "p2:1"
+   ],
+   "name": "+5V"
+  },
+  {
+   "nodes": [
+    "p2:2",
+    "a21:X131.2:5"
+   ],
+   "name": "vl"
+  },
+  {
+   "nodes": [
+    "b2:+5Vb",
+    "p12:1"
+   ],
+   "name": "+5Vb"
+  },
+  {
+   "nodes": [
+    "p12:2",
+    "a21:X131.2:14"
+   ],
+   "name": "sw"
+  },
+  {
+   "nodes": [
+    "b2:0V",
+    "p11:1"
+   ],
+   "name": "0V"
+  },
+  {
+   "nodes": [
+    "p11:2",
+    "a21:X131.2:2"
+   ],
+   "name": "ws"
+  },
+  {
+   "nodes": [
+    "b2:0Vb",
+    "p10:1"
+   ],
+   "name": "0Vb"
+  },
+  {
+   "nodes": [
+    "p10:2",
+    "a21:X131.2:11"
+   ],
+   "name": "br"
+  },
+  {
+   "nodes": [
+    "rsh:1",
+    "p9:1"
+   ],
+   "name": "Sh"
+  },
+  {
+   "nodes": [
+    "p9:2",
+    "a21:X131.2:PE"
+   ],
+   "name": "PE"
+  }
+ ],
+ "texts": [
+  {
+   "x": 250,
+   "y": 412,
+   "text": "eingebaut in"
+  },
+  {
+   "x": 383,
+   "y": 430,
+   "text": "Hauptantriebsmotor"
+  },
+  {
+   "x": 430,
+   "y": 446,
+   "text": "(=1DB1.G1-M1)"
+  },
+  {
+   "x": 245,
+   "y": 183,
+   "text": "<1>"
+  },
+  {
+   "x": 528,
+   "y": 180,
+   "text": "<2>"
+  },
+  {
+   "x": 1015,
+   "y": 315,
+   "text": "<3>"
+  },
+  {
+   "x": 1022,
+   "y": 955,
+   "text": "<4>"
+  },
+  {
+   "x": 1055,
+   "y": 1075,
+   "text": "<100>"
+  },
+  {
+   "x": 1478,
+   "y": 160,
+   "text": "1 Thermische Störung HA-Lüfter / fan main drive therm. overload"
+  },
+  {
+   "x": 1478,
+   "y": 200,
+   "text": "2 Thermische Störung Hauptantrieb (eingebaut im Hauptantr.) / main drive therm. overload (integrated main drive)"
+  },
+  {
+   "x": 1478,
+   "y": 280,
+   "text": "3 digital rotatorisches Wegmeßsystem / digital rotary measuring system"
+  },
+  {
+   "x": 1478,
+   "y": 340,
+   "text": "4 Meßkreisbaugruppe 2 SINUMERIK 810T / measuring circuit 2 SINUMERIC 810T"
+  }
+ ],
+ "uncertain": [
+  "X131.2 2nd contact (bl wire) read as 9 (could be 8)",
+  "X132.2 numbering 5,6,8,1,3,4,2,12,11,10,9 (6/8 font ambiguity resolved by Heidenhain 12-pin assignment)",
+  "small symbol next to X0:21 (lightning/arrow) not identified",
+  "X530 adapter internals: X0:20 straight through to X1:12, X0:21 tied to +24V dot inside; modelled as box pins",
+  "revision text 'X511 entf.' partly legible; sheet date 05.04.90 per title block"
+ ]
+}

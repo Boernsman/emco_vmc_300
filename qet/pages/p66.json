@@ -1,0 +1,155 @@
+{
+ "pdf_page": 66,
+ "sheet": {
+  "plant": "=1FN1.M1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "RUNDUMWARNLEUCHTE STEUERUNG",
+  "title_en": "control warning light",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "frame": {
+  "x1": 42,
+  "x8": 1457,
+  "ytop": 98,
+  "ybottom": 1105
+ },
+ "elements": [
+  {
+   "id": "a52",
+   "type": "box",
+   "x": 342,
+   "y": 278,
+   "w": 121,
+   "h": 40,
+   "label": "=1FA0.M1+1FP1-A52",
+   "comment": "/4.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "A2.8",
+     "side": "s",
+     "x": 402,
+     "y": 318
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "pin",
+   "x": 402,
+   "y": 350,
+   "label": "X02402:25"
+  },
+  {
+   "id": "x502",
+   "type": "box",
+   "x": 262,
+   "y": 403,
+   "w": 200,
+   "h": 147,
+   "label": "=1FA0.M1-X502",
+   "comment": "/4.5",
+   "text": "Verstärker / amplifier\n+24V  LED  GND",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X1:25",
+     "side": "n",
+     "x": 402,
+     "y": 403
+    },
+    {
+     "name": "X0:20",
+     "side": "s",
+     "x": 320,
+     "y": 550
+    },
+    {
+     "name": "X0:22",
+     "side": "s",
+     "x": 402,
+     "y": 550
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "type": "coil",
+   "x": 318,
+   "y": 826,
+   "label": "=1FN1.E3-K1",
+   "comment": ""
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "a52:A2.8",
+    "s25:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s25:2",
+    "x502:X1:25"
+   ]
+  },
+  {
+   "nodes": [
+    "x502:X0:20",
+    "k1:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "k1:A2",
+    "x502:X0:22"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 393,
+   "y": 152,
+   "text": "<1>"
+  },
+  {
+   "x": 1068,
+   "y": 1076,
+   "text": "<100>"
+  },
+  {
+   "x": 285,
+   "y": 888,
+   "text": "K1: 14/12/11 =1FN1.E3/1.2"
+  },
+  {
+   "x": 285,
+   "y": 940,
+   "text": "24/22/21"
+  },
+  {
+   "x": 285,
+   "y": 980,
+   "text": "34/32/31"
+  },
+  {
+   "x": 1505,
+   "y": 174,
+   "text": "1 Rundumwarnleuchte ein/aus / warning light on/off"
+  }
+ ],
+ "uncertain": [
+  "-A52 output read as A2.8 (could be A2.6)",
+  "-X502 output pin read as X0:20 (partly illegible)",
+  "-X502 internals simplified (amplifier, LED, +24V, GND)",
+  "date 05.04.90 low resolution"
+ ]
+}

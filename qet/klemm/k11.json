@@ -1,0 +1,20 @@
+{
+  "pdf_page": 11,
+  "strip": "=1FA1.C1-X0",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "6", "of": "21", "title_de": "KLEMMEN-PLAN Versorgung BUC 2-60/60-34", "title_en": "terminal strip supply BUC 2-60/60-34", "date": "07.03.89", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D", "revisions": []},
+  "rows": [
+    {"terminal": "L1", "from": "=1FA1.C1-L1:U2", "xref": "=1FA1.C1/1.3", "to": "", "bridge": false, "signal": "Versorgung BUC (190V) L1"},
+    {"terminal": "L2", "from": "=1FA1.C1-L1:V2", "xref": "=1FA1.C1/1.3", "to": "", "bridge": false, "signal": "Versorgung BUC (190V) L2"},
+    {"terminal": "L3", "from": "=1FA1.C1-L1:W2", "xref": "=1FA1.C1/1.3", "to": "", "bridge": false, "signal": "Versorgung BUC (190V) L3"},
+    {"terminal": "L+", "from": "", "xref": "=1FA1.C1/1.2", "to": "=1FB1.U1-X0:L+", "bridge": false, "signal": "Zwischenkreis L+"},
+    {"terminal": "L-", "from": "", "xref": "=1FA1.C1/1.2", "to": "=1FB1.U1-X0:L-", "bridge": false, "signal": "Zwischenkreis L-"},
+    {"terminal": "PE", "from": "+1FL1-PE:1", "xref": "=1FA1.C1/1.2", "to": "", "bridge": false, "signal": "Schutzerdung Steller"}
+  ],
+  "notes": ["Strip designation printed with '=' prefix: '=1FA1.C1-X0' (device terminal block of the BUC drive, located in +1FL1)"],
+  "uncertain": [
+    "voltage in signal L1-L3 read '(190V)' (plotter 0/8 ambiguity: could be 180V)",
+    "xref digits /1.3 vs /1.2 for L1-L3 vs L+/L-/PE are small; read as /1.3 and /1.2",
+    "from of L3 read '=1FA1.C1-L1:W2' (printed glyph looks like H/W)"
+]
+}

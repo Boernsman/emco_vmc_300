@@ -1,0 +1,118 @@
+{
+ "pdf_page": 69,
+ "strip": "=1FB1.G1-X51",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=22",
+  "location": "+1FU1",
+  "blatt": "2",
+  "of": "6",
+  "title_de": "STECKERLEISTE Inkrementalgeber Hauptantrieb",
+  "title_en": "frame connector incremental encoder main drive",
+  "date": "06.03.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "rows": [
+  {
+   "terminal": "0",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.5",
+   "to": "=1FB1.U1+1FL1-X52:1",
+   "bridge": false,
+   "signal": "BSd"
+  },
+  {
+   "terminal": "1",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.6",
+   "to": "=1FB1.U1+1FL1-X52:9",
+   "bridge": false,
+   "signal": "/U2"
+  },
+  {
+   "terminal": "3",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.5",
+   "to": "=1FB1.U1+1FL1-X52:3",
+   "bridge": false,
+   "signal": "U0"
+  },
+  {
+   "terminal": "4",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.5",
+   "to": "=1FB1.U1+1FL1-X52:4",
+   "bridge": false,
+   "signal": "/U0"
+  },
+  {
+   "terminal": "5",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.5",
+   "to": "=1FB1.U1+1FL1-X52:8",
+   "bridge": false,
+   "signal": "U1"
+  },
+  {
+   "terminal": "6",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.5",
+   "to": "=1FB1.U1+1FL1-X52:7",
+   "bridge": false,
+   "signal": "/U1"
+  },
+  {
+   "terminal": "8",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.5",
+   "to": "=1FB1.U1+1FL1-X52:5",
+   "bridge": false,
+   "signal": "U2"
+  },
+  {
+   "terminal": "9",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.6",
+   "to": "=1FB1.U1+1FL1-X52:6",
+   "bridge": false,
+   "signal": "Sh"
+  },
+  {
+   "terminal": "10",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.5",
+   "to": "=1FB1.U1+1FL1-X52:2",
+   "bridge": false,
+   "signal": "+5V"
+  },
+  {
+   "terminal": "11",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.6",
+   "to": "=1FB1.U1+1FL1-X52:1",
+   "bridge": false,
+   "signal": "BSd"
+  },
+  {
+   "terminal": "12",
+   "from": "=1FB1.G1-B3",
+   "xref": "=1FB1.G1/1.6",
+   "to": "=1FB1.U1+1FL1-X52:2",
+   "bridge": false,
+   "signal": "+5V"
+  }
+ ],
+ "notes": [
+  "Bemerkung: 'Inkrementalgeber' label with vertical bracket spanning the rows (encoder =1FB1.G1-B3)",
+  "Title block: Benennung 'STECKERLEISTE / frame connector', but table header reads 'Anschlußleiste'",
+  "Signals with overbar written as '/U2', '/U0', '/U1' (inverted encoder channels)"
+ ],
+ "uncertain": [
+  "first terminal read as '0' (glyph matches the 0 in '10', not the 8 of terminal 8); terminal 2 and 7 absent",
+  "xref last digit /1.6 vs /1.8 on terminals 1, 9, 11, 12 (read as /1.6)",
+  "X52 pins of terminals 5 (:8) and 9 (:6) - 6/8 glyphs ambiguous; chosen so pins 3-9 each appear once",
+  "date 06.03.89 vs 08.03.89"
+ ]
+}

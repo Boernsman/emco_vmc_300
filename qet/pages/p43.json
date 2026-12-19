@@ -1,0 +1,329 @@
+{
+ "pdf_page": 43,
+ "sheet": {
+  "plant": "=1FA0.M1",
+  "location": "+1FL1",
+  "blatt": "6",
+  "of": "9",
+  "title_de": "SPANNUNGSVERSORGUNG 24V - I/O-Board, Klemmleistenums.",
+  "title_en": "voltage supply 24V - I/O-Board, term.strip direc.",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 X511/X512 entf. X530 neu 05.04.90 Nelwek 014252"
+  ]
+ },
+ "frame": {
+  "x1": 22,
+  "x8": 1434,
+  "ytop": 98,
+  "ybottom": 1094
+ },
+ "elements": [
+  {
+   "id": "rpe",
+   "type": "ref",
+   "x": 245,
+   "y": 140,
+   "rot": 180,
+   "label": "PE1/3.4",
+   "comment": "PE"
+  },
+  {
+   "id": "r52g",
+   "type": "ref",
+   "x": 248,
+   "y": 178,
+   "rot": 180,
+   "label": "52L+/1.6",
+   "comment": "GND"
+  },
+  {
+   "id": "r52p",
+   "type": "ref",
+   "x": 248,
+   "y": 219,
+   "rot": 180,
+   "label": "52L+/1.6",
+   "comment": "+24V"
+  },
+  {
+   "id": "a5",
+   "type": "box",
+   "x": 305,
+   "y": 317,
+   "w": 163,
+   "h": 99,
+   "label": "+1FP1-A5",
+   "comment": "enthalten bei Steuerung 810T\n(=1DA0.M1-A2)",
+   "text": "+24V 5L+\nGND",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X02403:1",
+     "side": "n",
+     "x": 345,
+     "y": 317
+    },
+    {
+     "name": "X02403:3",
+     "side": "n",
+     "x": 385,
+     "y": 317
+    },
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 425,
+     "y": 317
+    }
+   ]
+  },
+  {
+   "id": "r4g",
+   "type": "ref",
+   "x": 248,
+   "y": 497,
+   "rot": 180,
+   "label": "4L+/1.5",
+   "comment": "GND"
+  },
+  {
+   "id": "r4p",
+   "type": "ref",
+   "x": 248,
+   "y": 537,
+   "rot": 180,
+   "label": "4L+/1.5",
+   "comment": "+24V"
+  },
+  {
+   "id": "x502",
+   "type": "box",
+   "x": 308,
+   "y": 616,
+   "w": 122,
+   "h": 99,
+   "label": "-X502",
+   "comment": "",
+   "text": "+24V 4L+\nGND",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X0:1",
+     "side": "n",
+     "x": 347,
+     "y": 616
+    },
+    {
+     "name": "X0:4",
+     "side": "n",
+     "x": 388,
+     "y": 616
+    }
+   ]
+  },
+  {
+   "id": "r2gl",
+   "type": "ref",
+   "x": 248,
+   "y": 795,
+   "rot": 180,
+   "label": "2L+/1.4",
+   "comment": "GND"
+  },
+  {
+   "id": "r2pl",
+   "type": "ref",
+   "x": 248,
+   "y": 835,
+   "rot": 180,
+   "label": "2L+/1.4",
+   "comment": "+24V"
+  },
+  {
+   "id": "r2gr",
+   "type": "ref",
+   "x": 733,
+   "y": 795,
+   "rot": 0,
+   "label": "2L+/7.4",
+   "comment": "GND"
+  },
+  {
+   "id": "r2pr",
+   "type": "ref",
+   "x": 733,
+   "y": 835,
+   "rot": 0,
+   "label": "2L+/7.4",
+   "comment": "+24V"
+  },
+  {
+   "id": "t13",
+   "type": "terminal",
+   "x": 470,
+   "y": 795,
+   "label": "+1FL1-X10:13"
+  },
+  {
+   "id": "t1",
+   "type": "terminal",
+   "x": 348,
+   "y": 835,
+   "label": "+1FL1-X10:1"
+  },
+  {
+   "id": "x530",
+   "type": "box",
+   "x": 308,
+   "y": 915,
+   "w": 263,
+   "h": 100,
+   "label": "-X530",
+   "comment": "",
+   "text": "+24V 2L+\nGND",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X0:3",
+     "side": "n",
+     "x": 348,
+     "y": 915
+    },
+    {
+     "name": "X0:?a",
+     "side": "n",
+     "x": 410,
+     "y": 915
+    },
+    {
+     "name": "X0:1",
+     "side": "n",
+     "x": 470,
+     "y": 915
+    },
+    {
+     "name": "X0:?b",
+     "side": "n",
+     "x": 531,
+     "y": 915
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "rpe:1",
+    "a5:PE"
+   ],
+   "name": "PE"
+  },
+  {
+   "nodes": [
+    "r52g:1",
+    "a5:X02403:3"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "r52p:1",
+    "a5:X02403:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "r4g:1",
+    "x502:X0:4"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "r4p:1",
+    "x502:X0:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "r2gl:1",
+    "t13:1",
+    "r2gr:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "r2pl:1",
+    "t1:1",
+    "r2pr:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "t13:2",
+    "x530:X0:1",
+    "x530:X0:?b"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "t1:2",
+    "x530:X0:3",
+    "x530:X0:?a"
+   ],
+   "name": "+24V"
+  }
+ ],
+ "texts": [
+  {
+   "x": 95,
+   "y": 332,
+   "text": "<3>"
+  },
+  {
+   "x": 95,
+   "y": 631,
+   "text": "<2>"
+  },
+  {
+   "x": 95,
+   "y": 932,
+   "text": "<1>"
+  },
+  {
+   "x": 1066,
+   "y": 1066,
+   "text": "<100>"
+  },
+  {
+   "x": 1448,
+   "y": 150,
+   "text": "1 Spannungsversorgung Eingänge / Voltage supply inputs"
+  },
+  {
+   "x": 1448,
+   "y": 191,
+   "text": "2 Spannungsversorgung Ausgänge / Voltage supply outputs"
+  },
+  {
+   "x": 1448,
+   "y": 232,
+   "text": "3 Spannungsversorgung SIN 810T E/A Board / Voltage supply SIN 810T I/O Board"
+  }
+ ],
+ "uncertain": [
+  "-X530 pins 2 and 4 have no printed number (\"X0:\"); named X0:?a / X0:?b; they are only internally bridged to X0:3 (+24V) and X0:1 (GND)",
+  "connector pins drawn on the -A5/-X502/-X530 boxes modelled as box pins; -A5 pins read X02403:1 and X02403:3 (print smudged)",
+  "internal bridges inside -X530 modelled as box-to-box-pin nets"
+ ]
+}

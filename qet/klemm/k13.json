@@ -1,0 +1,90 @@
+{
+ "pdf_page": 13,
+ "strip": "=1FA1.C1-X1",
+ "kind": "Anschlußleiste",
+ "sheet": {
+  "plant": "=10",
+  "location": "+1FL1",
+  "blatt": "7",
+  "of": "21",
+  "title_de": "KLEMMEN-PLAN Signale BUC 2-60/60-34",
+  "title_en": "terminal strip signals BUC 2-60/60-34",
+  "date": "06.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Klemme 7/8 (nach) geändert 06.04.90 Nelwek 014232"
+  ]
+ },
+ "rows": [
+  {
+   "terminal": "1",
+   "from": "",
+   "xref": "",
+   "to": "",
+   "bridge": false,
+   "signal": ""
+  },
+  {
+   "terminal": "2",
+   "from": "",
+   "xref": "",
+   "to": "",
+   "bridge": false,
+   "signal": ""
+  },
+  {
+   "terminal": "3",
+   "from": "=1FA1.C1-X0:PE",
+   "xref": "=1FA1.C1/1.3",
+   "to": "",
+   "bridge": false,
+   "signal": "M"
+  },
+  {
+   "terminal": "4",
+   "from": "",
+   "xref": "",
+   "to": "",
+   "bridge": false,
+   "signal": ""
+  },
+  {
+   "terminal": "5",
+   "from": "",
+   "xref": "",
+   "to": "",
+   "bridge": false,
+   "signal": ""
+  },
+  {
+   "terminal": "6",
+   "from": "",
+   "xref": "",
+   "to": "",
+   "bridge": false,
+   "signal": ""
+  },
+  {
+   "terminal": "7",
+   "from": "",
+   "xref": "=1FA1.C1/1.4",
+   "to": "=1FA0.M1-X530-X0:40",
+   "bridge": false,
+   "signal": "Bb"
+  },
+  {
+   "terminal": "8",
+   "from": "",
+   "xref": "=1FA1.C1/1.4",
+   "to": "=1FA0.M1-X530-X0:41",
+   "bridge": false,
+   "signal": "Bb"
+  }
+ ],
+ "notes": [],
+ "uncertain": [
+  "sheet.date: printed 06.04.90 (same as revision 1 date); plotter 0/8 ambiguity",
+  "signal column printed ~half/one row below table rows (same on all pages of this set); M assigned to terminal 3 (X0:PE), Bb to 7/8"
+ ]
+}

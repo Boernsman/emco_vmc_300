@@ -1,0 +1,37 @@
+<definition version="0.100.0" type="element" link_type="simple" width="300" height="170" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{d94c8ead-4e73-a609-758c-521029c95e71}"/>
+<names><name lang="en">Device p71_t1</name><name lang="de">Gerät p71_t1</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="280" height="150" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="100" y1="-10" x2="100" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="101" y="7" text="R" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="140" y1="-10" x2="140" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="141" y="7" text="S" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="180" y1="-10" x2="180" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="181" y="7" text="T" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="-10" x2="220" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="221" y="7" text="core" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="50" y1="150" x2="50" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="148" text="MP" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="90" y1="150" x2="90" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="91" y="148" text="380V-1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="120" y1="150" x2="120" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="121" y="148" text="380V-2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="160" y1="150" x2="160" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="161" y="148" text="380V-3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="prim. 3x380V delta" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="35" text="sec. 3X380V 1,52A, 1X115V" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="42" text="3X18V 16,1A" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{28daa110-f35a-e5c5-4795-52472a9d3960}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="162" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{03d2ce9c-ebf0-1766-ccba-dcaa20c084c7}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{661ae33e-2b03-cb81-ea1e-bf7633e3b95e}" name="R" x="100" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{501458d4-00fb-a890-a16b-1b7caa78f485}" name="S" x="140" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{4fc16b9c-98ea-9c42-61ac-27b968256e10}" name="T" x="180" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{bc74b756-7dc8-a3a8-0c69-4459fbe1d515}" name="core" x="220" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{0cce75b2-0090-9646-e81c-fb8f20a5fe76}" name="MP" x="50" y="160" orientation="s" type="Generic"/>
+<terminal uuid="{0e66703d-91b5-8ad6-5375-a8b0ca792ded}" name="380V-1" x="90" y="160" orientation="s" type="Generic"/>
+<terminal uuid="{51c1704e-144d-e3b1-90c6-ac410e4f7c56}" name="380V-2" x="120" y="160" orientation="s" type="Generic"/>
+<terminal uuid="{6e9c1c92-6c8b-147b-bf9c-cc26b8dfe07b}" name="380V-3" x="160" y="160" orientation="s" type="Generic"/>
+</description>
+</definition>

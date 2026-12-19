@@ -1,0 +1,16 @@
+<definition version="0.100.0" type="element" link_type="simple" width="100" height="110" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{cfe2cdfe-077c-149f-2c4e-bd41237e3eab}"/>
+<names><name lang="en">Device p68_x502b</name><name lang="de">Gerät p68_x502b</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="80" height="90" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="7" text="X1:28" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="40" y1="90" x2="40" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="41" y="88" text="X2:7" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{ca23adf4-0c1e-bca9-1ffb-44d7eb011386}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="102" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b828b2dc-b368-8bfa-c7e3-991002b9861a}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{bdd614cc-52ec-af82-4ff4-1f8452f474e4}" name="X1:28" x="40" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{0b69ad04-65e0-ac6f-efe4-123033f2501a}" name="X2:7" x="40" y="100" orientation="s" type="Generic"/>
+</description>
+</definition>

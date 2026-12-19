@@ -1,0 +1,741 @@
+{
+ "pdf_page": 60,
+ "sheet": {
+  "plant": "=1FD1.M1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "WERKZEUGWENDER STEUERUNG",
+  "title_en": "control tool turret",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "05.04.90",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 E 0.4/+1FU1-B3 neu 30.10.89 Nelwek",
+   "2 +1FU1-S1 war Schließer 22.02.90 Nelwek",
+   "3 X511 entf X530/-K1/-V1 neu 05.04.90 Nelwek 014252",
+   "Ersatzbl. =1FD1.M1/1"
+  ]
+ },
+ "frame": {
+  "x1": 48,
+  "x8": 1459,
+  "ytop": 92,
+  "ybottom": 1092
+ },
+ "elements": [
+  {
+   "id": "x530a",
+   "type": "box",
+   "x": 232,
+   "y": 739,
+   "w": 425,
+   "h": 83,
+   "label": "=1FA0.M1-X530",
+   "comment": "/2.4",
+   "text": "",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X0:4",
+     "side": "n",
+     "x": 262,
+     "y": 739
+    },
+    {
+     "name": "X0:5",
+     "side": "n",
+     "x": 342,
+     "y": 739
+    },
+    {
+     "name": "X0:6",
+     "side": "n",
+     "x": 405,
+     "y": 739
+    },
+    {
+     "name": "X0:7",
+     "side": "n",
+     "x": 482,
+     "y": 739
+    },
+    {
+     "name": "X0:10",
+     "side": "n",
+     "x": 545,
+     "y": 739
+    },
+    {
+     "name": "X0:11",
+     "side": "n",
+     "x": 627,
+     "y": 739
+    },
+    {
+     "name": "X1:4",
+     "side": "s",
+     "x": 262,
+     "y": 822
+    },
+    {
+     "name": "X1:5",
+     "side": "s",
+     "x": 405,
+     "y": 822
+    },
+    {
+     "name": "X1:7",
+     "side": "s",
+     "x": 545,
+     "y": 822
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "type": "prox",
+   "x": 306,
+   "y": 335,
+   "label": "+1FU1-B1",
+   "comment": "sw/bl/br"
+  },
+  {
+   "id": "p4",
+   "type": "pin",
+   "x": 262,
+   "y": 857,
+   "label": "X02404:4"
+  },
+  {
+   "id": "a504",
+   "type": "box",
+   "x": 202,
+   "y": 890,
+   "w": 123,
+   "h": 38,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E0.1",
+     "side": "n",
+     "x": 262,
+     "y": 890
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "type": "prox",
+   "x": 447,
+   "y": 335,
+   "label": "+1FU1-B2",
+   "comment": "sw/bl/br"
+  },
+  {
+   "id": "p5",
+   "type": "pin",
+   "x": 405,
+   "y": 857,
+   "label": "X02404:5"
+  },
+  {
+   "id": "a505",
+   "type": "box",
+   "x": 343,
+   "y": 890,
+   "w": 123,
+   "h": 38,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E0.2",
+     "side": "n",
+     "x": 405,
+     "y": 890
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "prox",
+   "x": 588,
+   "y": 335,
+   "label": "+1FU1-B3",
+   "comment": "sw/bl/br"
+  },
+  {
+   "id": "p7",
+   "type": "pin",
+   "x": 545,
+   "y": 857,
+   "label": "X02404:7"
+  },
+  {
+   "id": "a507",
+   "type": "box",
+   "x": 485,
+   "y": 890,
+   "w": 123,
+   "h": 38,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E0.4",
+     "side": "n",
+     "x": 545,
+     "y": 890
+    }
+   ]
+  },
+  {
+   "id": "rgndt",
+   "type": "ref",
+   "x": 167,
+   "y": 410,
+   "rot": 270,
+   "label": "GND/=1FA0.M1/7.5"
+  },
+  {
+   "id": "x10_19",
+   "type": "terminal",
+   "x": 167,
+   "y": 470,
+   "rot": 270,
+   "label": "+1FL1-X10:19"
+  },
+  {
+   "id": "x10_13",
+   "type": "terminal",
+   "x": 749,
+   "y": 611,
+   "label": "+1FL1-X10:13"
+  },
+  {
+   "id": "rgndr",
+   "type": "ref",
+   "x": 850,
+   "y": 611,
+   "rot": 0,
+   "label": "GND/=1FP1.M1/1.2"
+  },
+  {
+   "id": "k1",
+   "type": "coil",
+   "x": 749,
+   "y": 560,
+   "label": "-K1",
+   "comment": ""
+  },
+  {
+   "id": "v1",
+   "type": "diode",
+   "x": 798,
+   "y": 560,
+   "rot": 180,
+   "label": "-V1",
+   "comment": "1N4007"
+  },
+  {
+   "id": "s1",
+   "type": "co",
+   "x": 1035,
+   "y": 372,
+   "label": "+1FU1-S1",
+   "comment": ""
+  },
+  {
+   "id": "x530b",
+   "type": "box",
+   "x": 1000,
+   "y": 742,
+   "w": 142,
+   "h": 85,
+   "label": "=1FA0.M1-X530",
+   "comment": "/2.4",
+   "text": "",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X0:8",
+     "side": "n",
+     "x": 1029,
+     "y": 742
+    },
+    {
+     "name": "X0:9",
+     "side": "n",
+     "x": 1112,
+     "y": 742
+    },
+    {
+     "name": "X1:6",
+     "side": "s",
+     "x": 1029,
+     "y": 827
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "pin",
+   "x": 1029,
+   "y": 860,
+   "label": "X02404:6"
+  },
+  {
+   "id": "a506",
+   "type": "box",
+   "x": 968,
+   "y": 893,
+   "w": 124,
+   "h": 38,
+   "label": "=1FA0.M1+1FP1-A50",
+   "comment": "/2.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "E0.3",
+     "side": "n",
+     "x": 1029,
+     "y": 893
+    }
+   ]
+  },
+  {
+   "id": "a52",
+   "type": "box",
+   "x": 1297,
+   "y": 277,
+   "w": 125,
+   "h": 38,
+   "label": "=1FA0.M1+1FP1-A52",
+   "comment": "/4.1",
+   "text": "",
+   "pins": [
+    {
+     "name": "A2.4",
+     "side": "s",
+     "x": 1358,
+     "y": 315
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "type": "pin",
+   "x": 1358,
+   "y": 349,
+   "label": "X02402:23"
+  },
+  {
+   "id": "x502",
+   "type": "box",
+   "x": 1215,
+   "y": 402,
+   "w": 204,
+   "h": 145,
+   "label": "=1FA0.M1-X502",
+   "comment": "/4.5",
+   "text": "Treiber +24V / GND\noutput driver",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "X1:23",
+     "side": "n",
+     "x": 1358,
+     "y": 402
+    },
+    {
+     "name": "X0:14",
+     "side": "s",
+     "x": 1273,
+     "y": 547
+    },
+    {
+     "name": "X0:16",
+     "side": "s",
+     "x": 1358,
+     "y": 547
+    }
+   ]
+  },
+  {
+   "id": "yp1",
+   "type": "pin",
+   "x": 1273,
+   "y": 810,
+   "label": "-Y1:1"
+  },
+  {
+   "id": "y1",
+   "type": "coil_valve",
+   "x": 1273,
+   "y": 855,
+   "label": "+1FU1-Y1",
+   "comment": ""
+  },
+  {
+   "id": "yp2",
+   "type": "pin",
+   "x": 1273,
+   "y": 898,
+   "label": "-Y1:2"
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "b1:OUT",
+    "x530a:X0:4"
+   ],
+   "name": "sw"
+  },
+  {
+   "nodes": [
+    "b1:+",
+    "x530a:X0:5"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "x530a:X0:4",
+    "x530a:X1:4"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X1:4",
+    "p4:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p4:2",
+    "a504:E0.1"
+   ]
+  },
+  {
+   "nodes": [
+    "b2:OUT",
+    "x530a:X0:6"
+   ],
+   "name": "sw"
+  },
+  {
+   "nodes": [
+    "b2:+",
+    "x530a:X0:7"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "x530a:X0:6",
+    "x530a:X1:5"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X1:5",
+    "p5:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p5:2",
+    "a505:E0.2"
+   ]
+  },
+  {
+   "nodes": [
+    "b3:OUT",
+    "x530a:X0:10"
+   ],
+   "name": "sw"
+  },
+  {
+   "nodes": [
+    "b3:+",
+    "x530a:X0:11"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "x530a:X0:10",
+    "x530a:X1:7"
+   ]
+  },
+  {
+   "nodes": [
+    "x530a:X1:7",
+    "p7:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p7:2",
+    "a507:E0.4"
+   ]
+  },
+  {
+   "nodes": [
+    "rgndt:1",
+    "x10_19:1",
+    "x10_13:2",
+    "rgndr:1"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "x10_19:2",
+    "b1:-",
+    "b2:-",
+    "b3:-"
+   ],
+   "name": "GND"
+  },
+  {
+   "nodes": [
+    "k1:A2",
+    "v1:1",
+    "x10_13:1"
+   ]
+  },
+  {
+   "nodes": [
+    "v1:2",
+    "k1:A1",
+    "x530b:X0:8",
+    "s1:C"
+   ]
+  },
+  {
+   "nodes": [
+    "s1:NC",
+    "x530b:X0:9"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "x530b:X0:8",
+    "x530b:X1:6"
+   ]
+  },
+  {
+   "nodes": [
+    "x530b:X1:6",
+    "p6:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p6:2",
+    "a506:E0.3"
+   ]
+  },
+  {
+   "nodes": [
+    "a52:A2.4",
+    "p23:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p23:2",
+    "x502:X1:23"
+   ]
+  },
+  {
+   "nodes": [
+    "x502:X0:14",
+    "yp1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "yp1:2",
+    "y1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "y1:2",
+    "yp2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "yp2:2",
+    "x502:X0:16"
+   ],
+   "name": "GND"
+  }
+ ],
+ "texts": [
+  {
+   "x": 270,
+   "y": 152,
+   "text": "<1>"
+  },
+  {
+   "x": 405,
+   "y": 152,
+   "text": "<2>"
+  },
+  {
+   "x": 545,
+   "y": 152,
+   "text": "<3>"
+  },
+  {
+   "x": 1035,
+   "y": 152,
+   "text": "<4>"
+  },
+  {
+   "x": 1360,
+   "y": 157,
+   "text": "<5>"
+  },
+  {
+   "x": 745,
+   "y": 432,
+   "text": "<6>"
+  },
+  {
+   "x": 1097,
+   "y": 1075,
+   "text": "<100>"
+  },
+  {
+   "x": 366,
+   "y": 463,
+   "text": "GND"
+  },
+  {
+   "x": 507,
+   "y": 463,
+   "text": "GND"
+  },
+  {
+   "x": 300,
+   "y": 765,
+   "text": "+24V"
+  },
+  {
+   "x": 440,
+   "y": 765,
+   "text": "+24V"
+  },
+  {
+   "x": 582,
+   "y": 765,
+   "text": "+24V"
+  },
+  {
+   "x": 1080,
+   "y": 765,
+   "text": "+24V"
+  },
+  {
+   "x": 1230,
+   "y": 415,
+   "text": "+24V"
+  },
+  {
+   "x": 1300,
+   "y": 515,
+   "text": "GND"
+  },
+  {
+   "x": 727,
+   "y": 623,
+   "text": "14"
+  },
+  {
+   "x": 720,
+   "y": 645,
+   "text": "12 / 11 =1FB1.M1/2.8"
+  },
+  {
+   "x": 727,
+   "y": 666,
+   "text": "24"
+  },
+  {
+   "x": 720,
+   "y": 684,
+   "text": "22 / 21 =1FB1.M1/2.8"
+  },
+  {
+   "x": 727,
+   "y": 703,
+   "text": "34"
+  },
+  {
+   "x": 720,
+   "y": 724,
+   "text": "32 / 31 =1FB1.M1/2.5"
+  },
+  {
+   "x": 727,
+   "y": 745,
+   "text": "44"
+  },
+  {
+   "x": 720,
+   "y": 766,
+   "text": "42 / 41"
+  },
+  {
+   "x": 1510,
+   "y": 165,
+   "text": "1 Werkzeugwender strobe / tool turret strobe"
+  },
+  {
+   "x": 1510,
+   "y": 205,
+   "text": "2 Werkzeugwender Position 1 / tool turret position 1"
+  },
+  {
+   "x": 1510,
+   "y": 244,
+   "text": "3 Vorsteuerung B2 / control B2"
+  },
+  {
+   "x": 1510,
+   "y": 285,
+   "text": "4 Positionsüberwachung Z-Achse / position control Z-axis"
+  },
+  {
+   "x": 1510,
+   "y": 324,
+   "text": "5 WZW - Reinigung / cleaning tool turret"
+  },
+  {
+   "x": 1510,
+   "y": 364,
+   "text": "6 Momentenbegrenzung Relais"
+  }
+ ],
+ "uncertain": [
+  "right X530 channel numbers read as X0:8/X0:9, X1:6, X02404:6, A50 E0.3 (6/8/9 glyphs ambiguous; chosen by the channel pattern)",
+  "X502 output module internals (amplifier from +24V to X0:14, LED from X1:23 to GND/X0:16) simplified to a box",
+  "K1 contact mirror (11-12/14 =1FB1.M1/2.8, 21-22/24 =1FB1.M1/2.8, 31-32/34 =1FB1.M1/2.5, 41-42/44) kept as texts",
+  "revision 1 date read 30.10.89 (unclear); legend 6 has no English text",
+  "Y1 plug contacts 1/2 drawn as pin elements -Y1:1/-Y1:2"
+ ]
+}

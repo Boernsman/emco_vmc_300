@@ -1,0 +1,649 @@
+{
+ "pdf_page": 36,
+ "sheet": {
+  "plant": "=1FA0.C0",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "NETZEINSPEISUNG",
+  "title_en": "power supply",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "01.02.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": [
+   "1 Sich. F2/F3/F4 v.6.3A auf 4A 18.12.89 Nelwek",
+   "2 Erdung MP-Leiter Trafo 1,5k 22.02.90 Nelwek"
+  ]
+ },
+ "frame": {
+  "x1": 66,
+  "x8": 1418,
+  "ytop": 62,
+  "ybottom": 1034
+ },
+ "elements": [
+  {
+   "id": "x1_1",
+   "type": "terminal",
+   "x": 431,
+   "y": 130,
+   "label": "+1FL1-X1:1",
+   "comment": ""
+  },
+  {
+   "id": "x1_2",
+   "type": "terminal",
+   "x": 450,
+   "y": 130,
+   "label": "+1FL1-X1:2",
+   "comment": ""
+  },
+  {
+   "id": "x1_3",
+   "type": "terminal",
+   "x": 470,
+   "y": 130,
+   "label": "+1FL1-X1:3",
+   "comment": ""
+  },
+  {
+   "id": "x1_4",
+   "type": "terminal",
+   "x": 509,
+   "y": 130,
+   "label": "+1FL1-X1:4",
+   "comment": ""
+  },
+  {
+   "id": "q0",
+   "type": "cb3",
+   "x": 450,
+   "y": 200,
+   "label": "-Q0",
+   "comment": "main switch"
+  },
+  {
+   "id": "f1",
+   "type": "cb3",
+   "x": 450,
+   "y": 292,
+   "label": "-F1",
+   "comment": "S273 K25A"
+  },
+  {
+   "id": "pe1",
+   "type": "terminal",
+   "x": 509,
+   "y": 198,
+   "label": "+1FL1-PE:1",
+   "comment": ""
+  },
+  {
+   "id": "pe2",
+   "type": "terminal",
+   "x": 509,
+   "y": 256,
+   "label": "+1FL1-PE:2",
+   "comment": ""
+  },
+  {
+   "id": "rpe1",
+   "type": "ref",
+   "x": 662,
+   "y": 198,
+   "label": "PE1/=1FA0.E0/1.2"
+  },
+  {
+   "id": "x2_30",
+   "type": "terminal",
+   "x": 431,
+   "y": 373,
+   "label": "+1FL1-X2:30",
+   "comment": ""
+  },
+  {
+   "id": "x2_40",
+   "type": "terminal",
+   "x": 450,
+   "y": 393,
+   "label": "+1FL1-X2:40",
+   "comment": ""
+  },
+  {
+   "id": "x2_50",
+   "type": "terminal",
+   "x": 470,
+   "y": 413,
+   "label": "+1FL1-X2:50",
+   "comment": ""
+  },
+  {
+   "id": "f2",
+   "type": "fuse",
+   "x": 742,
+   "y": 471,
+   "label": "-F2",
+   "comment": "4.0A"
+  },
+  {
+   "id": "f3",
+   "type": "fuse",
+   "x": 780,
+   "y": 471,
+   "label": "-F3",
+   "comment": "4.0A"
+  },
+  {
+   "id": "f4",
+   "type": "fuse",
+   "x": 819,
+   "y": 471,
+   "label": "-F4",
+   "comment": "4.0A"
+  },
+  {
+   "id": "wr",
+   "type": "choke",
+   "x": 742,
+   "y": 560,
+   "label": "",
+   "comment": "R"
+  },
+  {
+   "id": "ws",
+   "type": "choke",
+   "x": 780,
+   "y": 560,
+   "label": "",
+   "comment": "S"
+  },
+  {
+   "id": "wt",
+   "type": "choke",
+   "x": 819,
+   "y": 560,
+   "label": "",
+   "comment": "T"
+  },
+  {
+   "id": "sh",
+   "type": "box",
+   "x": 645,
+   "y": 594,
+   "w": 270,
+   "h": 6,
+   "label": "",
+   "comment": "",
+   "text": "",
+   "pins": [
+    {
+     "name": "PE",
+     "side": "n",
+     "x": 858,
+     "y": 594
+    }
+   ]
+  },
+  {
+   "id": "w115",
+   "type": "choke",
+   "x": 645,
+   "y": 630,
+   "label": "",
+   "comment": "115V"
+  },
+  {
+   "id": "wa",
+   "type": "choke",
+   "x": 723,
+   "y": 630,
+   "label": "",
+   "comment": "380V"
+  },
+  {
+   "id": "wb",
+   "type": "choke",
+   "x": 762,
+   "y": 630,
+   "label": "",
+   "comment": "380V"
+  },
+  {
+   "id": "wc",
+   "type": "choke",
+   "x": 800,
+   "y": 630,
+   "label": "",
+   "comment": "380V"
+  },
+  {
+   "id": "w18a",
+   "type": "choke",
+   "x": 838,
+   "y": 630,
+   "label": "",
+   "comment": "18V"
+  },
+  {
+   "id": "w18b",
+   "type": "choke",
+   "x": 877,
+   "y": 630,
+   "label": "",
+   "comment": "18V"
+  },
+  {
+   "id": "w18c",
+   "type": "choke",
+   "x": 915,
+   "y": 630,
+   "label": "",
+   "comment": "18V"
+  },
+  {
+   "id": "r115",
+   "type": "ref",
+   "x": 645,
+   "y": 668,
+   "rot": 90,
+   "label": "115V"
+  },
+  {
+   "id": "g1",
+   "type": "gnd",
+   "x": 560,
+   "y": 700,
+   "label": ""
+  },
+  {
+   "id": "fe1",
+   "type": "fuse",
+   "x": 723,
+   "y": 725,
+   "label": "=1FA0.E1-F1",
+   "comment": "2,5A"
+  },
+  {
+   "id": "fe2",
+   "type": "fuse",
+   "x": 762,
+   "y": 762,
+   "label": "=1FA0.E2-F1",
+   "comment": "2,5A"
+  },
+  {
+   "id": "fe3",
+   "type": "fuse",
+   "x": 800,
+   "y": 800,
+   "label": "=1FA0.E3-F1",
+   "comment": "2,5A"
+  },
+  {
+   "id": "r1l1",
+   "type": "ref",
+   "x": 431,
+   "y": 835,
+   "rot": 90,
+   "label": "1L1...3/=1FA1.C1/1.2"
+  },
+  {
+   "id": "r1l2",
+   "type": "ref",
+   "x": 450,
+   "y": 835,
+   "rot": 90,
+   "label": "1L1...3/=1FA1.C1/1.2"
+  },
+  {
+   "id": "r1l3",
+   "type": "ref",
+   "x": 470,
+   "y": 835,
+   "rot": 90,
+   "label": "1L1...3/=1FA1.C1/1.2"
+  },
+  {
+   "id": "rpe2",
+   "type": "ref",
+   "x": 512,
+   "y": 835,
+   "rot": 90,
+   "label": "PE2/=1FA0.E0/1.2"
+  },
+  {
+   "id": "rn",
+   "type": "ref",
+   "x": 686,
+   "y": 835,
+   "rot": 90,
+   "label": "N/=1FA0.E0/1.2"
+  },
+  {
+   "id": "r2l10",
+   "type": "ref",
+   "x": 721,
+   "y": 835,
+   "rot": 90,
+   "label": "2L10/=1FA0.E0/1.2"
+  },
+  {
+   "id": "r2l11",
+   "type": "ref",
+   "x": 745,
+   "y": 835,
+   "rot": 90,
+   "label": "2L11/=1FH1.E1/1.2"
+  },
+  {
+   "id": "r2l2",
+   "type": "ref",
+   "x": 762,
+   "y": 835,
+   "rot": 90,
+   "label": "2L2/=1FA0.E0/1.2"
+  },
+  {
+   "id": "r2l3",
+   "type": "ref",
+   "x": 799,
+   "y": 835,
+   "rot": 90,
+   "label": "2L3/=1FA0.E0/1.2"
+  },
+  {
+   "id": "r181",
+   "type": "ref",
+   "x": 1045,
+   "y": 684,
+   "label": "18/1 18V/=1FA0.M1/1.2"
+  },
+  {
+   "id": "r182",
+   "type": "ref",
+   "x": 1045,
+   "y": 703,
+   "label": "18/2 18V/=1FA0.M1/1.2"
+  },
+  {
+   "id": "r183",
+   "type": "ref",
+   "x": 1045,
+   "y": 722,
+   "label": "18/3 18V/=1FA0.M1/1.2"
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "x1_1:2",
+    "q0:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x1_2:2",
+    "q0:3"
+   ]
+  },
+  {
+   "nodes": [
+    "x1_3:2",
+    "q0:5"
+   ]
+  },
+  {
+   "nodes": [
+    "q0:2",
+    "f1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "q0:4",
+    "f1:3"
+   ]
+  },
+  {
+   "nodes": [
+    "q0:6",
+    "f1:5"
+   ]
+  },
+  {
+   "nodes": [
+    "f1:2",
+    "x2_30:1"
+   ]
+  },
+  {
+   "nodes": [
+    "f1:4",
+    "x2_40:1"
+   ]
+  },
+  {
+   "nodes": [
+    "f1:6",
+    "x2_50:1"
+   ]
+  },
+  {
+   "nodes": [
+    "f2:1",
+    "x2_30:2",
+    "r1l1:1"
+   ],
+   "name": "1L1"
+  },
+  {
+   "nodes": [
+    "f3:1",
+    "x2_40:2",
+    "r1l2:1"
+   ],
+   "name": "1L2"
+  },
+  {
+   "nodes": [
+    "f4:1",
+    "x2_50:2",
+    "r1l3:1"
+   ],
+   "name": "1L3"
+  },
+  {
+   "nodes": [
+    "x1_4:2",
+    "pe1:1",
+    "rpe1:1"
+   ],
+   "name": "PE"
+  },
+  {
+   "nodes": [
+    "pe1:2",
+    "pe2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "pe2:2",
+    "sh:PE",
+    "rpe2:1"
+   ],
+   "name": "PE"
+  },
+  {
+   "nodes": [
+    "f2:2",
+    "wr:1",
+    "wt:2"
+   ]
+  },
+  {
+   "nodes": [
+    "f3:2",
+    "ws:1",
+    "wr:2"
+   ]
+  },
+  {
+   "nodes": [
+    "f4:2",
+    "wt:1",
+    "ws:2"
+   ]
+  },
+  {
+   "nodes": [
+    "w115:1",
+    "wa:1",
+    "wb:1",
+    "wc:1",
+    "g1:GND",
+    "rn:1"
+   ],
+   "name": "MP"
+  },
+  {
+   "nodes": [
+    "w115:2",
+    "r115:1"
+   ]
+  },
+  {
+   "nodes": [
+    "wa:2",
+    "fe1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "wb:2",
+    "fe2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "wc:2",
+    "fe3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "fe1:2",
+    "r2l10:1",
+    "r2l11:1"
+   ]
+  },
+  {
+   "nodes": [
+    "fe2:2",
+    "r2l2:1"
+   ],
+   "name": "2L2"
+  },
+  {
+   "nodes": [
+    "fe3:2",
+    "r2l3:1"
+   ],
+   "name": "2L3"
+  },
+  {
+   "nodes": [
+    "w18a:1",
+    "w18b:1",
+    "w18c:1"
+   ]
+  },
+  {
+   "nodes": [
+    "w18c:2",
+    "r181:1"
+   ]
+  },
+  {
+   "nodes": [
+    "w18b:2",
+    "r182:1"
+   ]
+  },
+  {
+   "nodes": [
+    "w18a:2",
+    "r183:1"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 438,
+   "y": 84,
+   "text": "3x380V"
+  },
+  {
+   "x": 402,
+   "y": 99,
+   "text": "3/PE ~ 50/60Hz"
+  },
+  {
+   "x": 627,
+   "y": 183,
+   "text": "PE"
+  },
+  {
+   "x": 683,
+   "y": 510,
+   "text": "-T1"
+  },
+  {
+   "x": 620,
+   "y": 540,
+   "text": "3X380V +/-5%"
+  },
+  {
+   "x": 632,
+   "y": 557,
+   "text": "1,5KVA/2,28A"
+  },
+  {
+   "x": 588,
+   "y": 620,
+   "text": "3X380V 1,52A"
+  },
+  {
+   "x": 597,
+   "y": 652,
+   "text": "1X115V"
+  },
+  {
+   "x": 686,
+   "y": 653,
+   "text": "MP"
+  },
+  {
+   "x": 922,
+   "y": 620,
+   "text": "3X18V 16,1A"
+  },
+  {
+   "x": 1060,
+   "y": 1010,
+   "text": "<100>"
+  }
+ ],
+ "uncertain": [
+  "-X2 terminal numbers next to the three phase lines read as 30/40/50 (could be 38/48/58); blurred",
+  "-T1 primary rating printed '1,5KVA/L,28A' - read as 2,28A (sheet =1FA0.B1/1 says 2.28A)",
+  "-T1 drawn as individual windings: primary R/S/T in delta (each winding = choke element), secondary 115V, 3x'380V' (star point MP) and 3x18V (own star point); shield between primary and secondary (double line) modelled as thin box with PE pin",
+  "MP star point is connected to ground symbol and to ref N/=1FA0.E0/1.2; 18V star point has no further connection",
+  "115V winding lower end is open on this sheet (label 115V only), modelled as ref '115V'",
+  "branch tap to 2L11/=1FH1.E1/1.2 leaves below fuse =1FA0.E1-F1 (diagonal line)",
+  "ref labels 2L10 read as 2L1Ø (0 vs 8 ambiguous in font)",
+  "Column 8 legend empty"
+ ]
+}

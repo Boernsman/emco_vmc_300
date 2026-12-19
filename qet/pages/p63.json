@@ -1,0 +1,446 @@
+{
+ "pdf_page": 63,
+ "sheet": {
+  "plant": "=1FH1.E1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "SCHMIERMITTELPUMPE",
+  "title_en": "lubrication pump",
+  "kind": "Stromlaufplan / circuit diagram",
+  "date": "18.02.89",
+  "drawn_by": "Nelwek",
+  "drawing_no": "VMC300/810M/ST/D",
+  "revisions": []
+ },
+ "frame": {
+  "x1": 55,
+  "x8": 1412,
+  "ytop": 57,
+  "ybottom": 1028
+ },
+ "elements": [
+  {
+   "id": "rl1",
+   "type": "ref",
+   "x": 288,
+   "y": 150,
+   "rot": 180,
+   "label": "2L11/=1FA0.C0/1.4"
+  },
+  {
+   "id": "rl3",
+   "type": "ref",
+   "x": 288,
+   "y": 170,
+   "rot": 180,
+   "label": "2L3/=1FA1.C1/1.7"
+  },
+  {
+   "id": "rn",
+   "type": "ref",
+   "x": 288,
+   "y": 188,
+   "rot": 180,
+   "label": "N/=1FA1.C1/1.7"
+  },
+  {
+   "id": "rpe",
+   "type": "ref",
+   "x": 288,
+   "y": 208,
+   "rot": 180,
+   "label": "PE2/=1FG0.D1/1.7"
+  },
+  {
+   "id": "rl3r",
+   "type": "ref",
+   "x": 1180,
+   "y": 170,
+   "label": "2L3/=1FN1.E3/1.2"
+  },
+  {
+   "id": "rper",
+   "type": "ref",
+   "x": 1180,
+   "y": 208,
+   "label": "PE2/=1FN1.E3/1.2"
+  },
+  {
+   "id": "rnr",
+   "type": "ref",
+   "x": 1095,
+   "y": 753,
+   "label": "N/=1FN1.E3/1.2"
+  },
+  {
+   "id": "t16",
+   "type": "terminal",
+   "x": 538,
+   "y": 188,
+   "label": "+1FL1-X2:16"
+  },
+  {
+   "id": "t3",
+   "type": "terminal",
+   "x": 948,
+   "y": 170,
+   "label": "+1FL1-X2:3"
+  },
+  {
+   "id": "t17",
+   "type": "terminal",
+   "x": 948,
+   "y": 753,
+   "label": "+1FL1-X2:17"
+  },
+  {
+   "id": "t18",
+   "type": "terminal",
+   "x": 1025,
+   "y": 753,
+   "label": "+1FL1-X2:18"
+  },
+  {
+   "id": "q1",
+   "type": "mpcb3",
+   "x": 405,
+   "y": 428,
+   "label": "-Q1",
+   "comment": "0.63-1A"
+  },
+  {
+   "id": "k1c",
+   "type": "co",
+   "x": 432,
+   "y": 600,
+   "label": "-K1",
+   "comment": "12/14/11 =1FH1.M1/1.2"
+  },
+  {
+   "id": "xu",
+   "type": "terminal",
+   "x": 430,
+   "y": 753,
+   "label": "+1FU1-X100:U"
+  },
+  {
+   "id": "xv",
+   "type": "terminal",
+   "x": 466,
+   "y": 753,
+   "label": "+1FU1-X100:V"
+  },
+  {
+   "id": "xpe",
+   "type": "terminal",
+   "x": 505,
+   "y": 753,
+   "label": "+1FU1-X100:PE"
+  },
+  {
+   "id": "m1",
+   "type": "motor1",
+   "x": 443,
+   "y": 828,
+   "label": "+1FU1-M1",
+   "comment": "220V 0.65A\n150W"
+  },
+  {
+   "id": "pem",
+   "type": "pe",
+   "x": 488,
+   "y": 812,
+   "label": ""
+  },
+  {
+   "id": "hgn",
+   "type": "lamp",
+   "x": 542,
+   "y": 831,
+   "rot": 270,
+   "label": "",
+   "comment": "gn"
+  },
+  {
+   "id": "x1",
+   "type": "terminal",
+   "x": 948,
+   "y": 315,
+   "label": "+1FU1-X100:1"
+  },
+  {
+   "id": "b1",
+   "type": "fs_no",
+   "x": 948,
+   "y": 365,
+   "label": "+1FU1-M1",
+   "comment": "3/4"
+  },
+  {
+   "id": "hrt",
+   "type": "lamp",
+   "x": 1006,
+   "y": 365,
+   "label": "",
+   "comment": "rt"
+  },
+  {
+   "id": "x2",
+   "type": "terminal",
+   "x": 948,
+   "y": 432,
+   "label": "+1FU1-X100:2"
+  },
+  {
+   "id": "x3",
+   "type": "terminal",
+   "x": 1025,
+   "y": 432,
+   "label": "+1FU1-X100:3"
+  },
+  {
+   "id": "k1",
+   "type": "coil",
+   "x": 948,
+   "y": 705,
+   "label": "=1FH1.M1-K1",
+   "comment": ""
+  }
+ ],
+ "outlines": [
+  {
+   "x": 390,
+   "y": 753,
+   "w": 193,
+   "h": 117,
+   "label": "+1FU1-M1",
+   "dashed": true
+  },
+  {
+   "x": 888,
+   "y": 315,
+   "w": 157,
+   "h": 117,
+   "label": "+1FU1-M1",
+   "dashed": true
+  }
+ ],
+ "nets": [
+  {
+   "nodes": [
+    "rl1:1",
+    "q1:1"
+   ],
+   "name": "2L1"
+  },
+  {
+   "nodes": [
+    "q1:2",
+    "q1:4"
+   ]
+  },
+  {
+   "nodes": [
+    "q1:3",
+    "q1:5"
+   ]
+  },
+  {
+   "nodes": [
+    "q1:6",
+    "k1c:NO"
+   ]
+  },
+  {
+   "nodes": [
+    "k1c:C",
+    "xu:1"
+   ]
+  },
+  {
+   "nodes": [
+    "rl3:1",
+    "t3:1",
+    "rl3r:1"
+   ],
+   "name": "2L3"
+  },
+  {
+   "nodes": [
+    "rn:1",
+    "t16:1",
+    "t17:2",
+    "t18:2",
+    "rnr:1"
+   ],
+   "name": "N"
+  },
+  {
+   "nodes": [
+    "t16:2",
+    "xv:1"
+   ]
+  },
+  {
+   "nodes": [
+    "rpe:1",
+    "xpe:1",
+    "rper:1"
+   ],
+   "name": "PE"
+  },
+  {
+   "nodes": [
+    "xu:2",
+    "hgn:1",
+    "m1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "xv:2",
+    "hgn:2",
+    "m1:2"
+   ]
+  },
+  {
+   "nodes": [
+    "xpe:2",
+    "pem:PE"
+   ]
+  },
+  {
+   "nodes": [
+    "t3:2",
+    "x1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x1:2",
+    "b1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "b1:2",
+    "hrt:1",
+    "x2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "hrt:2",
+    "x3:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x2:2",
+    "k1:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "k1:A2",
+    "t17:1"
+   ]
+  },
+  {
+   "nodes": [
+    "x3:2",
+    "t18:1"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 326,
+   "y": 135,
+   "text": "2L1"
+  },
+  {
+   "x": 326,
+   "y": 155,
+   "text": "2L3"
+  },
+  {
+   "x": 332,
+   "y": 173,
+   "text": "N"
+  },
+  {
+   "x": 330,
+   "y": 193,
+   "text": "PE"
+  },
+  {
+   "x": 1122,
+   "y": 155,
+   "text": "2L3"
+  },
+  {
+   "x": 1124,
+   "y": 193,
+   "text": "PE"
+  },
+  {
+   "x": 482,
+   "y": 378,
+   "text": "Q1 aux 13/14, 21/22"
+  },
+  {
+   "x": 476,
+   "y": 440,
+   "text": "=1FH1.M1/1.2"
+  },
+  {
+   "x": 922,
+   "y": 766,
+   "text": "K1: 14/12/11 =1FH1.M1/1.4"
+  },
+  {
+   "x": 922,
+   "y": 828,
+   "text": "24/22/21"
+  },
+  {
+   "x": 922,
+   "y": 860,
+   "text": "34/32/31"
+  },
+  {
+   "x": 440,
+   "y": 905,
+   "text": "<1>"
+  },
+  {
+   "x": 1098,
+   "y": 360,
+   "text": "<2>"
+  },
+  {
+   "x": 1050,
+   "y": 1000,
+   "text": "<100>"
+  },
+  {
+   "x": 1458,
+   "y": 120,
+   "text": "1 Motor Schmiermittelpumpe / motor lubricant pump"
+  },
+  {
+   "x": 1458,
+   "y": 158,
+   "text": "2 Schwimmerschalter Schmiermittelpumpe / floating switch lubrication pump"
+  }
+ ],
+ "uncertain": [
+  "terminal on N line top-left read as +1FL1-X2:16 (could be 18)",
+  "left ref '2L11/=1FA0.C0/1.4' feeds line labelled 2L1",
+  "Q1 series wiring read as bridges 2-4 (bottom) and 3-5 (top); aux contacts 13/14, 21/22 drawn but not wired",
+  "vertical text '=1FH1.M1/1.2' next to Q1 pole 6 - meaning unclear",
+  "float switch +1FU1-M1 contact 3/4 shown open (NO?); red lamp rt between switch output and X100:3"
+ ]
+}

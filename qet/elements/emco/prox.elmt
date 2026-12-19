@@ -1,0 +1,17 @@
+<definition version="0.100.0" type="element" link_type="simple" width="90" height="40" hotspot_x="20" hotspot_y="20">
+<uuid uuid="{555c8967-a203-ef86-40e3-fb15f5be59fe}"/>
+<names><name lang="en">Proximity sensor</name><name lang="de">Näherungsschalter</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="-10" y="-10" width="20" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<polygon x1="0" y1="-7" x2="7" y2="0" x3="0" y3="7" x4="-7" y4="0" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="10" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="14" y="-18" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{f7a17822-5e25-7b67-f07b-2ef21ae7305d}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="14" y="4" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{1e3e271f-57ee-3b96-3195-f911d4319727}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{9820a7a8-f74b-261d-e860-9093dd28d10a}" name="+" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{23abaf96-13ff-36f0-620b-e9372befb75b}" name="-" x="0" y="20" orientation="s" type="Generic"/>
+<terminal uuid="{7697cd85-71d3-91d6-523d-0c1308d164ce}" name="OUT" x="20" y="0" orientation="e" type="Generic"/>
+</description>
+</definition>

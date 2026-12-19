@@ -1,0 +1,33 @@
+# EMCO VMC 300 – central lubrication (=1FH1): pump A2.2, float switch E3.3, pressure switch E3.4
+# Interval lube: pump runs LUBE_ON s every LUBE_PERIOD s while the machine is on.  [TBD-M: EMCO values]
+
+loadrt siggen  names=sg.lube
+loadrt edge    names=edge.lube
+loadrt oneshot names=os.lube
+loadrt and2    names=and.lube
+loadrt or2     names=or.lube
+loadrt message names=msg.lubelevel messages="Lube oil level low (E3.3)"
+addf sg.lube.update  servo-thread
+addf edge.lube       servo-thread
+addf os.lube         servo-thread
+addf and.lube        servo-thread
+addf or.lube         servo-thread
+addf msg.lubelevel   servo-thread
+
+# 1/900 Hz -> one pulse every 15 min
+setp sg.lube.frequency 0.001111
+setp sg.lube.amplitude 1
+setp edge.lube.both 0
+setp os.lube.width 10
+setp os.lube.retriggerable 0
+
+net lube-clock  <= sg.lube.clock     => edge.lube.in
+net lube-tick   <= edge.lube.out     => or.lube.in0
+net lube-manual                      => or.lube.in1   # screen button, sourced in postgui.hal
+net lube-trigger <= or.lube.out      => os.lube.in
+net lube-pulse  <= os.lube.out       => and.lube.in0
+net machine-is-enabled               => and.lube.in1
+net lube-pump   <= and.lube.out      => [HMOT](CARD0).7i77.0.0.output-02   # A2.2 Leistung Schmiermittelpumpe
+
+net lube-level-low <= [HMOT](CARD0).7i77.0.0.input-27-not => msg.lubelevel.trigger   # E3.3 Schwimmerschalter [POL]
+net lube-pressure  <= [HMOT](CARD0).7i77.0.0.input-28                                 # E3.4 Druckschalter Zentralschmierung

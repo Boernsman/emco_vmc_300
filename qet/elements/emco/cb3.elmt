@@ -1,0 +1,33 @@
+<definition version="0.100.0" type="element" link_type="master" width="110" height="40" hotspot_x="40" hotspot_y="20">
+<uuid uuid="{17b9a01b-9695-5796-47c2-650aa0d43230}"/>
+<names><name lang="en">Circuit breaker / main switch 3-pole</name><name lang="de">Leistungsschalter/Hauptschalter 3-polig</name></names>
+<kindInformations><kindInformation name="type">protection</kindInformation></kindInformations>
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<line x1="-20" y1="-20" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-20" y1="10" x2="-20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-20" y1="10" x2="-28" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-23" y1="-13" x2="-17" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-23" y1="-7" x2="-17" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="0" y1="10" x2="-8" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-3" y1="-13" x2="3" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-3" y1="-7" x2="3" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="-20" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="10" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="20" y1="10" x2="12" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="17" y1="-13" x2="23" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="17" y1="-7" x2="23" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-24" y1="0" x2="16" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-24" y1="0" x2="-34" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="true"/>
+<line x1="-34" y1="-5" x2="-34" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<dynamic_text x="26" y="-14" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{db06658b-edee-5f7a-96ba-d988d87b3d5e}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="26" y="-5" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{367eb4d2-6ff9-27b4-8d94-66cff174b89b}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{f5444e2c-3d91-e0cd-9c76-ae88f321f7c5}" name="1" x="-20" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{a2324086-e22e-55f6-79b5-1ee50a1284d7}" name="3" x="0" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{1f00b8d7-f55c-f840-300e-ee3e14eb3e47}" name="5" x="20" y="-20" orientation="n" type="Generic"/>
+<terminal uuid="{a886ad49-32e2-0c27-3a06-d217e824ba05}" name="2" x="-20" y="20" orientation="s" type="Generic"/>
+<terminal uuid="{14b7bd6d-e9a3-fdf1-731a-659b93afaace}" name="4" x="0" y="20" orientation="s" type="Generic"/>
+<terminal uuid="{e583c81d-9209-a258-c4d4-21ea2319129e}" name="6" x="20" y="20" orientation="s" type="Generic"/>
+</description>
+</definition>

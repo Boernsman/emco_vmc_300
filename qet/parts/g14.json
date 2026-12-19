@@ -1,0 +1,175 @@
+{
+ "pdf_page": 14,
+ "list_page": "5",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.2",
+   "part_no": "ZEL420010",
+   "description": "DRUCKTASTER 45218/0",
+   "order_no": "GHV 8710200R5",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.2",
+   "part_no": "ZEE710701",
+   "description": "KUPPLUNG 45294/0",
+   "order_no": "GHV 8706602P2",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.2",
+   "part_no": "ZES790010",
+   "description": "ABDECKSCHEIBE GRÜN 59394/0",
+   "order_no": "GHV 8707205P15",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.2",
+   "part_no": "ZES094701",
+   "description": "KONTAKTELEMENT 45295/0",
+   "order_no": "GHV 8706606P3",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S21",
+   "path": "8.5",
+   "part_no": "ZEL210105",
+   "description": "OVERRIDESCHALTER",
+   "order_no": "",
+   "manufacturer": "EBE",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S21",
+   "path": "8.5",
+   "part_no": "ZED250106",
+   "description": "DREHKNOPF W29 1006 (HÖHE 21MM)",
+   "order_no": "",
+   "manufacturer": "HIRSCHMANN",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S21",
+   "path": "8.5",
+   "part_no": "ZED250100",
+   "description": "DECKEL GRAU C290",
+   "order_no": "",
+   "manufacturer": "PFISTER",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S201",
+   "path": "7.2",
+   "part_no": "ZEE010002",
+   "description": "TASTKNOPF WEISS 628-0248 OHNE AUFDRUCK",
+   "order_no": "628-0248",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S201",
+   "path": "7.2",
+   "part_no": "ZEE010001",
+   "description": "EINGABETASTE",
+   "order_no": "M84E-0600",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S201",
+   "path": "7.2",
+   "part_no": "ZEE010003",
+   "description": "TASTKNOPFKAPPE",
+   "order_no": "628-0253",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S202",
+   "path": "7.2",
+   "part_no": "ZEE010002",
+   "description": "TASTKNOPF WEISS 628-0248 OHNE AUFDRUCK",
+   "order_no": "628-0248",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S202",
+   "path": "7.2",
+   "part_no": "ZEE010001",
+   "description": "EINGABETASTE",
+   "order_no": "M84E-0600",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S202",
+   "path": "7.2",
+   "part_no": "ZEE010003",
+   "description": "TASTKNOPFKAPPE",
+   "order_no": "628-0253",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S203",
+   "path": "7.3",
+   "part_no": "ZEE010002",
+   "description": "TASTKNOPF WEISS 628-0248 OHNE AUFDRUCK",
+   "order_no": "628-0248",
+   "manufacturer": "CHERRY",
+   "function": ""
+  },
+  {
+   "plant": "=1FA0.M1",
+   "location": "+1FP1",
+   "bmk": "-S203",
+   "path": "7.3",
+   "part_no": "ZEE010001",
+   "description": "EINGABETASTE",
+   "order_no": "M84E-0600",
+   "manufacturer": "CHERRY",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "ZES094701 / ZES790010: S vs 5 in part number ambiguous; 'C290' C vs G uncertain"
+ ]
+}

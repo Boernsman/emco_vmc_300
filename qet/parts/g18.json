@@ -1,0 +1,156 @@
+{
+ "pdf_page": 18,
+ "list_page": "9",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FB1.G1",
+   "location": "+1FU1",
+   "bmk": "-B1",
+   "path": "1.3",
+   "part_no": "ZME290330",
+   "description": "Ersatzteil TACHOGENERATOR f. AC-HAUPTMOTOR",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "eingebaut in Hauptantriebsmotor^(=1DB1.U1-M1)"
+  },
+  {
+   "plant": "=1FB1.G1",
+   "location": "+1FU1",
+   "bmk": "-B2",
+   "path": "1.4",
+   "part_no": "ZEG150015",
+   "description": "DREHGEBER ROD 420E/1024 IMP. 1m KABEL, 12 POL. STECKER",
+   "order_no": "",
+   "manufacturer": "HEIDENHAIN",
+   "function": ""
+  },
+  {
+   "plant": "=1FB1.G1",
+   "location": "+1FU1",
+   "bmk": "-B3",
+   "path": "1.5",
+   "part_no": "",
+   "description": "eingebaut in Hauptantriebsmotor^(=1DB1.U1-M1)",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FB1.G1",
+   "location": "+1FU1",
+   "bmk": "-F1",
+   "path": "1.3",
+   "part_no": "",
+   "description": "eingebaut in^Hauptantriebsmotor^(=1DB1.G1-M1)",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FB1.G1",
+   "location": "+1FU1",
+   "bmk": "-M1",
+   "path": "1.2",
+   "part_no": "ZM0900435",
+   "description": "AC-HAUPTMOTOR VDOK FF 100 S43 Bauform B3, Schutzart  IP54 Leistg. S1 - 5.5kW bei 1500 - 8000 U/min",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FB1.M1",
+   "location": "+1FL1",
+   "bmk": "-V1",
+   "path": "2.3",
+   "part_no": "ZED120913",
+   "description": "DIODE 1N4007",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FB1.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM510435",
+   "description": "3 BUH 2-60/60-34-001-00 HAUPTSPINDELEINHEIT Nennstrom 60A Kalttechnik",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC1.G1",
+   "location": "+1FU1",
+   "bmk": "-B1",
+   "path": "1.3",
+   "part_no": "ZME290336",
+   "description": "Ersatzteil TACHOGENERATOR f. ACHSANTRIEBSMOTOR",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "eingebaut in Achstantriebsmotor^(=1DC1.G1-M1)"
+  },
+  {
+   "plant": "=1FC1.G1",
+   "location": "+1FU1",
+   "bmk": "-B2",
+   "path": "1.5",
+   "part_no": "ZME290335",
+   "description": "Ersatzteil DREHGEBER f. ACHSANTRIEBSMOTOR",
+   "order_no": "",
+   "manufacturer": "",
+   "function": "eingebaut in Achstantriebsmotor^(=1DC1.G1-M1)"
+  },
+  {
+   "plant": "=1FC1.G1",
+   "location": "+1FU1",
+   "bmk": "-M1",
+   "path": "1.2",
+   "part_no": "ZM0910346",
+   "description": "AC-VORSCHUBMOTOR DSF 45M",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC1.M1",
+   "location": "+1FU1",
+   "bmk": "-S1",
+   "path": "1.7",
+   "part_no": "ZEL450070",
+   "description": "GRENZTASTER SL1-A MIT ROLLENSTÖSSEL 1XEPU/IP67",
+   "order_no": "",
+   "manufacturer": "HONEYWELL",
+   "function": ""
+  },
+  {
+   "plant": "=1FC1.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM510103",
+   "description": "3BUS 21-7.5/15-30-001 SERVOEINHEIT Nennstrom 7.5 A",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  },
+  {
+   "plant": "=1FC1.U1",
+   "location": "+1FL1",
+   "bmk": "-A1",
+   "path": "1.2",
+   "part_no": "ZEM550211",
+   "description": "BEDAS FÜR BUS 21-7.5/15-30-001 DS45M?",
+   "order_no": "",
+   "manufacturer": "BAUMÜLLER",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "Rows whose only text is an 'eingebaut/angebaut in^...' line (printed on the Funktionstext line) keep it in description so the row has one; where a real description exists it goes to function.",
+  "-B1 and -B3 (=1FB1.G1) reference =1DB1.U1-M1 while -F1 references =1DB1.G1-M1; copied as printed.",
+  "=1FC1.U1 -A1 ZEM550211: second line damaged ('[ ~45M'), read as DS45M by analogy with page 19 (marked '?').",
+  "'Achstantriebsmotor' spelled as printed (sic)."
+ ]
+}

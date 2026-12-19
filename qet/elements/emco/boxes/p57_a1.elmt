@@ -1,0 +1,76 @@
+<definition version="0.100.0" type="element" link_type="simple" width="550" height="190" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{def16f81-6f45-abbb-cfc9-91c83e055b5f}"/>
+<names><name lang="en">Device p57_a1</name><name lang="de">Gerät p57_a1</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="530" height="170" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="70" y1="-10" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="71" y="7" text="X9:1.1 M" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="90" y1="-10" x2="90" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="91" y="7" text="X9:2.1 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="110" y1="-10" x2="110" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="111" y="7" text="X9:3.1 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="131" y="7" text="X9:4.1 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="150" y1="-10" x2="150" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="151" y="7" text="X9:5.1 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="170" y1="-10" x2="170" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="171" y="7" text="X9:6.1 +10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="190" y1="-10" x2="190" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="191" y="7" text="X9:7.1 -10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="210" y1="-10" x2="210" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="211" y="7" text="X9:8.1 IF" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="-10" x2="220" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="221" y="7" text="X9:9.1 Bb" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="240" y1="-10" x2="240" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="241" y="7" text="X9:10.1 FI" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="300" y1="-10" x2="300" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="301" y="7" text="X9:1.2 M" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="320" y1="-10" x2="320" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="321" y="7" text="X9:2.2 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="340" y1="-10" x2="340" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="341" y="7" text="X9:3.2 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="360" y1="-10" x2="360" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="361" y="7" text="X9:4.2 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="380" y1="-10" x2="380" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="381" y="7" text="X9:5.2 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="400" y1="-10" x2="400" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="401" y="7" text="X9:6.2 +10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="420" y1="-10" x2="420" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="421" y="7" text="X9:7.2 -10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="440" y1="-10" x2="440" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="441" y="7" text="X9:8.2 IF" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="460" y1="-10" x2="460" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="461" y="7" text="X9:9.2 Bb" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="470" y1="-10" x2="470" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="471" y="7" text="X9:10.2 FI" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="120" y1="170" x2="120" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="121" y="168" text="X8:9" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="190" y1="170" x2="190" y2="180" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="191" y="168" text="X8:10" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{63935066-aa62-dc71-a147-57d696a4a668}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="182" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{09e2013e-e9b2-085a-b0a9-af680bb2f273}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{14c25279-9887-e03e-f95d-0405e3c88833}" name="X9:1.1 M" x="70" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{96879e09-123d-2be1-2cc3-af0ba022959c}" name="X9:2.1 -15V" x="90" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{bfd76234-a246-81c8-0606-8284fe66e5d6}" name="X9:3.1 -15V" x="110" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{4d3a3932-da29-de66-4c4a-74ef3f19da63}" name="X9:4.1 +15V" x="130" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{b9aaa1e7-b942-0085-5d42-2e6e86e2682c}" name="X9:5.1 +15V" x="150" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{06509287-284a-98de-34b5-049a2fc4d3ad}" name="X9:6.1 +10V" x="170" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{0541a00f-d979-a937-5467-3af5f6b8c8ab}" name="X9:7.1 -10V" x="190" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{f60ff423-2864-ff18-f996-9f67c217ed96}" name="X9:8.1 IF" x="210" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{7fba98b6-9cf7-b8ba-02f1-ca2d931c5dd7}" name="X9:9.1 Bb" x="220" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{87affc70-8a9d-3d97-340e-b4d9534b75d1}" name="X9:10.1 FI" x="240" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{be8a73e7-3e11-726b-aa25-30577b3340fc}" name="X9:1.2 M" x="300" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{ff1fa3c0-d321-77ee-d0a2-c2d84ae69bab}" name="X9:2.2 -15V" x="320" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{1d231f39-b534-048c-3da8-5c28c3eb50d3}" name="X9:3.2 -15V" x="340" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{cffa4ce3-7dd5-e13f-3f4d-364c9939b25f}" name="X9:4.2 +15V" x="360" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{9e6d2dea-0ddd-25c4-614c-f83520a0a598}" name="X9:5.2 +15V" x="380" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{f2344f29-a7b2-1a96-94b4-904d536e8bf7}" name="X9:6.2 +10V" x="400" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{db268ad1-1154-f176-31cd-03cd53036e1b}" name="X9:7.2 -10V" x="420" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{552d491c-ec7a-3443-e0f5-def2bec03e3f}" name="X9:8.2 IF" x="440" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{5d853178-333a-d83f-cc42-75ac7b26b0fd}" name="X9:9.2 Bb" x="460" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{76be5e14-8c09-d2b0-dde6-3cdb7aa18570}" name="X9:10.2 FI" x="470" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{b196dcaf-6e75-95c7-8184-78f94b52f905}" name="X8:9" x="120" y="180" orientation="s" type="Generic"/>
+<terminal uuid="{0d6f22bf-e4d9-52b9-04c3-951977c54a13}" name="X8:10" x="190" y="180" orientation="s" type="Generic"/>
+</description>
+</definition>

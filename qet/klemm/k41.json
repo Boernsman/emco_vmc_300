@@ -1,0 +1,18 @@
+{
+  "pdf_page": 41,
+  "strip": "=1FV2.U1-X8",
+  "kind": "Anschlußleiste",
+  "sheet": {"plant": "=10", "location": "+1FL1", "blatt": "21", "of": "21",
+            "title_de": "KLEMMEN-PLAN Signale BUS Teilapparat TANI 125", "title_en": "terminal strip signals BUS indexing head TANI 125",
+            "date": "06.04.90", "drawn_by": "Nelwek", "drawing_no": "VMC300/810M/ST/D",
+            "revisions": ["1 Blatt neu 18.12.89 Nelwek", "2 Kl. (nach) 9/10 geändert 06.04.90 Nelwek 014232"]},
+  "rows": [
+    {"terminal": "2", "from": "+1FL1-X11:26", "xref": "=1FV2.M1/1.3", "to": "", "bridge": false, "signal": "Drehzahlsollwert -"},
+    {"terminal": "3", "from": "+1FL1-X11:27", "xref": "=1FV2.M1/1.3", "to": "", "bridge": false, "signal": "Drehzahlsollwert +"},
+    {"terminal": "5", "from": "+1FL1-X11:28", "xref": "=1FV2.M1/1.3", "to": "", "bridge": false, "signal": "RFG"},
+    {"terminal": "9", "from": "", "xref": "=1FV2.M1/1.5", "to": "=1FA0.M1-X530:X0:38", "bridge": false, "signal": "Betriebsbereit"},
+    {"terminal": "10", "from": "", "xref": "=1FV2.M1/1.5", "to": "=1FA0.M1-X530:X0:39", "bridge": false, "signal": "Betriebsbereit"}
+  ],
+  "notes": ["Bemerkung: 'Teilapparat' bracket spans all rows"],
+  "uncertain": ["strip: header drawn '-X8' (pinched 8, as page 37), kept X8", "xref plant printed '=1FV2.M1' (page 37 uses '=1FC3.G1')", "terminal 9 to ':38' vs ':30' (read 38, consecutive with 39)", "revision row numbers cut off at left edge, assumed 1 (Blatt neu) and 2"]
+}

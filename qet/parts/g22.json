@@ -1,0 +1,175 @@
+{
+ "pdf_page": 22,
+ "list_page": "13",
+ "date": "06.04.90",
+ "rows": [
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FL1",
+   "bmk": "-V2",
+   "path": "1.4",
+   "part_no": "ZED120913",
+   "description": "DIODE 1N4007",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S3",
+   "path": "8.3",
+   "part_no": "ZEL420010",
+   "description": "DRUCKTASTER 45218/0",
+   "order_no": "GHV 8710200R5",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S3",
+   "path": "8.3",
+   "part_no": "ZES790010",
+   "description": "ABDECKSCHEIBE GRÜN 59394/0",
+   "order_no": "GHV 8707205P15",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S3",
+   "path": "8.3",
+   "part_no": "ZEE710701",
+   "description": "KUPPLUNG 45294/0",
+   "order_no": "GHV 8706602P2",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S3",
+   "path": "8.3",
+   "part_no": "ZES094701",
+   "description": "KONTAKTELEMENT 45295/0",
+   "order_no": "GHV 8706606P3",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S3",
+   "path": "8.3",
+   "part_no": "ZEL491040",
+   "description": "KONTAKTELEMENT AUFSCHNAPPKONTAKT 1ÖFFNER",
+   "order_no": "GHV 8706606P4",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.3",
+   "part_no": "ZEL420010",
+   "description": "DRUCKTASTER 45218/0",
+   "order_no": "GHV 8710200R5",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.3",
+   "part_no": "ZES790010",
+   "description": "ABDECKSCHEIBE GRÜN 59394/0",
+   "order_no": "GHV 8707205P15",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.3",
+   "part_no": "ZEE710701",
+   "description": "KUPPLUNG 45294/0",
+   "order_no": "GHV 8706602P2",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.3",
+   "part_no": "ZES094701",
+   "description": "KONTAKTELEMENT 45295/0",
+   "order_no": "GHV 8706606P3",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FP1",
+   "bmk": "-S4",
+   "path": "8.3",
+   "part_no": "ZEL491040",
+   "description": "KONTAKTELEMENT AUFSCHNAPPKONTAKT 1ÖFFNER",
+   "order_no": "GHV 8706606P4",
+   "manufacturer": "BBC",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FU1",
+   "bmk": "-S1",
+   "path": "1.3",
+   "part_no": "ZEL212030",
+   "description": "ENDSCHALTER ZS 231-11Y",
+   "order_no": "",
+   "manufacturer": "SCHMERSAL",
+   "function": ""
+  },
+  {
+   "plant": "=1FP1.M1",
+   "location": "+1FU1",
+   "bmk": "-S2",
+   "path": "1.3",
+   "part_no": "ZEL212030",
+   "description": "ENDSCHALTER ZS 231-11Y",
+   "order_no": "",
+   "manufacturer": "SCHMERSAL",
+   "function": ""
+  },
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-B1",
+   "path": "1.5",
+   "part_no": "ZME290091",
+   "description": "Ersatzteil KOLBENDRUCKSCHALTER",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  },
+  {
+   "plant": "=1FR1.M1",
+   "location": "+1FU1",
+   "bmk": "-B2",
+   "path": "1.6",
+   "part_no": "ZME290091",
+   "description": "Ersatzteil KOLBENDRUCKSCHALTER",
+   "order_no": "",
+   "manufacturer": "",
+   "function": ""
+  }
+ ],
+ "uncertain": [
+  "=1FR1.M1 -B2: 'KOLBENDRUCKSCHALTER' partly damaged in print ('KOLBE?DRUCKSCHALTER'); completed from -B1 row."
+ ]
+}
