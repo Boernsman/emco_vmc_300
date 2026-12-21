@@ -1,0 +1,28 @@
+<definition version="0.100.0" type="element" link_type="simple" width="280" height="240" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{51628181-f631-17ff-3fb5-8956a77e5c22}"/>
+<names><name lang="en">Device p102_m77</name><name lang="de">Gerät p102_m77</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="260" height="220" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="100" y1="-10" x2="100" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="101" y="7" text="P2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="-10" y1="40" x2="0" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="2" y="42" text="FIELD+" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="-10" y1="90" x2="0" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="2" y="92" text="FIELD-" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="-10" y1="160" x2="0" y2="160" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="2" y="162" text="LOGIC+5V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="260" y1="140" x2="270" y2="140" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="249" y="142" text="EXP" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="31" y="28" text="Mesa 7i77" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="31" y="35" text="6x analog + ENA, 6x encoder" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="31" y="42" text="32 IN / 16 OUT" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{bba9f1ac-5d4a-a7ea-054d-be3a561be291}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="232" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{28c1a17e-69db-a368-1437-0c0b51e45320}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{f60997bc-5267-7895-3d3c-c2b9f55571de}" name="P2" x="100" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{d6c06d06-2cd6-f77a-3a14-3f30a57fbba1}" name="FIELD+" x="-10" y="40" orientation="w" type="Generic"/>
+<terminal uuid="{5c140a48-fa1f-6e06-3bb8-21741642aa82}" name="FIELD-" x="-10" y="90" orientation="w" type="Generic"/>
+<terminal uuid="{019f1012-1f4b-6eb2-643d-2bbc5d91b00a}" name="LOGIC+5V" x="-10" y="160" orientation="w" type="Generic"/>
+<terminal uuid="{bbf68e75-f0dd-7a93-0886-af306a377a7f}" name="EXP" x="270" y="140" orientation="e" type="Generic"/>
+</description>
+</definition>

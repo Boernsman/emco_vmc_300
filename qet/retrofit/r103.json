@@ -1,0 +1,538 @@
+{
+ "pdf_page": 103,
+ "sheet": {
+  "plant": "=1FA0.F2",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "SOLLWERTE / REGLERFREIGABE 7i77 (NEU)",
+  "title_en": "setpoints / drive enables 7i77 (new)",
+  "kind": "Stromlaufplan Retrofit",
+  "date": "2026-12-19",
+  "drawn_by": "Retrofit",
+  "drawing_no": "VMC300/LCNC/RETROFIT",
+  "revisions": [
+   "A Entwurf / draft – nicht geprüft / not verified"
+  ]
+ },
+ "frame": {
+  "x1": 0,
+  "x8": 1330,
+  "ytop": 0,
+  "ybottom": 960
+ },
+ "elements": [
+  {
+   "id": "m",
+   "type": "box",
+   "x": 60,
+   "y": 60,
+   "w": 220,
+   "h": 800,
+   "label": "-A102",
+   "comment": "",
+   "text": "Mesa 7i77\nAnalog TB\n(ENA: Kontakt\noder Koppelrelais)",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "AOUT0",
+     "side": "e",
+     "x": 280,
+     "y": 100
+    },
+    {
+     "name": "AGND0",
+     "side": "e",
+     "x": 280,
+     "y": 134
+    },
+    {
+     "name": "ENA0+",
+     "side": "e",
+     "x": 280,
+     "y": 168
+    },
+    {
+     "name": "ENA0-",
+     "side": "e",
+     "x": 280,
+     "y": 202
+    },
+    {
+     "name": "AOUT1",
+     "side": "e",
+     "x": 280,
+     "y": 248
+    },
+    {
+     "name": "AGND1",
+     "side": "e",
+     "x": 280,
+     "y": 282
+    },
+    {
+     "name": "ENA1+",
+     "side": "e",
+     "x": 280,
+     "y": 316
+    },
+    {
+     "name": "ENA1-",
+     "side": "e",
+     "x": 280,
+     "y": 350
+    },
+    {
+     "name": "AOUT2",
+     "side": "e",
+     "x": 280,
+     "y": 396
+    },
+    {
+     "name": "AGND2",
+     "side": "e",
+     "x": 280,
+     "y": 430
+    },
+    {
+     "name": "ENA2+",
+     "side": "e",
+     "x": 280,
+     "y": 464
+    },
+    {
+     "name": "ENA2-",
+     "side": "e",
+     "x": 280,
+     "y": 498
+    },
+    {
+     "name": "AOUT3",
+     "side": "e",
+     "x": 280,
+     "y": 544
+    },
+    {
+     "name": "AGND3",
+     "side": "e",
+     "x": 280,
+     "y": 578
+    },
+    {
+     "name": "ENA3+",
+     "side": "e",
+     "x": 280,
+     "y": 612
+    },
+    {
+     "name": "ENA3-",
+     "side": "e",
+     "x": 280,
+     "y": 646
+    },
+    {
+     "name": "AOUT5",
+     "side": "e",
+     "x": 280,
+     "y": 692
+    },
+    {
+     "name": "AGND5",
+     "side": "e",
+     "x": 280,
+     "y": 726
+    },
+    {
+     "name": "ENA5+",
+     "side": "e",
+     "x": 280,
+     "y": 760
+    },
+    {
+     "name": "ENA5-",
+     "side": "e",
+     "x": 280,
+     "y": 794
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "type": "box",
+   "x": 760,
+   "y": 60,
+   "w": 220,
+   "h": 800,
+   "label": "-X141 Breakout",
+   "comment": "",
+   "text": "Sub-D 25\nX141.1 / X141.2\n-> +1FL1-X11",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "4 X",
+     "side": "w",
+     "x": 760,
+     "y": 100
+    },
+    {
+     "name": "17 X",
+     "side": "w",
+     "x": 760,
+     "y": 134
+    },
+    {
+     "name": "1 X",
+     "side": "w",
+     "x": 760,
+     "y": 168
+    },
+    {
+     "name": "14 X",
+     "side": "w",
+     "x": 760,
+     "y": 202
+    },
+    {
+     "name": "18 Y",
+     "side": "w",
+     "x": 760,
+     "y": 248
+    },
+    {
+     "name": "5 Y",
+     "side": "w",
+     "x": 760,
+     "y": 282
+    },
+    {
+     "name": "21 Y",
+     "side": "w",
+     "x": 760,
+     "y": 316
+    },
+    {
+     "name": "8 Y",
+     "side": "w",
+     "x": 760,
+     "y": 350
+    },
+    {
+     "name": "12 Z",
+     "side": "w",
+     "x": 760,
+     "y": 396
+    },
+    {
+     "name": "25 Z",
+     "side": "w",
+     "x": 760,
+     "y": 430
+    },
+    {
+     "name": "9 Z",
+     "side": "w",
+     "x": 760,
+     "y": 464
+    },
+    {
+     "name": "22 Z",
+     "side": "w",
+     "x": 760,
+     "y": 498
+    },
+    {
+     "name": "18 A (TANI)",
+     "side": "w",
+     "x": 760,
+     "y": 544
+    },
+    {
+     "name": "5 A (TANI)",
+     "side": "w",
+     "x": 760,
+     "y": 578
+    },
+    {
+     "name": "21 A (TANI)",
+     "side": "w",
+     "x": 760,
+     "y": 612
+    },
+    {
+     "name": "8 A (TANI)",
+     "side": "w",
+     "x": 760,
+     "y": 646
+    },
+    {
+     "name": "4 Spindel",
+     "side": "w",
+     "x": 760,
+     "y": 692
+    },
+    {
+     "name": "17 Spindel",
+     "side": "w",
+     "x": 760,
+     "y": 726
+    },
+    {
+     "name": "1 Spindel",
+     "side": "w",
+     "x": 760,
+     "y": 760
+    },
+    {
+     "name": "14 Spindel",
+     "side": "w",
+     "x": 760,
+     "y": 794
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "m:AOUT0",
+    "c:4 X"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AGND0",
+    "c:17 X"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA0+",
+    "c:1 X"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA0-",
+    "c:14 X"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AOUT1",
+    "c:18 Y"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AGND1",
+    "c:5 Y"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA1+",
+    "c:21 Y"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA1-",
+    "c:8 Y"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AOUT2",
+    "c:12 Z"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AGND2",
+    "c:25 Z"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA2+",
+    "c:9 Z"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA2-",
+    "c:22 Z"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AOUT3",
+    "c:18 A (TANI)"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AGND3",
+    "c:5 A (TANI)"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA3+",
+    "c:21 A (TANI)"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA3-",
+    "c:8 A (TANI)"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AOUT5",
+    "c:4 Spindel"
+   ]
+  },
+  {
+   "nodes": [
+    "m:AGND5",
+    "c:17 Spindel"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA5+",
+    "c:1 Spindel"
+   ]
+  },
+  {
+   "nodes": [
+    "m:ENA5-",
+    "c:14 Spindel"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 320,
+   "y": 78,
+   "text": "Sollwert + X-Achse  ->  +1FL1-X11:10"
+  },
+  {
+   "x": 320,
+   "y": 112,
+   "text": "Sollwert - X-Achse  ->  +1FL1-X11:11"
+  },
+  {
+   "x": 320,
+   "y": 146,
+   "text": "RFG +24V X-Achse (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:12"
+  },
+  {
+   "x": 320,
+   "y": 180,
+   "text": "RFG X-Achse (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:2"
+  },
+  {
+   "x": 320,
+   "y": 226,
+   "text": "Sollwert + Y-Achse  ->  +1FL1-X11:15"
+  },
+  {
+   "x": 320,
+   "y": 260,
+   "text": "Sollwert - Y-Achse  ->  +1FL1-X11:14"
+  },
+  {
+   "x": 320,
+   "y": 294,
+   "text": "RFG +24V Y-Achse (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:3"
+  },
+  {
+   "x": 320,
+   "y": 328,
+   "text": "RFG Y-Achse (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:16"
+  },
+  {
+   "x": 320,
+   "y": 374,
+   "text": "Sollwert + Z-Achse  ->  +1FL1-X11:19"
+  },
+  {
+   "x": 320,
+   "y": 408,
+   "text": "Sollwert - Z-Achse  ->  +1FL1-X11:18"
+  },
+  {
+   "x": 320,
+   "y": 442,
+   "text": "RFG +24V Z-Achse (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:4"
+  },
+  {
+   "x": 320,
+   "y": 476,
+   "text": "RFG Z-Achse (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:20"
+  },
+  {
+   "x": 320,
+   "y": 522,
+   "text": "Sollwert + Teilapparat TANI 125  ->  +1FL1-X11:28"
+  },
+  {
+   "x": 320,
+   "y": 556,
+   "text": "Sollwert - Teilapparat TANI 125  ->  +1FL1-X11:26"
+  },
+  {
+   "x": 320,
+   "y": 590,
+   "text": "RFG +24V Teilapparat TANI 125 (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:4"
+  },
+  {
+   "x": 320,
+   "y": 624,
+   "text": "RFG Teilapparat TANI 125 (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:27"
+  },
+  {
+   "x": 320,
+   "y": 670,
+   "text": "Sollwert + Hauptantrieb  ->  +1FL1-X11:23"
+  },
+  {
+   "x": 320,
+   "y": 704,
+   "text": "Sollwert - Hauptantrieb  ->  +1FL1-X11:22"
+  },
+  {
+   "x": 320,
+   "y": 738,
+   "text": "RFG +24V Hauptantrieb (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:1"
+  },
+  {
+   "x": 320,
+   "y": 772,
+   "text": "RFG Hauptantrieb (Reglerfreigabe = drive enable, contact)  ->  +1FL1-X11:24"
+  },
+  {
+   "x": 1345,
+   "y": 40,
+   "text": "1 ±10V Sollwerte Achsen / axis setpoints"
+  },
+  {
+   "x": 1345,
+   "y": 100,
+   "text": "2 Sollwert Spindel / spindle (analog 5, spinena)"
+  },
+  {
+   "x": 1345,
+   "y": 160,
+   "text": "3 Reglerfreigabe RFG / drive enable"
+  }
+ ],
+ "uncertain": [
+  "generated from docs/io-map.csv",
+  "whether 7i77 ENA may switch RFG directly [TBD-M]; else interposing relays"
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "pdf_page": 107,
+ "sheet": {
+  "plant": "=1FA0.F3",
+  "location": "+1FL1",
+  "blatt": "3",
+  "of": "3",
+  "title_de": "AUSGÄNGE 7i77 A2.x / A0.x (NEU)",
+  "title_en": "outputs 7i77 A2.x / A0.x (new)",
+  "kind": "Stromlaufplan Retrofit",
+  "date": "2026-12-19",
+  "drawn_by": "Retrofit",
+  "drawing_no": "VMC300/LCNC/RETROFIT",
+  "revisions": [
+   "A Entwurf / draft – nicht geprüft / not verified"
+  ]
+ },
+ "frame": {
+  "x1": 0,
+  "x8": 1330,
+  "ytop": 0,
+  "ybottom": 960
+ },
+ "elements": [
+  {
+   "id": "m",
+   "type": "box",
+   "x": 60,
+   "y": 40,
+   "w": 200,
+   "h": 850,
+   "label": "-A102",
+   "comment": "",
+   "text": "Mesa 7i77\nAusgänge OUT0–15\n(TB-Nr. lt. Handbuch)",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "OUT00",
+     "side": "e",
+     "x": 260,
+     "y": 90
+    },
+    {
+     "name": "OUT01",
+     "side": "e",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "name": "OUT02",
+     "side": "e",
+     "x": 260,
+     "y": 190
+    },
+    {
+     "name": "OUT03",
+     "side": "e",
+     "x": 260,
+     "y": 240
+    },
+    {
+     "name": "OUT04",
+     "side": "e",
+     "x": 260,
+     "y": 290
+    },
+    {
+     "name": "OUT05",
+     "side": "e",
+     "x": 260,
+     "y": 340
+    },
+    {
+     "name": "OUT06",
+     "side": "e",
+     "x": 260,
+     "y": 390
+    },
+    {
+     "name": "OUT07",
+     "side": "e",
+     "x": 260,
+     "y": 440
+    },
+    {
+     "name": "OUT08",
+     "side": "e",
+     "x": 260,
+     "y": 490
+    },
+    {
+     "name": "OUT09",
+     "side": "e",
+     "x": 260,
+     "y": 540
+    },
+    {
+     "name": "OUT10",
+     "side": "e",
+     "x": 260,
+     "y": 590
+    },
+    {
+     "name": "OUT11",
+     "side": "e",
+     "x": 260,
+     "y": 640
+    },
+    {
+     "name": "OUT12",
+     "side": "e",
+     "x": 260,
+     "y": 690
+    },
+    {
+     "name": "OUT13",
+     "side": "e",
+     "x": 260,
+     "y": 740
+    },
+    {
+     "name": "OUT14",
+     "side": "e",
+     "x": 260,
+     "y": 790
+    },
+    {
+     "name": "OUT15",
+     "side": "e",
+     "x": 260,
+     "y": 840
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "type": "box",
+   "x": 760,
+   "y": 40,
+   "w": 200,
+   "h": 850,
+   "label": "-X02402 / -X502",
+   "comment": "",
+   "text": "Übergabe an\nEMCO-Umsetzer\n(Breakout IDC34)",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "A2.0",
+     "side": "w",
+     "x": 760,
+     "y": 90
+    },
+    {
+     "name": "A2.1",
+     "side": "w",
+     "x": 760,
+     "y": 140
+    },
+    {
+     "name": "A2.2",
+     "side": "w",
+     "x": 760,
+     "y": 190
+    },
+    {
+     "name": "A2.3",
+     "side": "w",
+     "x": 760,
+     "y": 240
+    },
+    {
+     "name": "A2.4",
+     "side": "w",
+     "x": 760,
+     "y": 290
+    },
+    {
+     "name": "A2.5",
+     "side": "w",
+     "x": 760,
+     "y": 340
+    },
+    {
+     "name": "A2.6",
+     "side": "w",
+     "x": 760,
+     "y": 390
+    },
+    {
+     "name": "A2.7",
+     "side": "w",
+     "x": 760,
+     "y": 440
+    },
+    {
+     "name": "A0.0",
+     "side": "w",
+     "x": 760,
+     "y": 490
+    },
+    {
+     "name": "A0.1",
+     "side": "w",
+     "x": 760,
+     "y": 540
+    },
+    {
+     "name": "A0.2",
+     "side": "w",
+     "x": 760,
+     "y": 590
+    },
+    {
+     "name": "A0.3",
+     "side": "w",
+     "x": 760,
+     "y": 640
+    },
+    {
+     "name": "A0.4",
+     "side": "w",
+     "x": 760,
+     "y": 690
+    },
+    {
+     "name": "A0.5",
+     "side": "w",
+     "x": 760,
+     "y": 740
+    },
+    {
+     "name": "A0.6",
+     "side": "w",
+     "x": 760,
+     "y": 790
+    },
+    {
+     "name": "A0.7",
+     "side": "w",
+     "x": 760,
+     "y": 840
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "m:OUT00",
+    "c:A2.0"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT01",
+    "c:A2.1"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT02",
+    "c:A2.2"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT03",
+    "c:A2.3"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT04",
+    "c:A2.4"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT05",
+    "c:A2.5"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT06",
+    "c:A2.6"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT07",
+    "c:A2.7"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT08",
+    "c:A0.0"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT09",
+    "c:A0.1"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT10",
+    "c:A0.2"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT11",
+    "c:A0.3"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT12",
+    "c:A0.4"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT13",
+    "c:A0.5"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT14",
+    "c:A0.6"
+   ]
+  },
+  {
+   "nodes": [
+    "m:OUT15",
+    "c:A0.7"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 300,
+   "y": 64,
+   "text": "A2.0  Stromversorgung Antriebe EIN"
+  },
+  {
+   "x": 990,
+   "y": 82,
+   "text": "X02402 PIN 19"
+  },
+  {
+   "x": 300,
+   "y": 114,
+   "text": "A2.1  Leistung Kühlmittelpumpe 1"
+  },
+  {
+   "x": 990,
+   "y": 132,
+   "text": "X02402 PIN 20"
+  },
+  {
+   "x": 300,
+   "y": 164,
+   "text": "A2.2  Leistung Schmiermittelpumpe"
+  },
+  {
+   "x": 990,
+   "y": 182,
+   "text": "X02402 PIN 21"
+  },
+  {
+   "x": 300,
+   "y": 214,
+   "text": "A2.3  Leistung Kühlmittelpumpe 2"
+  },
+  {
+   "x": 990,
+   "y": 232,
+   "text": "X02402 PIN 22"
+  },
+  {
+   "x": 300,
+   "y": 264,
+   "text": "A2.4  Werkzeugwender-Reinigung"
+  },
+  {
+   "x": 990,
+   "y": 282,
+   "text": "X02402 PIN 23"
+  },
+  {
+   "x": 300,
+   "y": 314,
+   "text": "A2.5  Teilapp. Klemm. TANI 125/ Start TARM 125"
+  },
+  {
+   "x": 990,
+   "y": 332,
+   "text": "X02402 PIN 24"
+  },
+  {
+   "x": 300,
+   "y": 364,
+   "text": "A2.6  Rundumwarnleuchte ein/aus"
+  },
+  {
+   "x": 990,
+   "y": 382,
+   "text": "X02402 PIN 25"
+  },
+  {
+   "x": 300,
+   "y": 414,
+   "text": "A2.7  Reserve / spare"
+  },
+  {
+   "x": 990,
+   "y": 432,
+   "text": "X02402 PIN 26"
+  },
+  {
+   "x": 300,
+   "y": 464,
+   "text": "A0.0  BEDIENFELD LED Hauptantrieb EIN"
+  },
+  {
+   "x": 990,
+   "y": 482,
+   "text": "X02402 PIN 3"
+  },
+  {
+   "x": 300,
+   "y": 514,
+   "text": "A0.1  BEDIENFELD LED Späneförderer   (FREI)"
+  },
+  {
+   "x": 990,
+   "y": 532,
+   "text": "X02402 PIN 4"
+  },
+  {
+   "x": 300,
+   "y": 564,
+   "text": "A0.2  BEDIENFELD LED Kühlmittel"
+  },
+  {
+   "x": 990,
+   "y": 582,
+   "text": "X02402 PIN 5"
+  },
+  {
+   "x": 300,
+   "y": 614,
+   "text": "A0.3  BEDIENFELD LED Einzelstück   (FREI)"
+  },
+  {
+   "x": 990,
+   "y": 632,
+   "text": "X02402 PIN 6"
+  },
+  {
+   "x": 300,
+   "y": 664,
+   "text": "A0.4  BEDIENFELD LED Beladestart   (FREI)"
+  },
+  {
+   "x": 990,
+   "y": 682,
+   "text": "X02402 PIN 7"
+  },
+  {
+   "x": 300,
+   "y": 714,
+   "text": "A0.5  BEDIENFELD   (FREI)"
+  },
+  {
+   "x": 990,
+   "y": 732,
+   "text": "X02402 PIN 8"
+  },
+  {
+   "x": 300,
+   "y": 764,
+   "text": "A0.6  BEDIENFELD   (FREI)"
+  },
+  {
+   "x": 990,
+   "y": 782,
+   "text": "X02402 PIN 9"
+  },
+  {
+   "x": 300,
+   "y": 814,
+   "text": "A0.7  BEDIENFELD   (FREI)"
+  },
+  {
+   "x": 990,
+   "y": 832,
+   "text": "X02402 PIN 10"
+  }
+ ],
+ "uncertain": [
+  "generated from docs/io-map.csv – change the map, not this sheet",
+  "input polarity [POL] per hal/hw/mesa.hal still to verify"
+ ]
+}

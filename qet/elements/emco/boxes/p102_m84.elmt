@@ -1,0 +1,21 @@
+<definition version="0.100.0" type="element" link_type="simple" width="240" height="240" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{4c5eb34e-6e31-9ca2-9468-fd626ca5145e}"/>
+<names><name lang="en">Device p102_m84</name><name lang="de">Gerät p102_m84</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="220" height="220" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="-10" y1="140" x2="0" y2="140" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="2" y="142" text="EXP" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="60" y1="-10" x2="60" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="61" y="7" text="FIELD+" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="140" y1="-10" x2="140" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="141" y="7" text="FIELD-" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="16" y="28" text="Mesa 7i84" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="16" y="35" text="32 IN / 16 OUT" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{360fc628-b05a-0867-c164-579e489e5078}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="232" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{47bf797d-c963-c971-1958-0958ec2464c5}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{45c65346-8631-7a38-2e0c-fae3ec0bbdc0}" name="EXP" x="-10" y="140" orientation="w" type="Generic"/>
+<terminal uuid="{ca6c29ff-b035-5b3a-007b-d4cca09b6f01}" name="FIELD+" x="60" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{2b82f337-34ad-2448-b541-b42f5ed7eb30}" name="FIELD-" x="140" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

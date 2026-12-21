@@ -9,7 +9,7 @@
 <text x="2" y="22" text="AC" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <line x1="40" y1="20" x2="50" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
 <text x="26" y="22" text="+24V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
-<text x="4" y="12" text="~/=" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="13" y="12" text="~/=" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{7ea5f449-b7d8-7a29-12ea-07c9fa70c2b4}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="52" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{fb802018-7077-138a-99ea-f593a1877319}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
 <terminal uuid="{9c6d1205-e77d-9e45-bc39-6fc739e17adb}" name="AC" x="-10" y="20" orientation="w" type="Generic"/>
 <terminal uuid="{56885834-3e02-c936-e297-82572c15e903}" name="+24V" x="50" y="20" orientation="e" type="Generic"/>

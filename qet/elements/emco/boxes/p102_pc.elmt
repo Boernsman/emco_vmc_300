@@ -1,0 +1,15 @@
+<definition version="0.100.0" type="element" link_type="simple" width="220" height="140" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{1c336428-2146-3623-25c0-0cc5ef553f9b}"/>
+<names><name lang="en">Device p102_pc</name><name lang="de">Gerät p102_pc</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="200" height="120" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="100" y1="120" x2="100" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="101" y="118" text="ETH" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="12" text="PC LinuxCNC 2.9" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="19" text="Intel NIC, Touch 1280x800" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c8bd6c9c-ef5d-2c9a-7b48-9533e3630d74}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="132" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{f6b9a7da-4288-e30d-639a-84a9ee8e53ee}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{48aa6633-dd8a-72ad-1a6d-7f45bd2cd4f5}" name="ETH" x="100" y="130" orientation="s" type="Generic"/>
+</description>
+</definition>

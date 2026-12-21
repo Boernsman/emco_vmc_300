@@ -6,29 +6,29 @@
 <description>
 <rect x="0" y="0" width="250" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
 <line x1="20" y1="-10" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="21" y="7" text="X51:11" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="23" y="19.4" text="X51:11" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="41" y="7" text="X51:2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="43" y="16.5" text="X51:2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="50" y1="-10" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="51" y="7" text="X51:3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="53" y="16.5" text="X51:3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="70" y1="-10" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="71" y="7" text="X51:4" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="73" y="16.5" text="X51:4" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="90" y1="-10" x2="90" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="91" y="7" text="X51:8" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="93" y="16.5" text="X51:8" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="131" y="7" text="X51:6" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="133" y="16.5" text="X51:6" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="150" y1="-10" x2="150" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="151" y="7" text="X51:5" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="153" y="16.5" text="X51:5" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="170" y1="-10" x2="170" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="171" y="7" text="X51:1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="173" y="16.5" text="X51:1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="190" y1="-10" x2="190" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="191" y="7" text="X51:9" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="193" y="16.5" text="X51:9" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="210" y1="-10" x2="210" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="211" y="7" text="X51:10" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="213" y="19.4" text="X51:10" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="220" y1="-10" x2="220" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="221" y="7" text="X51:12" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
-<text x="4" y="28" text="n  Inkrementalgeber" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
-<text x="4" y="35" text="incremental encoder" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="223" y="19.4" text="X51:12" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
+<text x="4" y="29" text="n  Inkrementalgeber" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="36" text="incremental encoder" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{358c1d50-0242-b3d6-86a4-0361ea690829}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{97196c6c-74df-1021-e7dd-258f000374cd}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
 <terminal uuid="{1ea2a699-36de-9ee4-2f96-379aea0c2ca6}" name="X51:11" x="20" y="-10" orientation="n" type="Generic"/>
 <terminal uuid="{49e862ea-25f0-e0db-88d6-ef8463d3e44e}" name="X51:2" x="40" y="-10" orientation="n" type="Generic"/>

@@ -1,0 +1,24 @@
+<definition version="0.100.0" type="element" link_type="simple" width="140" height="160" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{b7eda0f2-d868-5b9f-b782-63afe3243265}"/>
+<names><name lang="en">Device p102_g2</name><name lang="de">Gerät p102_g2</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="120" height="140" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="20" y1="-10" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="21" y="7" text="L" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="80" y1="-10" x2="80" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="81" y="7" text="N" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="20" y1="140" x2="20" y2="150" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="21" y="138" text="+5V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="80" y1="140" x2="80" y2="150" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="81" y="138" text="0V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="5V DC 3A" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="35" text="HDR-30-5" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{aed48ab2-05cb-1cfc-ac40-4f5160e22a34}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="152" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{b3df76c3-cc38-51c8-0836-585439e640e3}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{308d05bc-1608-3863-c808-67435cbef392}" name="L" x="20" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{8c66facc-751e-fea7-6ed2-431852c1f709}" name="N" x="80" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{0f631276-8731-b7d3-1e31-60c337e63352}" name="+5V" x="20" y="150" orientation="s" type="Generic"/>
+<terminal uuid="{680bc278-71d3-164b-3c96-ef09498a4e45}" name="0V" x="80" y="150" orientation="s" type="Generic"/>
+</description>
+</definition>

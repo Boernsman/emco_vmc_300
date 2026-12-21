@@ -1,0 +1,1000 @@
+{
+ "pdf_page": 104,
+ "sheet": {
+  "plant": "=1FA0.F2",
+  "location": "+1FL1",
+  "blatt": "2",
+  "of": "2",
+  "title_de": "GEBER 7i77 (NEU)",
+  "title_en": "encoders 7i77 (new)",
+  "kind": "Stromlaufplan Retrofit",
+  "date": "2026-12-19",
+  "drawn_by": "Retrofit",
+  "drawing_no": "VMC300/LCNC/RETROFIT",
+  "revisions": [
+   "A Entwurf / draft – nicht geprüft / not verified"
+  ]
+ },
+ "frame": {
+  "x1": 0,
+  "x8": 1330,
+  "ytop": 0,
+  "ybottom": 960
+ },
+ "elements": [
+  {
+   "id": "m0",
+   "type": "box",
+   "x": 40,
+   "y": 120,
+   "w": 190,
+   "h": 120,
+   "label": "ENC0",
+   "comment": "",
+   "text": "7i77 Encoder 0",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "A+",
+     "side": "s",
+     "x": 55,
+     "y": 240
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 77,
+     "y": 240
+    },
+    {
+     "name": "B-",
+     "side": "s",
+     "x": 99,
+     "y": 240
+    },
+    {
+     "name": "Z+",
+     "side": "s",
+     "x": 121,
+     "y": 240
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 143,
+     "y": 240
+    },
+    {
+     "name": "A-",
+     "side": "s",
+     "x": 165,
+     "y": 240
+    },
+    {
+     "name": "B+",
+     "side": "s",
+     "x": 187,
+     "y": 240
+    },
+    {
+     "name": "Z-",
+     "side": "s",
+     "x": 209,
+     "y": 240
+    }
+   ]
+  },
+  {
+   "id": "c0",
+   "type": "box",
+   "x": 40,
+   "y": 520,
+   "w": 190,
+   "h": 120,
+   "label": "=1FA0.M1-X131.1",
+   "comment": "",
+   "text": "DG 60 KON 1000 Imp",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "1_",
+     "side": "n",
+     "x": 55,
+     "y": 520
+    },
+    {
+     "name": "2_",
+     "side": "n",
+     "x": 77,
+     "y": 520
+    },
+    {
+     "name": "3_",
+     "side": "n",
+     "x": 99,
+     "y": 520
+    },
+    {
+     "name": "4_",
+     "side": "n",
+     "x": 121,
+     "y": 520
+    },
+    {
+     "name": "5_",
+     "side": "n",
+     "x": 143,
+     "y": 520
+    },
+    {
+     "name": "9_",
+     "side": "n",
+     "x": 165,
+     "y": 520
+    },
+    {
+     "name": "10_",
+     "side": "n",
+     "x": 187,
+     "y": 520
+    },
+    {
+     "name": "12_",
+     "side": "n",
+     "x": 209,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "box",
+   "x": 260,
+   "y": 120,
+   "w": 190,
+   "h": 120,
+   "label": "ENC1",
+   "comment": "",
+   "text": "7i77 Encoder 1",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "A+",
+     "side": "s",
+     "x": 275,
+     "y": 240
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 297,
+     "y": 240
+    },
+    {
+     "name": "B-",
+     "side": "s",
+     "x": 319,
+     "y": 240
+    },
+    {
+     "name": "Z+",
+     "side": "s",
+     "x": 341,
+     "y": 240
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 363,
+     "y": 240
+    },
+    {
+     "name": "A-",
+     "side": "s",
+     "x": 385,
+     "y": 240
+    },
+    {
+     "name": "B+",
+     "side": "s",
+     "x": 407,
+     "y": 240
+    },
+    {
+     "name": "Z-",
+     "side": "s",
+     "x": 429,
+     "y": 240
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "box",
+   "x": 260,
+   "y": 520,
+   "w": 190,
+   "h": 120,
+   "label": "=1FA0.M1-X111.1",
+   "comment": "",
+   "text": "DG 60 KON 1000 Imp",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "1_",
+     "side": "n",
+     "x": 275,
+     "y": 520
+    },
+    {
+     "name": "2_",
+     "side": "n",
+     "x": 297,
+     "y": 520
+    },
+    {
+     "name": "3_",
+     "side": "n",
+     "x": 319,
+     "y": 520
+    },
+    {
+     "name": "4_",
+     "side": "n",
+     "x": 341,
+     "y": 520
+    },
+    {
+     "name": "5_",
+     "side": "n",
+     "x": 363,
+     "y": 520
+    },
+    {
+     "name": "9_",
+     "side": "n",
+     "x": 385,
+     "y": 520
+    },
+    {
+     "name": "10_",
+     "side": "n",
+     "x": 407,
+     "y": 520
+    },
+    {
+     "name": "12_",
+     "side": "n",
+     "x": 429,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "type": "box",
+   "x": 480,
+   "y": 120,
+   "w": 190,
+   "h": 120,
+   "label": "ENC2",
+   "comment": "",
+   "text": "7i77 Encoder 2",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "A+",
+     "side": "s",
+     "x": 495,
+     "y": 240
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 517,
+     "y": 240
+    },
+    {
+     "name": "B-",
+     "side": "s",
+     "x": 539,
+     "y": 240
+    },
+    {
+     "name": "Z+",
+     "side": "s",
+     "x": 561,
+     "y": 240
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 583,
+     "y": 240
+    },
+    {
+     "name": "A-",
+     "side": "s",
+     "x": 605,
+     "y": 240
+    },
+    {
+     "name": "B+",
+     "side": "s",
+     "x": 627,
+     "y": 240
+    },
+    {
+     "name": "Z-",
+     "side": "s",
+     "x": 649,
+     "y": 240
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "box",
+   "x": 480,
+   "y": 520,
+   "w": 190,
+   "h": 120,
+   "label": "=1FA0.M1-X121.1",
+   "comment": "",
+   "text": "DG 60 KON 1000 Imp",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "1_",
+     "side": "n",
+     "x": 495,
+     "y": 520
+    },
+    {
+     "name": "2_",
+     "side": "n",
+     "x": 517,
+     "y": 520
+    },
+    {
+     "name": "3_",
+     "side": "n",
+     "x": 539,
+     "y": 520
+    },
+    {
+     "name": "4_",
+     "side": "n",
+     "x": 561,
+     "y": 520
+    },
+    {
+     "name": "5_",
+     "side": "n",
+     "x": 583,
+     "y": 520
+    },
+    {
+     "name": "9_",
+     "side": "n",
+     "x": 605,
+     "y": 520
+    },
+    {
+     "name": "10_",
+     "side": "n",
+     "x": 627,
+     "y": 520
+    },
+    {
+     "name": "12_",
+     "side": "n",
+     "x": 649,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "type": "box",
+   "x": 700,
+   "y": 120,
+   "w": 190,
+   "h": 120,
+   "label": "ENC3",
+   "comment": "",
+   "text": "7i77 Encoder 3",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "A+",
+     "side": "s",
+     "x": 715,
+     "y": 240
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 737,
+     "y": 240
+    },
+    {
+     "name": "B-",
+     "side": "s",
+     "x": 759,
+     "y": 240
+    },
+    {
+     "name": "Z+",
+     "side": "s",
+     "x": 781,
+     "y": 240
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 803,
+     "y": 240
+    },
+    {
+     "name": "A-",
+     "side": "s",
+     "x": 825,
+     "y": 240
+    },
+    {
+     "name": "B+",
+     "side": "s",
+     "x": 847,
+     "y": 240
+    },
+    {
+     "name": "Z-",
+     "side": "s",
+     "x": 869,
+     "y": 240
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "box",
+   "x": 700,
+   "y": 520,
+   "w": 190,
+   "h": 120,
+   "label": "=1FA0.M1-X111.2",
+   "comment": "",
+   "text": "DG 60 KON 1000 Imp",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "1_",
+     "side": "n",
+     "x": 715,
+     "y": 520
+    },
+    {
+     "name": "2_",
+     "side": "n",
+     "x": 737,
+     "y": 520
+    },
+    {
+     "name": "3_",
+     "side": "n",
+     "x": 759,
+     "y": 520
+    },
+    {
+     "name": "4_",
+     "side": "n",
+     "x": 781,
+     "y": 520
+    },
+    {
+     "name": "5_",
+     "side": "n",
+     "x": 803,
+     "y": 520
+    },
+    {
+     "name": "9_",
+     "side": "n",
+     "x": 825,
+     "y": 520
+    },
+    {
+     "name": "10_",
+     "side": "n",
+     "x": 847,
+     "y": 520
+    },
+    {
+     "name": "12_",
+     "side": "n",
+     "x": 869,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "type": "box",
+   "x": 920,
+   "y": 120,
+   "w": 190,
+   "h": 120,
+   "label": "ENC4",
+   "comment": "",
+   "text": "7i77 Encoder 4",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "A+",
+     "side": "s",
+     "x": 935,
+     "y": 240
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 957,
+     "y": 240
+    },
+    {
+     "name": "B-",
+     "side": "s",
+     "x": 979,
+     "y": 240
+    },
+    {
+     "name": "Z+",
+     "side": "s",
+     "x": 1001,
+     "y": 240
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 1023,
+     "y": 240
+    },
+    {
+     "name": "A-",
+     "side": "s",
+     "x": 1045,
+     "y": 240
+    },
+    {
+     "name": "B+",
+     "side": "s",
+     "x": 1067,
+     "y": 240
+    },
+    {
+     "name": "Z-",
+     "side": "s",
+     "x": 1089,
+     "y": 240
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "box",
+   "x": 920,
+   "y": 520,
+   "w": 190,
+   "h": 120,
+   "label": "=1FA0.M1-X131.2",
+   "comment": "",
+   "text": "Heidenhain ROD 426E 1024 Imp",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "1_",
+     "side": "n",
+     "x": 935,
+     "y": 520
+    },
+    {
+     "name": "2_",
+     "side": "n",
+     "x": 957,
+     "y": 520
+    },
+    {
+     "name": "3_",
+     "side": "n",
+     "x": 979,
+     "y": 520
+    },
+    {
+     "name": "4_",
+     "side": "n",
+     "x": 1001,
+     "y": 520
+    },
+    {
+     "name": "5_",
+     "side": "n",
+     "x": 1023,
+     "y": 520
+    },
+    {
+     "name": "9_",
+     "side": "n",
+     "x": 1045,
+     "y": 520
+    },
+    {
+     "name": "10_",
+     "side": "n",
+     "x": 1067,
+     "y": 520
+    },
+    {
+     "name": "12_",
+     "side": "n",
+     "x": 1089,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "type": "box",
+   "x": 1140,
+   "y": 120,
+   "w": 120,
+   "h": 120,
+   "label": "ENC5",
+   "comment": "",
+   "text": "7i77 Encoder 5\nHandrad / MPG",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "A+",
+     "side": "s",
+     "x": 1160,
+     "y": 240
+    },
+    {
+     "name": "B+",
+     "side": "s",
+     "x": 1190,
+     "y": 240
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 1220,
+     "y": 240
+    },
+    {
+     "name": "GND",
+     "side": "s",
+     "x": 1250,
+     "y": 240
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "box",
+   "x": 1140,
+   "y": 520,
+   "w": 120,
+   "h": 120,
+   "label": "-A10 / -B1",
+   "comment": "",
+   "text": "Handrad 6FC9320-5DA",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "A1",
+     "side": "n",
+     "x": 1160,
+     "y": 520
+    },
+    {
+     "name": "B1",
+     "side": "n",
+     "x": 1190,
+     "y": 520
+    },
+    {
+     "name": "+1",
+     "side": "n",
+     "x": 1220,
+     "y": 520
+    },
+    {
+     "name": "2",
+     "side": "n",
+     "x": 1250,
+     "y": 520
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "m0:A+",
+    "c0:1_"
+   ]
+  },
+  {
+   "nodes": [
+    "m0:GND",
+    "c0:2_"
+   ]
+  },
+  {
+   "nodes": [
+    "m0:B-",
+    "c0:3_"
+   ]
+  },
+  {
+   "nodes": [
+    "m0:Z+",
+    "c0:4_"
+   ]
+  },
+  {
+   "nodes": [
+    "m0:+5V",
+    "c0:5_"
+   ]
+  },
+  {
+   "nodes": [
+    "m0:A-",
+    "c0:9_"
+   ]
+  },
+  {
+   "nodes": [
+    "m0:B+",
+    "c0:10_"
+   ]
+  },
+  {
+   "nodes": [
+    "m0:Z-",
+    "c0:12_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:A+",
+    "c1:1_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:GND",
+    "c1:2_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:B-",
+    "c1:3_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:Z+",
+    "c1:4_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:+5V",
+    "c1:5_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:A-",
+    "c1:9_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:B+",
+    "c1:10_"
+   ]
+  },
+  {
+   "nodes": [
+    "m1:Z-",
+    "c1:12_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:A+",
+    "c2:1_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:GND",
+    "c2:2_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:B-",
+    "c2:3_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:Z+",
+    "c2:4_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:+5V",
+    "c2:5_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:A-",
+    "c2:9_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:B+",
+    "c2:10_"
+   ]
+  },
+  {
+   "nodes": [
+    "m2:Z-",
+    "c2:12_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:A+",
+    "c3:1_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:GND",
+    "c3:2_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:B-",
+    "c3:3_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:Z+",
+    "c3:4_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:+5V",
+    "c3:5_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:A-",
+    "c3:9_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:B+",
+    "c3:10_"
+   ]
+  },
+  {
+   "nodes": [
+    "m3:Z-",
+    "c3:12_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:A+",
+    "c4:1_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:GND",
+    "c4:2_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:B-",
+    "c4:3_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:Z+",
+    "c4:4_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:+5V",
+    "c4:5_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:A-",
+    "c4:9_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:B+",
+    "c4:10_"
+   ]
+  },
+  {
+   "nodes": [
+    "m4:Z-",
+    "c4:12_"
+   ]
+  },
+  {
+   "nodes": [
+    "m5:A+",
+    "c5:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "m5:B+",
+    "c5:B1"
+   ]
+  },
+  {
+   "nodes": [
+    "m5:+5V",
+    "c5:+1"
+   ]
+  },
+  {
+   "nodes": [
+    "m5:GND",
+    "c5:2"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 40,
+   "y": 700,
+   "text": "Pinbelegung der Maschinenstecker aus den Klemmenplänen (=1FA0.M1-X131.1 X, -X111.1 Y, -X121.1 Z, -X111.2 TANI, -X131.2 Spindel). Schirm einseitig auflegen. +5V vom 7i77."
+  }
+ ],
+ "uncertain": [
+  "generated from docs/io-map.csv (duplicate +5V/0V pins collapsed)",
+  "handwheel signal level [TBD-M]"
+ ]
+}

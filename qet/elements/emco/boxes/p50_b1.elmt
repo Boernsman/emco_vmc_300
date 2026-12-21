@@ -6,31 +6,31 @@
 <description>
 <rect x="0" y="0" width="240" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
 <line x1="20" y1="-10" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="21" y="7" text="X50:3 k" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="23" y="22.3" text="X50:3 k" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="40" y1="-10" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="41" y="7" text="X50:5 l" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="43" y="22.3" text="X50:5 l" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="50" y1="-10" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="51" y="7" text="X50:7 U3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="53" y="25.2" text="X50:7 U3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="70" y1="-10" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="71" y="7" text="X50:2 Ukla" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="73" y="31.0" text="X50:2 Ukla" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="90" y1="-10" x2="90" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="91" y="7" text="X50:4 m" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="93" y="22.3" text="X50:4 m" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="110" y1="-10" x2="110" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="111" y="7" text="X50:6 BSn3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="113" y="31.0" text="X50:6 BSn3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="131" y="7" text="X50:1 BSd" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="133" y="28.099999999999998" text="X50:1 BSd" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="150" y1="-10" x2="150" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="151" y="7" text="X50:12 BSd" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="153" y="31.0" text="X50:12 BSd" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="170" y1="-10" x2="170" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="171" y="7" text="X50:8 BSn1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="173" y="31.0" text="X50:8 BSn1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="180" y1="-10" x2="180" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="181" y="7" text="X50:9 U1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="183" y="25.2" text="X50:9 U1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="200" y1="-10" x2="200" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="201" y="7" text="X50:10 U2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="203" y="28.099999999999998" text="X50:10 U2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="220" y1="-10" x2="220" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="221" y="7" text="X50:11 BSn2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
-<text x="4" y="28" text="G  Tacho-Lagegeber" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
-<text x="4" y="35" text="tacho-shaft encoder" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="223" y="33.9" text="X50:11 BSn2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
+<text x="4" y="43" text="G  Tacho-Lagegeber" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="50" text="tacho-shaft encoder" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{35efe49d-3de0-25fe-6870-f0af2b3b71b2}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="92" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{462048d2-1520-e506-fe0f-e1b4662faffe}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
 <terminal uuid="{c329142e-b651-ead6-087b-bab1014e4d9e}" name="X50:3 k" x="20" y="-10" orientation="n" type="Generic"/>
 <terminal uuid="{8553cc54-e0c1-f86e-10e6-bd1306679069}" name="X50:5 l" x="40" y="-10" orientation="n" type="Generic"/>

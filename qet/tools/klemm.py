@@ -4,8 +4,8 @@ import csv, re
 
 # column boundaries (scene px) inside the 8x190 frame (x 20..1540)
 COLS = [("Kabel / Ader", 25, 150), ("von  =Anlage+Ort-BMK:Anschl", 150, 425), ("Querverweis", 425, 560),
-        ("Klemme", 560, 660), ("nach  =Anlage+Ort-BMK:Anschl", 660, 935), ("Ader / Kabel", 935, 1060),
-        ("Bemerkung / Signal", 1060, 1535)]
+        ("Klemme", 560, 770), ("nach  =Anlage+Ort-BMK:Anschl", 770, 1030), ("Ader / Kabel", 1030, 1140),
+        ("Bemerkung / Signal", 1140, 1535)]
 TOP, HEAD_Y, ROW0, ROWH_T, BOTTOM = 30, 62, 92, 16, 975
 
 
@@ -78,7 +78,7 @@ def folio_ops(d, rows, part, nparts, strip_ref, F="$f", linked=None):
             if linked and key in linked:
                 # the real terminal is drawn in a circuit diagram: it goes into the strip; here only a marker
                 ops += [{"op": "add_shape", "folio": F, "shape": "ellipse", "x1": 582, "y1": cy - 3, "x2": 588, "y2": cy + 3},
-                        {"op": "add_text", "folio": F, "text": f"{name}:{r['terminal']}  → Folio {linked[key]['folio'] + 1}",
+                        {"op": "add_text", "folio": F, "text": f"{name}:{r['terminal']}  → Bl. {linked[key]['folio'] + 1}",
                          "x": 596, "y": y - 1}]
                 tids.append((None, bool(r.get("bridge")), key))
                 if r.get("bridge"):

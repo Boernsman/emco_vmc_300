@@ -1,0 +1,403 @@
+{
+ "pdf_page": 102,
+ "sheet": {
+  "plant": "=1FA0.G1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "STROMVERSORGUNG 24V / 5V, MESA-ÜBERSICHT (NEU)",
+  "title_en": "power supply 24V / 5V, Mesa overview (new)",
+  "kind": "Stromlaufplan Retrofit",
+  "date": "2026-12-19",
+  "drawn_by": "Retrofit",
+  "drawing_no": "VMC300/LCNC/RETROFIT",
+  "revisions": [
+   "A Entwurf / draft – nicht geprüft / not verified"
+  ]
+ },
+ "frame": {
+  "x1": 0,
+  "x8": 1330,
+  "ytop": 0,
+  "ybottom": 960
+ },
+ "elements": [
+  {
+   "id": "l",
+   "type": "ref",
+   "x": 60,
+   "y": 60,
+   "label": "2L1/=1FA0.C0/1.4",
+   "comment": ""
+  },
+  {
+   "id": "n",
+   "type": "ref",
+   "x": 60,
+   "y": 110,
+   "label": "N/=1FA0.C0/1.4",
+   "comment": ""
+  },
+  {
+   "id": "f10",
+   "type": "cb",
+   "x": 200,
+   "y": 200,
+   "label": "-F10",
+   "comment": "C2 / 1p"
+  },
+  {
+   "id": "f11",
+   "type": "cb",
+   "x": 330,
+   "y": 200,
+   "label": "-F11",
+   "comment": "C2 / 1p"
+  },
+  {
+   "id": "g1",
+   "type": "box",
+   "x": 150,
+   "y": 300,
+   "w": 120,
+   "h": 140,
+   "label": "-G1",
+   "comment": "",
+   "text": "24V DC 5A\nSDR-120-24",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "L",
+     "side": "n",
+     "x": 170,
+     "y": 300
+    },
+    {
+     "name": "N",
+     "side": "n",
+     "x": 230,
+     "y": 300
+    },
+    {
+     "name": "+24V",
+     "side": "s",
+     "x": 170,
+     "y": 440
+    },
+    {
+     "name": "0V",
+     "side": "s",
+     "x": 230,
+     "y": 440
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "type": "box",
+   "x": 310,
+   "y": 300,
+   "w": 120,
+   "h": 140,
+   "label": "-G2",
+   "comment": "",
+   "text": "5V DC 3A\nHDR-30-5",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "L",
+     "side": "n",
+     "x": 330,
+     "y": 300
+    },
+    {
+     "name": "N",
+     "side": "n",
+     "x": 390,
+     "y": 300
+    },
+    {
+     "name": "+5V",
+     "side": "s",
+     "x": 330,
+     "y": 440
+    },
+    {
+     "name": "0V",
+     "side": "s",
+     "x": 390,
+     "y": 440
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "type": "ref",
+   "x": 60,
+   "y": 520,
+   "label": "+24V/=1FA0.F1/1.1",
+   "comment": ""
+  },
+  {
+   "id": "p0",
+   "type": "ref",
+   "x": 60,
+   "y": 580,
+   "label": "0V/=1FA0.F1/1.1",
+   "comment": ""
+  },
+  {
+   "id": "pc",
+   "type": "box",
+   "x": 520,
+   "y": 120,
+   "w": 200,
+   "h": 120,
+   "label": "-A100",
+   "comment": "",
+   "text": "PC LinuxCNC 2.9\nIntel NIC, Touch 1280x800",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "ETH",
+     "side": "s",
+     "x": 620,
+     "y": 240
+    }
+   ]
+  },
+  {
+   "id": "m92",
+   "type": "box",
+   "x": 520,
+   "y": 330,
+   "w": 200,
+   "h": 150,
+   "label": "-A101",
+   "comment": "",
+   "text": "Mesa 7i92T\n10.10.10.10",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "ETH",
+     "side": "n",
+     "x": 620,
+     "y": 330
+    },
+    {
+     "name": "5V",
+     "side": "w",
+     "x": 520,
+     "y": 380
+    },
+    {
+     "name": "GND",
+     "side": "w",
+     "x": 520,
+     "y": 440
+    },
+    {
+     "name": "P2",
+     "side": "s",
+     "x": 620,
+     "y": 480
+    }
+   ]
+  },
+  {
+   "id": "m77",
+   "type": "box",
+   "x": 520,
+   "y": 560,
+   "w": 260,
+   "h": 220,
+   "label": "-A102",
+   "comment": "",
+   "text": "Mesa 7i77\n6x analog + ENA, 6x encoder\n32 IN / 16 OUT",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "P2",
+     "side": "n",
+     "x": 620,
+     "y": 560
+    },
+    {
+     "name": "FIELD+",
+     "side": "w",
+     "x": 520,
+     "y": 600
+    },
+    {
+     "name": "FIELD-",
+     "side": "w",
+     "x": 520,
+     "y": 650
+    },
+    {
+     "name": "LOGIC+5V",
+     "side": "w",
+     "x": 520,
+     "y": 720
+    },
+    {
+     "name": "EXP",
+     "side": "e",
+     "x": 780,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "id": "m84",
+   "type": "box",
+   "x": 900,
+   "y": 560,
+   "w": 220,
+   "h": 220,
+   "label": "-A103",
+   "comment": "",
+   "text": "Mesa 7i84\n32 IN / 16 OUT",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "EXP",
+     "side": "w",
+     "x": 900,
+     "y": 700
+    },
+    {
+     "name": "FIELD+",
+     "side": "n",
+     "x": 960,
+     "y": 560
+    },
+    {
+     "name": "FIELD-",
+     "side": "n",
+     "x": 1040,
+     "y": 560
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "l:1",
+    "f10:1"
+   ]
+  },
+  {
+   "nodes": [
+    "f10:2",
+    "g1:L"
+   ]
+  },
+  {
+   "nodes": [
+    "n:1",
+    "g1:N",
+    "g2:N"
+   ],
+   "name": "N"
+  },
+  {
+   "nodes": [
+    "l:1",
+    "f11:1"
+   ]
+  },
+  {
+   "nodes": [
+    "f11:2",
+    "g2:L"
+   ]
+  },
+  {
+   "nodes": [
+    "g1:+24V",
+    "p24:1",
+    "m77:FIELD+",
+    "m84:FIELD+"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "g1:0V",
+    "p0:1",
+    "m77:FIELD-",
+    "m84:FIELD-",
+    "g2:0V"
+   ],
+   "name": "0V"
+  },
+  {
+   "nodes": [
+    "g2:+5V",
+    "m92:5V",
+    "m77:LOGIC+5V"
+   ],
+   "name": "+5V"
+  },
+  {
+   "nodes": [
+    "pc:ETH",
+    "m92:ETH"
+   ],
+   "name": "Ethernet CAT6"
+  },
+  {
+   "nodes": [
+    "m92:P2",
+    "m77:P2"
+   ],
+   "name": "DB25 / IDC (Mesa)"
+  },
+  {
+   "nodes": [
+    "m77:EXP",
+    "m84:EXP"
+   ],
+   "name": "smart serial CAT5"
+  }
+ ],
+ "texts": [
+  {
+   "x": 1345,
+   "y": 40,
+   "text": "1 Absicherung Netzteile / PSU protection"
+  },
+  {
+   "x": 1345,
+   "y": 100,
+   "text": "2 24V Feld-Versorgung / field supply"
+  },
+  {
+   "x": 1345,
+   "y": 160,
+   "text": "3 5V Logik + Geber / logic + encoders"
+  },
+  {
+   "x": 1345,
+   "y": 220,
+   "text": "4 Steuerungs-PC / control PC"
+  },
+  {
+   "x": 1345,
+   "y": 280,
+   "text": "5 Mesa Karten / Mesa boards"
+  },
+  {
+   "x": 40,
+   "y": 940,
+   "text": "Ersetzt den ungeregelten 24V-Gleichrichter =1FA0.M1-V1 und die Steuerung SINUMERIK 810M (-A2). 0V der 5V- und 24V-Versorgung nach Mesa-Handbuch verbinden/trennen."
+  }
+ ],
+ "uncertain": [
+  "new design; Mesa connector/TB numbers per Mesa manuals",
+  "0V bonding between 5V and 24V per Mesa recommendation"
+ ]
+}

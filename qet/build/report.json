@@ -3,7 +3,7 @@
   {
    "page": 31,
    "folio": 2,
-   "ops": 302,
+   "ops": 301,
    "dropped": [],
    "uncertain": [
     "Overview sheet: all power lines are 3-phase single-line; contacts/breakers drawn as single symbols",
@@ -313,7 +313,7 @@
   {
    "page": 42,
    "folio": 13,
-   "ops": 308,
+   "ops": 307,
    "dropped": [],
    "uncertain": [
     "-A2 internals (NC-ON contact and lines ending at 'NC-ON') simplified: contact type and termination unclear; modelled as mech_no + small 'NC-ON' box",
@@ -374,7 +374,7 @@
   {
    "page": 44,
    "folio": 15,
-   "ops": 371,
+   "ops": 369,
    "dropped": [],
    "uncertain": [
     "left reference printed '2L+/8.4' or '2L+/6.4' (new scan glyph looks closed, like 8); 6.4 kept since p43 (Blatt 6) points to 2L+/7.4",
@@ -1073,7 +1073,7 @@
   {
    "page": 69,
    "folio": 40,
-   "ops": 388,
+   "ops": 378,
    "dropped": [],
    "uncertain": [
     "SCAN IS UPSIDE DOWN: qet/scans/r150/p-69.jpg is rotated 180 deg; all coordinates here refer to the 180-deg-rotated (truly upright) image, i.e. x' = 1719 - x, y' = 1208 - y of the r150 file",
@@ -1134,7 +1134,7 @@
   {
    "page": 71,
    "folio": 42,
-   "ops": 211,
+   "ops": 208,
    "dropped": [],
    "uncertain": [
     "Left supply reference read '1L1...3/=1FG0.D1/1.6' (last digit 6/8 unclear); split into one ref per phase. 1L1..3 lines end bare at x~643 (refs added with phase name only)",
@@ -1228,7 +1228,7 @@
   {
    "page": 74,
    "folio": 45,
-   "ops": 296,
+   "ops": 286,
    "dropped": [],
    "uncertain": [
     "-X141.2 pin numbers of bl/rs/gr wires read as 8, 10, 5 (still poorly legible on new scan); 21 is clear",
@@ -1318,6 +1318,207 @@
      "2 Belegung Stecker +1DU1-X1 22.02.90 Nelwek",
      "3 1FV2.M1-B1 war Schlie\u00dfer 05.04.90 Nelwek",
      "4 X511/X512 entf. X530 neu 05.04.90 Nelwek 014232"
+    ]
+   }
+  },
+  {
+   "page": 101,
+   "folio": 48,
+   "ops": 128,
+   "dropped": [],
+   "uncertain": [
+    "new design: K10 terminal names follow the common S11/S12/S21/S22/S33/S34 scheme \u2013 check the chosen module",
+    "two of the three E-stop poles used; third pole spare",
+    "door switch contact type (NC) to verify"
+   ],
+   "sheet": {
+    "plant": "=1FA0.F1",
+    "location": "+1FL1",
+    "blatt": "1",
+    "of": "1",
+    "title_de": "SICHERHEITSKREIS NOT-AUS / T\u00dcR (NEU)",
+    "title_en": "safety circuit e-stop / door (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
+    ]
+   }
+  },
+  {
+   "page": 102,
+   "folio": 49,
+   "ops": 92,
+   "dropped": [],
+   "uncertain": [
+    "new design; Mesa connector/TB numbers per Mesa manuals",
+    "0V bonding between 5V and 24V per Mesa recommendation"
+   ],
+   "sheet": {
+    "plant": "=1FA0.G1",
+    "location": "+1FL1",
+    "blatt": "1",
+    "of": "1",
+    "title_de": "STROMVERSORGUNG 24V / 5V, MESA-\u00dcBERSICHT (NEU)",
+    "title_en": "power supply 24V / 5V, Mesa overview (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
+    ]
+   }
+  },
+  {
+   "page": 103,
+   "folio": 50,
+   "ops": 65,
+   "dropped": [],
+   "uncertain": [
+    "generated from docs/io-map.csv",
+    "whether 7i77 ENA may switch RFG directly [TBD-M]; else interposing relays"
+   ],
+   "sheet": {
+    "plant": "=1FA0.F2",
+    "location": "+1FL1",
+    "blatt": "1",
+    "of": "1",
+    "title_de": "SOLLWERTE / REGLERFREIGABE 7i77 (NEU)",
+    "title_en": "setpoints / drive enables 7i77 (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
+    ]
+   }
+  },
+  {
+   "page": 104,
+   "folio": 51,
+   "ops": 117,
+   "dropped": [],
+   "uncertain": [
+    "generated from docs/io-map.csv (duplicate +5V/0V pins collapsed)",
+    "handwheel signal level [TBD-M]"
+   ],
+   "sheet": {
+    "plant": "=1FA0.F2",
+    "location": "+1FL1",
+    "blatt": "2",
+    "of": "2",
+    "title_de": "GEBER 7i77 (NEU)",
+    "title_en": "encoders 7i77 (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
+    ]
+   }
+  },
+  {
+   "page": 105,
+   "folio": 52,
+   "ops": 70,
+   "dropped": [],
+   "uncertain": [
+    "generated from docs/io-map.csv \u2013 change the map, not this sheet",
+    "input polarity [POL] per hal/hw/mesa.hal still to verify"
+   ],
+   "sheet": {
+    "plant": "=1FA0.F3",
+    "location": "+1FL1",
+    "blatt": "1",
+    "of": "3",
+    "title_de": "EING\u00c4NGE 7i77 E0.0\u2013E1.7 (NEU)",
+    "title_en": "inputs 7i77 E0.0\u2013E1.7 (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
+    ]
+   }
+  },
+  {
+   "page": 106,
+   "folio": 53,
+   "ops": 70,
+   "dropped": [],
+   "uncertain": [
+    "generated from docs/io-map.csv \u2013 change the map, not this sheet",
+    "input polarity [POL] per hal/hw/mesa.hal still to verify"
+   ],
+   "sheet": {
+    "plant": "=1FA0.F3",
+    "location": "+1FL1",
+    "blatt": "2",
+    "of": "3",
+    "title_de": "EING\u00c4NGE 7i77 E2.0\u2013E3.7 (NEU)",
+    "title_en": "inputs 7i77 E2.0\u2013E3.7 (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
+    ]
+   }
+  },
+  {
+   "page": 107,
+   "folio": 54,
+   "ops": 70,
+   "dropped": [],
+   "uncertain": [
+    "generated from docs/io-map.csv \u2013 change the map, not this sheet",
+    "input polarity [POL] per hal/hw/mesa.hal still to verify"
+   ],
+   "sheet": {
+    "plant": "=1FA0.F3",
+    "location": "+1FL1",
+    "blatt": "3",
+    "of": "3",
+    "title_de": "AUSG\u00c4NGE 7i77 A2.x / A0.x (NEU)",
+    "title_en": "outputs 7i77 A2.x / A0.x (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
+    ]
+   }
+  },
+  {
+   "page": 108,
+   "folio": 55,
+   "ops": 70,
+   "dropped": [],
+   "uncertain": [
+    "generated from docs/io-map.csv \u2013 change the map, not this sheet",
+    "input polarity [POL] per hal/hw/mesa.hal still to verify"
+   ],
+   "sheet": {
+    "plant": "=1FA0.F4",
+    "location": "+1FL1",
+    "blatt": "1",
+    "of": "1",
+    "title_de": "BEDIENFELD 7i84 E4.0\u2013E5.7 (NEU)",
+    "title_en": "operating panel 7i84 E4.0\u2013E5.7 (new)",
+    "kind": "Stromlaufplan Retrofit",
+    "date": "2026-12-19",
+    "drawn_by": "Retrofit",
+    "drawing_no": "VMC300/LCNC/RETROFIT",
+    "revisions": [
+     "A Entwurf / draft \u2013 nicht gepr\u00fcft / not verified"
     ]
    }
   }
@@ -1421,6 +1622,8 @@
   "=1FN1.E3-K1",
   "=1FP1.M1-K1",
   "=1FP1.M1-K2",
+  "=1FP1.M1-S1",
+  "=1FP1.M1-S2",
   "=1FP1.M1-S3",
   "=1FP1.M1-S4",
   "=1FP1.M1-V1",
@@ -1435,7 +1638,7 @@
   "=1FV2.U1-A1"
  ],
  "links": {
-  "requested": 34,
+  "requested": 36,
   "dropped": []
  },
  "klemm": [
@@ -1900,9 +2103,332 @@
   "requested": 37,
   "dropped": 0
  },
+ "textlayout": [
+  {
+   "folio": 6,
+   "before": {
+    "symbol": 3,
+    "wire": 6
+   },
+   "after": {
+    "symbol": 3,
+    "wire": 6
+   },
+   "moved": 0,
+   "left": [
+    [
+     "Klemmleiste 220V-Versorgung",
+     "symbol",
+     ""
+    ],
+    [
+     "Steller Hauptantrieb BUH",
+     "symbol",
+     ""
+    ],
+    [
+     "Steller BUS Teilapparat TANI 125",
+     "symbol",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X132.2",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X141.2",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X112.1",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X122.1",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X132.1",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X141.1",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 8,
+   "before": {
+    "wire": 1
+   },
+   "after": {
+    "wire": 1
+   },
+   "moved": 0,
+   "left": [
+    [
+     "=1FA0.E2-L1",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 18,
+   "before": {
+    "wire": 4
+   },
+   "after": {
+    "wire": 4
+   },
+   "moved": 0,
+   "left": [
+    [
+     "+1FL1-X2:41",
+     "wire",
+     ""
+    ],
+    [
+     "+1FL1-X2:41",
+     "wire",
+     ""
+    ],
+    [
+     "+1FL1-X2:51",
+     "wire",
+     ""
+    ],
+    [
+     "+1FL1-X2:31",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 25,
+   "before": {
+    "wire": 1
+   },
+   "after": {
+    "wire": 1
+   },
+   "moved": 0,
+   "left": [
+    [
+     "+1FU1-X132.1:1",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 27,
+   "before": {
+    "wire": 1
+   },
+   "after": {
+    "wire": 1
+   },
+   "moved": 0,
+   "left": [
+    [
+     "+1FU1-X50:4",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 28,
+   "before": {
+    "wire": 4
+   },
+   "after": {
+    "wire": 4
+   },
+   "moved": 0,
+   "left": [
+    [
+     "+1FL1-X11:15",
+     "wire",
+     ""
+    ],
+    [
+     "+1FL1-X11:14",
+     "wire",
+     ""
+    ],
+    [
+     "+1FL1-X11:17",
+     "wire",
+     ""
+    ],
+    [
+     "+1FL1-X11:16",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 29,
+   "before": {
+    "symbol": 2,
+    "wire": 2
+   },
+   "after": {
+    "symbol": 2,
+    "wire": 2
+   },
+   "moved": 0,
+   "left": [
+    [
+     "=1FA0.M1+1FP1-X121.1:12",
+     "symbol",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X121.1:14",
+     "symbol",
+     ""
+    ],
+    [
+     "+1FU1-X50:5",
+     "wire",
+     ""
+    ],
+    [
+     "+1FU1-X50:5",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 42,
+   "before": {
+    "wire": 3
+   },
+   "after": {
+    "wire": 3
+   },
+   "moved": 0,
+   "left": [
+    [
+     "+1FU1-X10:L1",
+     "wire",
+     ""
+    ],
+    [
+     "+1FU1-X10:L2",
+     "wire",
+     ""
+    ],
+    [
+     "+1FU1-X10:L3",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 44,
+   "before": {
+    "symbol": 5,
+    "wire": 6
+   },
+   "after": {
+    "symbol": 5,
+    "wire": 6
+   },
+   "moved": 0,
+   "left": [
+    [
+     "=1FA0.M1+1FP1-X111.2:12",
+     "symbol",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X111.2:12",
+     "symbol",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X111.2:12",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X111.2:12",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X111.2:12",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X111.2:12",
+     "wire",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X111.2:5",
+     "symbol",
+     ""
+    ],
+    [
+     "=1FA0.M1+1FP1-X111.2:14",
+     "symbol",
+     ""
+    ],
+    [
+     "+1FU1-X112.2:4",
+     "symbol",
+     ""
+    ],
+    [
+     "+1FU1-X112.2:4",
+     "wire",
+     ""
+    ],
+    [
+     "+1FU1-X112.2:12?",
+     "wire",
+     ""
+    ]
+   ]
+  },
+  {
+   "folio": 45,
+   "before": {
+    "wire": 1
+   },
+   "after": {
+    "wire": 1
+   },
+   "moved": 0,
+   "left": [
+    [
+     "shield X141.2 cable",
+     "wire",
+     ""
+    ]
+   ]
+  }
+ ],
  "parts": {
   "tags": 144,
-  "matched": 110,
+  "matched": 112,
   "unmatched": [
    "=1FA0.M1-A5",
    "=1FA0.M1-A7",
@@ -1925,8 +2451,6 @@
    "=1FD1.M1-S1",
    "=1FD1.M1-Y1",
    "=1FH1.M1-B1",
-   "=1FP1.M1-S1",
-   "=1FP1.M1-S2",
    "=1FR1.M1-B1",
    "=1FR1.M1-B2",
    "=1FR1.M1-S1",

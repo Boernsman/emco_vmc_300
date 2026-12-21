@@ -6,45 +6,45 @@
 <description>
 <rect x="0" y="0" width="530" height="160" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
 <line x1="70" y1="-10" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="71" y="7" text="X9:1.1 M" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="73" y="25.2" text="X9:1.1 M" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="90" y1="-10" x2="90" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="91" y="7" text="X9:2.1 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="93" y="33.9" text="X9:2.1 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="110" y1="-10" x2="110" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="111" y="7" text="X9:3.1 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="113" y="33.9" text="X9:3.1 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="130" y1="-10" x2="130" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="131" y="7" text="X9:4.1 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="133" y="33.9" text="X9:4.1 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="150" y1="-10" x2="150" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="151" y="7" text="X9:5.1 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="153" y="33.9" text="X9:5.1 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="170" y1="-10" x2="170" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="171" y="7" text="X9:6.1 +10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="173" y="33.9" text="X9:6.1 +10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="190" y1="-10" x2="190" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="191" y="7" text="X9:7.1 -10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="193" y="33.9" text="X9:7.1 -10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="210" y1="-10" x2="210" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="211" y="7" text="X9:8.1 IF" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="213" y="28.099999999999998" text="X9:8.1 IF" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="220" y1="-10" x2="220" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="221" y="7" text="X9:9.1 Bb" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="223" y="28.099999999999998" text="X9:9.1 Bb" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="240" y1="-10" x2="240" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="241" y="7" text="X9:10.1 FI" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="243" y="31.0" text="X9:10.1 FI" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="300" y1="-10" x2="300" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="301" y="7" text="X9:1.2 M" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="303" y="25.2" text="X9:1.2 M" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="320" y1="-10" x2="320" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="321" y="7" text="X9:2.2 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="323" y="33.9" text="X9:2.2 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="340" y1="-10" x2="340" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="341" y="7" text="X9:3.2 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="343" y="33.9" text="X9:3.2 -15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="360" y1="-10" x2="360" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="361" y="7" text="X9:4.2 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="363" y="33.9" text="X9:4.2 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="380" y1="-10" x2="380" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="381" y="7" text="X9:5.2 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="383" y="33.9" text="X9:5.2 +15V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="400" y1="-10" x2="400" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="401" y="7" text="X9:6.2 +10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="403" y="33.9" text="X9:6.2 +10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="410" y1="-10" x2="410" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="411" y="7" text="X9:7.2 -10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="413" y="33.9" text="X9:7.2 -10V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="430" y1="-10" x2="430" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="431" y="7" text="X9:8.2 IF" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="433" y="28.099999999999998" text="X9:8.2 IF" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="450" y1="-10" x2="450" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="451" y="7" text="X9:9.2 Bb" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="453" y="28.099999999999998" text="X9:9.2 Bb" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="470" y1="-10" x2="470" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-<text x="471" y="7" text="X9:10.2 FI" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="473" y="31.0" text="X9:10.2 FI" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="270"/>
 <line x1="110" y1="160" x2="110" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
 <text x="111" y="158" text="X8:9" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <line x1="180" y1="160" x2="180" y2="170" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>

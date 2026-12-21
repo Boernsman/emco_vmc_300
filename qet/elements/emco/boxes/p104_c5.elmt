@@ -1,0 +1,23 @@
+<definition version="0.100.0" type="element" link_type="simple" width="140" height="140" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{7d7642b7-d811-0081-a28e-73260fcd95ba}"/>
+<names><name lang="en">Device p104_c5</name><name lang="de">Gerät p104_c5</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="120" height="120" rx="0" ry="0" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="20" y1="-10" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="21" y="7" text="A1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="50" y1="-10" x2="50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="51" y="7" text="B1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="80" y1="-10" x2="80" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="81" y="7" text="+1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="110" y1="-10" x2="110" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="111" y="7" text="2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="28" text="Handrad 6FC9320-5DA" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{fec9fb37-06f6-af22-6413-abe7c28f4220}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="132" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{6db8bb63-5a37-494a-36d2-ad68985e58aa}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{8d6f77b4-2818-e81e-99d9-b66e39a869a6}" name="A1" x="20" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{1dc5e418-debf-0226-a101-9d4becb5f8f3}" name="B1" x="50" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{c362cf6b-8be8-af8d-426c-83323b95f6c5}" name="+1" x="80" y="-10" orientation="n" type="Generic"/>
+<terminal uuid="{cbd9447f-c251-0643-4177-6ee0b929f01b}" name="2" x="110" y="-10" orientation="n" type="Generic"/>
+</description>
+</definition>

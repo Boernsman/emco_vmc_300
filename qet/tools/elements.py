@@ -72,7 +72,7 @@ def definition(name_en, name_de, parts, terms, box, link="simple", kind=None, se
     if labels:
         lx, ly = label_pos
         dts += DT(lx, ly, "label", 7, seed)
-        cx, cy = comment_pos if comment_pos else (lx, ly + 9)
+        cx, cy = comment_pos if comment_pos else (lx, ly + 11)
         dts += DT(cx, cy, "comment", 5, seed)
     body = "\n".join(parts) + "\n" + dts + "\n" + "\n".join(TERM(x, y, o, n, seed) for x, y, o, n in terms)
     return (f'<definition version="0.100.0" type="element" link_type="{link}" width="{w}" height="{h}" hotspot_x="{hx}" hotspot_y="{hy}">\n'
@@ -221,12 +221,12 @@ sym("trafo3", "Transformer 3-phase", "Transformator 3-phasig",
     (-30, -30, 90, 30), label_pos=(26, -24))
 # --- terminals / connectors / earth --------------------------------------
 sym("terminal", "Terminal", "Klemme", [L(0, -10, 0, -3), L(0, 3, 0, 10), C(0, 0, 6)],
-    [(0, -10, "n", "1"), (0, 10, "s", "2")], (-10, -10, 40, 10), "terminal", label_pos=(5, -10), comment_pos=(5, -2))
+    [(0, -10, "n", "1"), (0, 10, "s", "2")], (-10, -10, 40, 10), "terminal", label_pos=(5, -10), comment_pos=(5, 1))
 sym("tb_term", "Terminal (terminal plan)", "Klemme (Klemmenplan)", [L(-10, 0, -3, 0), L(3, 0, 10, 0), C(0, 0, 6)],
     [(-10, 0, "w", "1"), (10, 0, "e", "2")], (-10, -8, 60, 8), "terminal", label_pos=(13, -7), comment_pos=(13, 20))
 sym("pin", "Plug connector pin", "Steckverbinder-Kontakt",
     [L(0, -10, 0, -2), A(-5, -6, 10, 8, 180, 180), L(0, 2, 0, 10), L(-1, 2, 1, 2)],
-    [(0, -10, "n", "1"), (0, 10, "s", "2")], (-10, -10, 50, 10), "simple", label_pos=(6, -10), comment_pos=(6, -2))
+    [(0, -10, "n", "1"), (0, 10, "s", "2")], (-10, -10, 50, 10), "simple", label_pos=(6, -10), comment_pos=(6, 1))
 sym("pe", "Protective earth", "Schutzleiter/Erde", [L(0, -10, 0, 0), L(-8, 0, 8, 0), L(-5, 3, 5, 3), L(-2, 6, 2, 6)],
     [(0, -10, "n", "PE")], (-10, -10, 30, 10), "simple", label_pos=(10, -4))
 sym("gnd", "Chassis / signal ground", "Masse", [L(0, -10, 0, 0), L(-8, 0, 8, 0), L(-8, 0, -11, 5), L(0, 0, -3, 5), L(8, 0, 5, 5)],
@@ -234,7 +234,7 @@ sym("gnd", "Chassis / signal ground", "Masse", [L(0, -10, 0, 0), L(-8, 0, 8, 0),
 sym("junction", "Junction", "Verbindungspunkt", [C(0, 0, 3, ST_FILL)], [(0, 0, "n", "1")], (-2, -2, 2, 2), "simple", labels=False)
 # --- off-sheet references (plain arrows carrying the original reference text)
 sym("ref", "Sheet reference arrow", "Blattverweis", [L(-10, 0, 0, 0), P([(0, -4), (0, 4), (8, 0)])],
-    [(-10, 0, "w", "1")], (-10, -10, 60, 10), "simple", label_pos=(10, -6), comment_pos=(10, 3))
+    [(-10, 0, "w", "1")], (-10, -10, 60, 10), "simple", label_pos=(10, -6), comment_pos=(10, 5))
 # --- unlinked variants of slave contacts (used when no master exists in the project)
 for _k in ["no", "nc", "co", "no_power3"]:
     _s = dict(SYMBOLS[_k]); _s["link"] = "simple"; _s["kind"] = None; _s["en"] += " (standalone)"; _s["de"] += " (einzeln)"
@@ -251,18 +251,31 @@ def terminal_names(key):
     return [t[3] for t in SYMBOLS[key]["terms"]]
 
 
+PIN_CH_W = 2.9      # scene px per character of a 4 pt pin name
+
+
 def box_element(key, w, h, pins, inner_text="", dashed=False, symbol=None):
     """Generic device box. Origin = top-left corner. pins: list of dict(name, side n|s|e|w, offset).
     offset is along the side from the top/left corner, snapped to 10. Stubs are 10 px long."""
     parts = [R(0, 0, w, h, ST_DASH if dashed else ST)]
     terms = []
+    # pin names on a top/bottom side whose pins stand closer than a name is wide are set vertically
+    vertical = set()
+    for side in "ns":
+        offs = sorted((int(round(p["offset"] / 10.0) * 10), p["name"]) for p in pins if p["side"] == side)
+        for (o1, n1), (o2, n2) in zip(offs, offs[1:]):
+            if PIN_CH_W * len(n1) + 3 > o2 - o1:
+                vertical.add(side)
     for p in pins:
         o = int(round(p["offset"] / 10.0) * 10)
         s = p["side"]
         if s == "n":
-            parts.append(L(o, -10, o, 0)); terms.append((o, -10, "n", p["name"])); parts.append(T(o + 1, 7, p["name"], 4))
+            parts.append(L(o, -10, o, 0)); terms.append((o, -10, "n", p["name"]))
+            parts.append(T(o + 3, 2 + PIN_CH_W * len(p["name"]), p["name"], 4, 270) if s in vertical
+                         else T(o + 1, 7, p["name"], 4))
         elif s == "s":
-            parts.append(L(o, h, o, h + 10)); terms.append((o, h + 10, "s", p["name"])); parts.append(T(o + 1, h - 2, p["name"], 4))
+            parts.append(L(o, h, o, h + 10)); terms.append((o, h + 10, "s", p["name"]))
+            parts.append(T(o + 3, h - 2, p["name"], 4, 270) if s in vertical else T(o + 1, h - 2, p["name"], 4))
         elif s == "w":
             parts.append(L(-10, o, 0, o)); terms.append((-10, o, "w", p["name"])); parts.append(T(2, o + 2, p["name"], 4))
         else:
@@ -271,9 +284,14 @@ def box_element(key, w, h, pins, inner_text="", dashed=False, symbol=None):
         cx, cy = w / 2, h / 2
         parts += [R(cx - 12, cy - 10, 24, 20), L(cx - 12, cy + 10, cx + 12, cy - 10), T(cx - 10, cy - 1, "~", 7), T(cx + 3, cy + 8, "=", 7)]
     if inner_text:
-        y = 12
+        y = 12 + (16 if p_has_n(pins) else 0)
+        if "n" in vertical:
+            y = max(y, 12 + int(PIN_CH_W * max(len(p["name"]) for p in pins if p["side"] == "n")))
+        # start right of the names of the pins on the left side
+        wn = [p["name"] for p in pins if p["side"] == "w"]
+        x = 4 + (int(PIN_CH_W * max(len(n) for n in wn)) + 4 if wn else 0)
         for line in inner_text.split("\n")[:6]:
-            parts.append(T(4, y + (16 if p_has_n(pins) else 0), line, 5))
+            parts.append(T(x, y, line, 5))
             y += 7
     box = (-10, -10, w + 10, h + 10)
     return definition("Device " + key, "Gerät " + key, parts, terms, box, "simple", None, seed="emco-box-" + key,

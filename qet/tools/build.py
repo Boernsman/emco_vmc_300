@@ -226,9 +226,18 @@ def page_ops(d, masters):
                 crowded = True; break
         if crowded:
             eid = "$e_" + el["id"]
-            ops += [{"op": "set_element_text", "folio": F, "element": eid, "index": 0, "property": "rotation", "value": "270"},
-                    {"op": "set_element_text", "folio": F, "element": eid, "index": 0, "property": "x", "value": "3"},
-                    {"op": "set_element_text", "folio": F, "element": eid, "index": 0, "property": "y", "value": "-12"}]
+            # text rotation is relative to the element's: all read bottom-to-top on the sheet.
+            # A rotated arrow gets its label past its tip (local x along the arrow).
+            rot = (el.get("rot", 0) or 0) % 360
+            if el["type"] == "ref" and rot == 90:          # pointing down: label below, anchored at its foot
+                tr, tx, ty = 180, 26 + int(LABEL_CH_W * len(el["label"])), 10
+            elif el["type"] == "ref" and rot == 270:       # pointing up: label above
+                tr, tx, ty = 0, 10, -10
+            else:
+                tr, tx, ty = 270, 3, -12
+            ops += [{"op": "set_element_text", "folio": F, "element": eid, "index": 0, "property": "rotation", "value": str(tr)},
+                    {"op": "set_element_text", "folio": F, "element": eid, "index": 0, "property": "x", "value": str(tx)},
+                    {"op": "set_element_text", "folio": F, "element": eid, "index": 0, "property": "y", "value": str(ty)}]
     done = set()
     for n in d["nets"]:
         nodes = n["nodes"]
@@ -257,8 +266,37 @@ def page_ops(d, masters):
             tx = min(tx, HDR + (NCOL - 1) * COLW + 6)
             if len(txt) > 27:
                 txt = wrap(txt.replace(" / ", "\n"), 28)
+        # notes from the scan's title block area (e.g. "OP. F5Z 150") stay above QElectroTech's title block
+        ty = min(ty, HDR + NROW * ROWH - 4 - 14 * (txt.count("\n") + 1))
         ops.append({"op": "add_text", "folio": F, "text": txt, "x": tx, "y": ty})
+    # a ref whose label repeats a free text of the sheet ("siehe Blatt ...") needs no label of its own
+    free = {t["text"] for t in d.get("texts", [])}
+    ops = [o for o in ops if not (o["op"] == "set_label" and o["label"] in free
+                                  and meta["elements"].get(o["element"][3:], {}).get("type") == "ref")]
+    declutter(ops)
     return ops, meta
+
+
+CH_W, LINE_H = 5.6, 14          # scene px per character / per text line (QET default text font)
+LABEL_CH_W = 4.9                # scene px per character of a 7 pt element label
+
+
+def declutter(ops):
+    """Move free texts down until no two of them overlap (wrapped legends, stacked notes)."""
+    texts = sorted((o for o in ops if o["op"] == "add_text"), key=lambda o: (o["y"], o["x"]))
+    placed = []
+    for o in texts:
+        lines = o["text"].split("\n")
+        w = CH_W * max(len(l) for l in lines)
+        h = LINE_H * len(lines)
+        moved = True
+        while moved:
+            moved = False
+            for (x, y, pw, ph) in placed:
+                if o["x"] < x + pw and x < o["x"] + w and o["y"] < y + ph - 2 and y < o["y"] + h - 2:
+                    o["y"] = y + ph
+                    moved = True
+        placed.append((o["x"], o["y"], w, h))
 
 
 def run_edit(project, output, ops, label):
@@ -374,7 +412,8 @@ def cover_ops(pages, n_layout):
         f"  Folio 1          Deckblatt / cover",
         f"  Folio 2–{1 + n_layout}        Anordnungspläne (Scan) / arrangement drawings (scan)" if n_layout else "",
         f"  Folio {first}–{first + len(pages) - 1}      Übersichts- und Stromlaufpläne, neu gezeichnet / circuit diagrams, redrawn",
-        f"  danach / then   Gerätestückliste (neu) / components list, redrawn",
+        f"  danach / then   Retrofit-Entwurf (=1FA0.F1…F4, =1FA0.G1): Sicherheitskreis, Versorgung, Mesa-I/O / retrofit draft",
+        f"                  Gerätestückliste (neu) / components list, redrawn",
         f"                  Klemmenpläne, neu gezeichnet (mit QElectroTech-Klemmleisten) / terminal plans, redrawn",
         (f"                  Anhang A: Blattverzeichnis, Geräteliste (Scan)  ·  Anhang B: Klemmenpläne (Original-Scan)"
          if n_layout else "                  Die Original-Scans sind nicht enthalten / the original scans are not included."),
@@ -557,6 +596,8 @@ def main():
     ap.add_argument("--out", default=os.path.join(QETDIR, "VMC300.qet"))
     ap.add_argument("--no-scans", action="store_true")
     ap.add_argument("--no-klemm", action="store_true")
+    ap.add_argument("--no-retrofit", action="store_true")
+    ap.add_argument("--no-textlayout", action="store_true")
     a = ap.parse_args()
     os.makedirs(BUILD, exist_ok=True)
     E.write_library(ELEMDIR)
@@ -566,9 +607,11 @@ def main():
     with open(os.path.join(BOXDIR, "qet_directory"), "w") as f:
         f.write(E.DIR_XML.format("Device boxes"))
     files = sorted(glob.glob(os.path.join(QETDIR, "pages", "p*.json")))
+    if not a.no_retrofit:
+        files += sorted(glob.glob(os.path.join(QETDIR, "retrofit", "r*.json")))
     if a.only:
         want = {int(x) for x in a.only.split(",")}
-        files = [f for f in files if int(re.findall(r"p(\d+)", os.path.basename(f))[0]) in want]
+        files = [f for f in files if int(re.findall(r"[pr](\d+)", os.path.basename(f))[0]) in want]
     pages = []
     for f in files:
         d = json.load(open(f))
@@ -658,6 +701,13 @@ def main():
         cur = add_scan_group(cur, "Anhang B – Klemmenpläne / terminal diagrams (Scan)",
                              [("klemm", n) for n in range(1, 79) if not is_blank(("klemm", n))], "appB")
     apply_titleblock(cur)
+    # 6) move texts apart that overlap (labels, notes, cross references)
+    if not a.no_textlayout:
+        import textlayout as TL
+        nxt = os.path.join(BUILD, "stage_texts.qet")
+        tl = TL.run(cur, nxt, log=lambda m: print(m, flush=True))
+        report["textlayout"] = tl
+        cleanup(cur); cur = nxt
     shutil.copy(cur, a.out)
     cleanup(cur)
     if PARTS:

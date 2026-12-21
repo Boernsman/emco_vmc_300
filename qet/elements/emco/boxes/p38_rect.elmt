@@ -15,7 +15,7 @@
 <text x="66" y="42" text="+24V" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <line x1="80" y1="110" x2="90" y2="110" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
 <text x="69" y="112" text="GND" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
-<text x="4" y="12" text="rectifier" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="13" y="12" text="rectifier" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
 <dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{c32550ff-2e65-057a-2ce0-1a2ffc618bea}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="172" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{2fbe92cd-20ef-a10f-ba24-d77d41ddaf8b}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
 <terminal uuid="{fca97d40-1254-a354-dfef-393465c955dc}" name="L1" x="-10" y="20" orientation="w" type="Generic"/>
 <terminal uuid="{d6dd9ca0-247d-d56d-8a82-14fdb6b8ec7f}" name="L2" x="-10" y="80" orientation="w" type="Generic"/>

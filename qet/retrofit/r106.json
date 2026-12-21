@@ -1,0 +1,511 @@
+{
+ "pdf_page": 106,
+ "sheet": {
+  "plant": "=1FA0.F3",
+  "location": "+1FL1",
+  "blatt": "2",
+  "of": "3",
+  "title_de": "EINGÄNGE 7i77 E2.0–E3.7 (NEU)",
+  "title_en": "inputs 7i77 E2.0–E3.7 (new)",
+  "kind": "Stromlaufplan Retrofit",
+  "date": "2026-12-19",
+  "drawn_by": "Retrofit",
+  "drawing_no": "VMC300/LCNC/RETROFIT",
+  "revisions": [
+   "A Entwurf / draft – nicht geprüft / not verified"
+  ]
+ },
+ "frame": {
+  "x1": 0,
+  "x8": 1330,
+  "ytop": 0,
+  "ybottom": 960
+ },
+ "elements": [
+  {
+   "id": "m",
+   "type": "box",
+   "x": 60,
+   "y": 40,
+   "w": 200,
+   "h": 850,
+   "label": "-A102",
+   "comment": "",
+   "text": "Mesa 7i77\nEingänge IN16–31\n(TB-Nr. lt. Handbuch)",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "IN16",
+     "side": "e",
+     "x": 260,
+     "y": 90
+    },
+    {
+     "name": "IN17",
+     "side": "e",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "name": "IN18",
+     "side": "e",
+     "x": 260,
+     "y": 190
+    },
+    {
+     "name": "IN19",
+     "side": "e",
+     "x": 260,
+     "y": 240
+    },
+    {
+     "name": "IN20",
+     "side": "e",
+     "x": 260,
+     "y": 290
+    },
+    {
+     "name": "IN21",
+     "side": "e",
+     "x": 260,
+     "y": 340
+    },
+    {
+     "name": "IN22",
+     "side": "e",
+     "x": 260,
+     "y": 390
+    },
+    {
+     "name": "IN23",
+     "side": "e",
+     "x": 260,
+     "y": 440
+    },
+    {
+     "name": "IN24",
+     "side": "e",
+     "x": 260,
+     "y": 490
+    },
+    {
+     "name": "IN25",
+     "side": "e",
+     "x": 260,
+     "y": 540
+    },
+    {
+     "name": "IN26",
+     "side": "e",
+     "x": 260,
+     "y": 590
+    },
+    {
+     "name": "IN27",
+     "side": "e",
+     "x": 260,
+     "y": 640
+    },
+    {
+     "name": "IN28",
+     "side": "e",
+     "x": 260,
+     "y": 690
+    },
+    {
+     "name": "IN29",
+     "side": "e",
+     "x": 260,
+     "y": 740
+    },
+    {
+     "name": "IN30",
+     "side": "e",
+     "x": 260,
+     "y": 790
+    },
+    {
+     "name": "IN31",
+     "side": "e",
+     "x": 260,
+     "y": 840
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "type": "box",
+   "x": 760,
+   "y": 40,
+   "w": 200,
+   "h": 850,
+   "label": "-X02404 (E2–E3)",
+   "comment": "",
+   "text": "Übergabe an\nEMCO-Umsetzer\n(Breakout IDC34)",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "E2.0",
+     "side": "w",
+     "x": 760,
+     "y": 90
+    },
+    {
+     "name": "E2.1",
+     "side": "w",
+     "x": 760,
+     "y": 140
+    },
+    {
+     "name": "E2.2",
+     "side": "w",
+     "x": 760,
+     "y": 190
+    },
+    {
+     "name": "E2.3",
+     "side": "w",
+     "x": 760,
+     "y": 240
+    },
+    {
+     "name": "E2.4",
+     "side": "w",
+     "x": 760,
+     "y": 290
+    },
+    {
+     "name": "E2.5",
+     "side": "w",
+     "x": 760,
+     "y": 340
+    },
+    {
+     "name": "E2.6",
+     "side": "w",
+     "x": 760,
+     "y": 390
+    },
+    {
+     "name": "E2.7",
+     "side": "w",
+     "x": 760,
+     "y": 440
+    },
+    {
+     "name": "E3.0",
+     "side": "w",
+     "x": 760,
+     "y": 490
+    },
+    {
+     "name": "E3.1",
+     "side": "w",
+     "x": 760,
+     "y": 540
+    },
+    {
+     "name": "E3.2",
+     "side": "w",
+     "x": 760,
+     "y": 590
+    },
+    {
+     "name": "E3.3",
+     "side": "w",
+     "x": 760,
+     "y": 640
+    },
+    {
+     "name": "E3.4",
+     "side": "w",
+     "x": 760,
+     "y": 690
+    },
+    {
+     "name": "E3.5",
+     "side": "w",
+     "x": 760,
+     "y": 740
+    },
+    {
+     "name": "E3.6",
+     "side": "w",
+     "x": 760,
+     "y": 790
+    },
+    {
+     "name": "E3.7",
+     "side": "w",
+     "x": 760,
+     "y": 840
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "m:IN16",
+    "c:E2.0"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN17",
+    "c:E2.1"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN18",
+    "c:E2.2"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN19",
+    "c:E2.3"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN20",
+    "c:E2.4"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN21",
+    "c:E2.5"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN22",
+    "c:E2.6"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN23",
+    "c:E2.7"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN24",
+    "c:E3.0"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN25",
+    "c:E3.1"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN26",
+    "c:E3.2"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN27",
+    "c:E3.3"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN28",
+    "c:E3.4"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN29",
+    "c:E3.5"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN30",
+    "c:E3.6"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN31",
+    "c:E3.7"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 300,
+   "y": 64,
+   "text": "E2.0  Teilapp. Ref TANI 125/ fertig TARM 125"
+  },
+  {
+   "x": 990,
+   "y": 82,
+   "text": "X02404 PIN 19"
+  },
+  {
+   "x": 300,
+   "y": 114,
+   "text": "E2.1  Teilapparat Klemmung   TANI 125"
+  },
+  {
+   "x": 990,
+   "y": 132,
+   "text": "X02404 PIN 20"
+  },
+  {
+   "x": 300,
+   "y": 164,
+   "text": "E2.2  Teilapparat Ready Bb   TANI 125"
+  },
+  {
+   "x": 990,
+   "y": 182,
+   "text": "X02404 PIN 21"
+  },
+  {
+   "x": 300,
+   "y": 214,
+   "text": "E2.3  Störung Stromversorgung Antriebe"
+  },
+  {
+   "x": 990,
+   "y": 232,
+   "text": "X02404 PIN 22"
+  },
+  {
+   "x": 300,
+   "y": 264,
+   "text": "E2.4  Ready Bb Achssteller X"
+  },
+  {
+   "x": 990,
+   "y": 282,
+   "text": "X02404 PIN 23"
+  },
+  {
+   "x": 300,
+   "y": 314,
+   "text": "E2.5  Ready Bb Achssteller Y"
+  },
+  {
+   "x": 990,
+   "y": 332,
+   "text": "X02404 PIN 24"
+  },
+  {
+   "x": 300,
+   "y": 364,
+   "text": "E2.6  Ready Bb Achssteller Z"
+  },
+  {
+   "x": 990,
+   "y": 382,
+   "text": "X02404 PIN 25"
+  },
+  {
+   "x": 300,
+   "y": 414,
+   "text": "E2.7  Hauptantrieb Ready Bb"
+  },
+  {
+   "x": 990,
+   "y": 432,
+   "text": "X02404 PIN 26"
+  },
+  {
+   "x": 300,
+   "y": 464,
+   "text": "E3.0  Hauptantrieb n = 0"
+  },
+  {
+   "x": 990,
+   "y": 482,
+   "text": "X02404 PIN 27"
+  },
+  {
+   "x": 300,
+   "y": 514,
+   "text": "E3.1  Reserve / spare"
+  },
+  {
+   "x": 990,
+   "y": 532,
+   "text": "X02404 PIN 28"
+  },
+  {
+   "x": 300,
+   "y": 564,
+   "text": "E3.2  Sicherheitsschaltung Tür"
+  },
+  {
+   "x": 990,
+   "y": 582,
+   "text": "X02404 PIN 29"
+  },
+  {
+   "x": 300,
+   "y": 614,
+   "text": "E3.3  Schwimmerschalter Schmiermittelpumpe"
+  },
+  {
+   "x": 990,
+   "y": 632,
+   "text": "X02404 PIN 30"
+  },
+  {
+   "x": 300,
+   "y": 664,
+   "text": "E3.4  Druckschalter Zentralschmierung"
+  },
+  {
+   "x": 990,
+   "y": 682,
+   "text": "X02404 PIN 31"
+  },
+  {
+   "x": 300,
+   "y": 714,
+   "text": "E3.5  Endschalter Referenzpunkt X-Achse"
+  },
+  {
+   "x": 990,
+   "y": 732,
+   "text": "X02404 PIN 32"
+  },
+  {
+   "x": 300,
+   "y": 764,
+   "text": "E3.6  Endschalter Referenzpunkt Y-Achse"
+  },
+  {
+   "x": 990,
+   "y": 782,
+   "text": "X02404 PIN 33"
+  },
+  {
+   "x": 300,
+   "y": 814,
+   "text": "E3.7  Endschalter Referenzpunkt Z-Achse"
+  },
+  {
+   "x": 990,
+   "y": 832,
+   "text": "X02404 PIN 34"
+  }
+ ],
+ "uncertain": [
+  "generated from docs/io-map.csv – change the map, not this sheet",
+  "input polarity [POL] per hal/hw/mesa.hal still to verify"
+ ]
+}

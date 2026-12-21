@@ -1,0 +1,511 @@
+{
+ "pdf_page": 108,
+ "sheet": {
+  "plant": "=1FA0.F4",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "BEDIENFELD 7i84 E4.0–E5.7 (NEU)",
+  "title_en": "operating panel 7i84 E4.0–E5.7 (new)",
+  "kind": "Stromlaufplan Retrofit",
+  "date": "2026-12-19",
+  "drawn_by": "Retrofit",
+  "drawing_no": "VMC300/LCNC/RETROFIT",
+  "revisions": [
+   "A Entwurf / draft – nicht geprüft / not verified"
+  ]
+ },
+ "frame": {
+  "x1": 0,
+  "x8": 1330,
+  "ytop": 0,
+  "ybottom": 960
+ },
+ "elements": [
+  {
+   "id": "m",
+   "type": "box",
+   "x": 60,
+   "y": 40,
+   "w": 200,
+   "h": 850,
+   "label": "-A103",
+   "comment": "",
+   "text": "Mesa 7i84\nEingänge IN0–15\n(TB-Nr. lt. Handbuch)",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "IN00",
+     "side": "e",
+     "x": 260,
+     "y": 90
+    },
+    {
+     "name": "IN01",
+     "side": "e",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "name": "IN02",
+     "side": "e",
+     "x": 260,
+     "y": 190
+    },
+    {
+     "name": "IN03",
+     "side": "e",
+     "x": 260,
+     "y": 240
+    },
+    {
+     "name": "IN04",
+     "side": "e",
+     "x": 260,
+     "y": 290
+    },
+    {
+     "name": "IN05",
+     "side": "e",
+     "x": 260,
+     "y": 340
+    },
+    {
+     "name": "IN06",
+     "side": "e",
+     "x": 260,
+     "y": 390
+    },
+    {
+     "name": "IN07",
+     "side": "e",
+     "x": 260,
+     "y": 440
+    },
+    {
+     "name": "IN08",
+     "side": "e",
+     "x": 260,
+     "y": 490
+    },
+    {
+     "name": "IN09",
+     "side": "e",
+     "x": 260,
+     "y": 540
+    },
+    {
+     "name": "IN10",
+     "side": "e",
+     "x": 260,
+     "y": 590
+    },
+    {
+     "name": "IN11",
+     "side": "e",
+     "x": 260,
+     "y": 640
+    },
+    {
+     "name": "IN12",
+     "side": "e",
+     "x": 260,
+     "y": 690
+    },
+    {
+     "name": "IN13",
+     "side": "e",
+     "x": 260,
+     "y": 740
+    },
+    {
+     "name": "IN14",
+     "side": "e",
+     "x": 260,
+     "y": 790
+    },
+    {
+     "name": "IN15",
+     "side": "e",
+     "x": 260,
+     "y": 840
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "type": "box",
+   "x": 760,
+   "y": 40,
+   "w": 200,
+   "h": 850,
+   "label": "-X02405 (E4–E5)",
+   "comment": "",
+   "text": "Übergabe an\nEMCO-Umsetzer\n(Breakout IDC34)",
+   "dashed": true,
+   "pins": [
+    {
+     "name": "E4.0",
+     "side": "w",
+     "x": 760,
+     "y": 90
+    },
+    {
+     "name": "E4.1",
+     "side": "w",
+     "x": 760,
+     "y": 140
+    },
+    {
+     "name": "E4.2",
+     "side": "w",
+     "x": 760,
+     "y": 190
+    },
+    {
+     "name": "E4.3",
+     "side": "w",
+     "x": 760,
+     "y": 240
+    },
+    {
+     "name": "E4.4",
+     "side": "w",
+     "x": 760,
+     "y": 290
+    },
+    {
+     "name": "E4.5",
+     "side": "w",
+     "x": 760,
+     "y": 340
+    },
+    {
+     "name": "E4.6",
+     "side": "w",
+     "x": 760,
+     "y": 390
+    },
+    {
+     "name": "E4.7",
+     "side": "w",
+     "x": 760,
+     "y": 440
+    },
+    {
+     "name": "E5.0",
+     "side": "w",
+     "x": 760,
+     "y": 490
+    },
+    {
+     "name": "E5.1",
+     "side": "w",
+     "x": 760,
+     "y": 540
+    },
+    {
+     "name": "E5.2",
+     "side": "w",
+     "x": 760,
+     "y": 590
+    },
+    {
+     "name": "E5.3",
+     "side": "w",
+     "x": 760,
+     "y": 640
+    },
+    {
+     "name": "E5.4",
+     "side": "w",
+     "x": 760,
+     "y": 690
+    },
+    {
+     "name": "E5.5",
+     "side": "w",
+     "x": 760,
+     "y": 740
+    },
+    {
+     "name": "E5.6",
+     "side": "w",
+     "x": 760,
+     "y": 790
+    },
+    {
+     "name": "E5.7",
+     "side": "w",
+     "x": 760,
+     "y": 840
+    }
+   ]
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "m:IN00",
+    "c:E4.0"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN01",
+    "c:E4.1"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN02",
+    "c:E4.2"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN03",
+    "c:E4.3"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN04",
+    "c:E4.4"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN05",
+    "c:E4.5"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN06",
+    "c:E4.6"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN07",
+    "c:E4.7"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN08",
+    "c:E5.0"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN09",
+    "c:E5.1"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN10",
+    "c:E5.2"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN11",
+    "c:E5.3"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN12",
+    "c:E5.4"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN13",
+    "c:E5.5"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN14",
+    "c:E5.6"
+   ]
+  },
+  {
+   "nodes": [
+    "m:IN15",
+    "c:E5.7"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 300,
+   "y": 64,
+   "text": "E4.0  BEDIENFELD"
+  },
+  {
+   "x": 990,
+   "y": 82,
+   "text": "X02405 PIN 3"
+  },
+  {
+   "x": 300,
+   "y": 114,
+   "text": "E4.1  BEDIENFELD"
+  },
+  {
+   "x": 990,
+   "y": 132,
+   "text": "X02405 PIN 4"
+  },
+  {
+   "x": 300,
+   "y": 164,
+   "text": "E4.2  BEDIENFELD"
+  },
+  {
+   "x": 990,
+   "y": 182,
+   "text": "X02405 PIN 5"
+  },
+  {
+   "x": 300,
+   "y": 214,
+   "text": "E4.3  BEDIENFELD"
+  },
+  {
+   "x": 990,
+   "y": 232,
+   "text": "X02405 PIN 6"
+  },
+  {
+   "x": 300,
+   "y": 264,
+   "text": "E4.4  BEDIENFELD Taste Belade-start  (FREI)"
+  },
+  {
+   "x": 990,
+   "y": 282,
+   "text": "X02405 PIN 7"
+  },
+  {
+   "x": 300,
+   "y": 314,
+   "text": "E4.5  BEDIENFELD Schlüsselschalter"
+  },
+  {
+   "x": 990,
+   "y": 332,
+   "text": "X02405 PIN 8"
+  },
+  {
+   "x": 300,
+   "y": 364,
+   "text": "E4.6  BEDIENFELD Taste AUX - OFF"
+  },
+  {
+   "x": 990,
+   "y": 382,
+   "text": "X02405 PIN 9"
+  },
+  {
+   "x": 300,
+   "y": 414,
+   "text": "E4.7  BEDIENFELD Taste AUX - ON"
+  },
+  {
+   "x": 990,
+   "y": 432,
+   "text": "X02405 PIN 10"
+  },
+  {
+   "x": 300,
+   "y": 464,
+   "text": "E5.0  BEDIENFELD"
+  },
+  {
+   "x": 990,
+   "y": 482,
+   "text": "X02405 PIN 11"
+  },
+  {
+   "x": 300,
+   "y": 514,
+   "text": "E5.1  BEDIENFELD Cycle-Start od. Türautomatik"
+  },
+  {
+   "x": 990,
+   "y": 532,
+   "text": "X02405 PIN 12"
+  },
+  {
+   "x": 300,
+   "y": 564,
+   "text": "E5.2  BEDIENFELD Cycle-Start od. Türautomatik"
+  },
+  {
+   "x": 990,
+   "y": 582,
+   "text": "X02405 PIN 13"
+  },
+  {
+   "x": 300,
+   "y": 614,
+   "text": "E5.3  BEDIENFELD Overrideschalter Signal A"
+  },
+  {
+   "x": 990,
+   "y": 632,
+   "text": "X02405 PIN 14"
+  },
+  {
+   "x": 300,
+   "y": 664,
+   "text": "E5.4  BEDIENFELD Overrideschalter Signal B"
+  },
+  {
+   "x": 990,
+   "y": 682,
+   "text": "X02405 PIN 15"
+  },
+  {
+   "x": 300,
+   "y": 714,
+   "text": "E5.5  BEDIENFELD Overrideschalter Signal C"
+  },
+  {
+   "x": 990,
+   "y": 732,
+   "text": "X02405 PIN 16"
+  },
+  {
+   "x": 300,
+   "y": 764,
+   "text": "E5.6  BEDIENFELD Overrideschalter Signal D"
+  },
+  {
+   "x": 990,
+   "y": 782,
+   "text": "X02405 PIN 17"
+  },
+  {
+   "x": 300,
+   "y": 814,
+   "text": "E5.7  BEDIENFELD Overrideschalter Signal E"
+  },
+  {
+   "x": 990,
+   "y": 832,
+   "text": "X02405 PIN 18"
+  }
+ ],
+ "uncertain": [
+  "generated from docs/io-map.csv – change the map, not this sheet",
+  "input polarity [POL] per hal/hw/mesa.hal still to verify"
+ ]
+}

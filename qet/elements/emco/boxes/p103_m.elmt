@@ -1,0 +1,74 @@
+<definition version="0.100.0" type="element" link_type="simple" width="240" height="820" hotspot_x="10" hotspot_y="10">
+<uuid uuid="{6ff6d0f4-bd81-ac63-f470-f00be44c31f1}"/>
+<names><name lang="en">Device p103_m</name><name lang="de">Gerät p103_m</name></names>
+
+<informations>EMCO VMC300 redraw library (generated)</informations>
+<description>
+<rect x="0" y="0" width="220" height="800" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+<line x1="220" y1="40" x2="230" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="42" text="AOUT0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="70" x2="230" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="72" text="AGND0" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="110" x2="230" y2="110" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="112" text="ENA0+" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="140" x2="230" y2="140" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="142" text="ENA0-" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="190" x2="230" y2="190" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="192" text="AOUT1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="220" x2="230" y2="220" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="222" text="AGND1" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="260" x2="230" y2="260" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="262" text="ENA1+" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="290" x2="230" y2="290" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="292" text="ENA1-" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="340" x2="230" y2="340" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="342" text="AOUT2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="370" x2="230" y2="370" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="372" text="AGND2" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="400" x2="230" y2="400" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="402" text="ENA2+" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="440" x2="230" y2="440" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="442" text="ENA2-" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="480" x2="230" y2="480" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="482" text="AOUT3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="520" x2="230" y2="520" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="522" text="AGND3" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="550" x2="230" y2="550" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="552" text="ENA3+" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="590" x2="230" y2="590" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="592" text="ENA3-" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="630" x2="230" y2="630" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="632" text="AOUT5" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="670" x2="230" y2="670" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="672" text="AGND5" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="700" x2="230" y2="700" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="702" text="ENA5+" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<line x1="220" y1="730" x2="230" y2="730" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+<text x="203" y="732" text="ENA5-" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="12" text="Mesa 7i77" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="19" text="Analog TB" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="26" text="(ENA: Kontakt" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<text x="4" y="33" text="oder Koppelrelais)" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" color="#000000" rotation="0"/>
+<dynamic_text x="0" y="-24" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{3541c43c-2244-fb93-553f-957509589971}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>label</info_name></dynamic_text><dynamic_text x="0" y="812" z="10" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="true" text_from="ElementInfo" uuid="{96bac287-f25e-2a4e-a0e7-7b7f550dc129}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular"><text></text><info_name>comment</info_name></dynamic_text>
+<terminal uuid="{6f1cf303-b4bc-6b87-196e-6d7a6d26a760}" name="AOUT0" x="230" y="40" orientation="e" type="Generic"/>
+<terminal uuid="{655820b6-cb09-bb10-926d-04bc23094b0b}" name="AGND0" x="230" y="70" orientation="e" type="Generic"/>
+<terminal uuid="{522dc86a-b3c9-3fc8-2b56-f7f9a249abe5}" name="ENA0+" x="230" y="110" orientation="e" type="Generic"/>
+<terminal uuid="{fc194e68-9a2e-97a2-7614-f6779ebc4fee}" name="ENA0-" x="230" y="140" orientation="e" type="Generic"/>
+<terminal uuid="{383e72de-2600-b68a-4af6-f55bdffc0641}" name="AOUT1" x="230" y="190" orientation="e" type="Generic"/>
+<terminal uuid="{02152855-d50b-d087-558d-e5600c2b1eb0}" name="AGND1" x="230" y="220" orientation="e" type="Generic"/>
+<terminal uuid="{e68caf56-bf00-3293-1621-2c489167e8d4}" name="ENA1+" x="230" y="260" orientation="e" type="Generic"/>
+<terminal uuid="{389a5980-8607-03dd-7955-f59d1e9db869}" name="ENA1-" x="230" y="290" orientation="e" type="Generic"/>
+<terminal uuid="{7899e791-3e4b-2c3e-80ec-a57c5b9242de}" name="AOUT2" x="230" y="340" orientation="e" type="Generic"/>
+<terminal uuid="{1251c675-244a-ff0b-8139-efeb8aaab939}" name="AGND2" x="230" y="370" orientation="e" type="Generic"/>
+<terminal uuid="{326b1cb3-0d73-0555-7991-0dd0144c5907}" name="ENA2+" x="230" y="400" orientation="e" type="Generic"/>
+<terminal uuid="{f93bdbe6-be92-3352-eda1-c43ff96a1f09}" name="ENA2-" x="230" y="440" orientation="e" type="Generic"/>
+<terminal uuid="{d2c4687d-7849-d69f-9aed-be2246d59efd}" name="AOUT3" x="230" y="480" orientation="e" type="Generic"/>
+<terminal uuid="{ec06991c-89ed-0dd2-c5b8-4f748f84b157}" name="AGND3" x="230" y="520" orientation="e" type="Generic"/>
+<terminal uuid="{2d5e836b-6f28-6a35-fc31-92861c8299a6}" name="ENA3+" x="230" y="550" orientation="e" type="Generic"/>
+<terminal uuid="{140d2f79-a7f4-1067-d14d-843b71c25877}" name="ENA3-" x="230" y="590" orientation="e" type="Generic"/>
+<terminal uuid="{73d7aeb1-8764-c0c5-ce37-18cc544bba80}" name="AOUT5" x="230" y="630" orientation="e" type="Generic"/>
+<terminal uuid="{cd0ab792-3369-ab24-5c86-9bb5c5d5116c}" name="AGND5" x="230" y="670" orientation="e" type="Generic"/>
+<terminal uuid="{52b251a1-1349-7a51-8680-0f5a175c9d88}" name="ENA5+" x="230" y="700" orientation="e" type="Generic"/>
+<terminal uuid="{7d068fbd-538a-9131-4fae-8f1c594dcff4}" name="ENA5-" x="230" y="730" orientation="e" type="Generic"/>
+</description>
+</definition>

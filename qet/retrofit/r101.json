@@ -1,0 +1,429 @@
+{
+ "pdf_page": 101,
+ "sheet": {
+  "plant": "=1FA0.F1",
+  "location": "+1FL1",
+  "blatt": "1",
+  "of": "1",
+  "title_de": "SICHERHEITSKREIS NOT-AUS / TÜR (NEU)",
+  "title_en": "safety circuit e-stop / door (new)",
+  "kind": "Stromlaufplan Retrofit",
+  "date": "2026-12-19",
+  "drawn_by": "Retrofit",
+  "drawing_no": "VMC300/LCNC/RETROFIT",
+  "revisions": [
+   "A Entwurf / draft – nicht geprüft / not verified"
+  ]
+ },
+ "frame": {
+  "x1": 0,
+  "x8": 1330,
+  "ytop": 0,
+  "ybottom": 960
+ },
+ "elements": [
+  {
+   "id": "p24",
+   "type": "ref",
+   "x": 60,
+   "y": 60,
+   "label": "+24V/=1FA0.G1/1.6",
+   "comment": ""
+  },
+  {
+   "id": "p0",
+   "type": "ref",
+   "x": 60,
+   "y": 900,
+   "label": "0V/=1FA0.G1/1.6",
+   "comment": ""
+  },
+  {
+   "id": "s1a",
+   "type": "estop",
+   "x": 200,
+   "y": 230,
+   "label": "+1FP1-S1",
+   "comment": "1-4  (vorh./existing)"
+  },
+  {
+   "id": "s1b",
+   "type": "estop",
+   "x": 330,
+   "y": 230,
+   "label": "+1FP1-S1",
+   "comment": "2-5"
+  },
+  {
+   "id": "d1",
+   "type": "ls_nc",
+   "x": 200,
+   "y": 360,
+   "label": "=1FP1.M1-S1",
+   "comment": "Tür rechts / door right"
+  },
+  {
+   "id": "d2",
+   "type": "ls_nc",
+   "x": 330,
+   "y": 360,
+   "label": "=1FP1.M1-S2",
+   "comment": "Tür links / door left"
+  },
+  {
+   "id": "rst",
+   "type": "pb_no",
+   "x": 470,
+   "y": 300,
+   "label": "-S10",
+   "comment": "Quittieren / reset (neu)"
+  },
+  {
+   "id": "k1fb",
+   "type": "nc",
+   "x": 470,
+   "y": 400,
+   "label": "=1FA1.C1-K1",
+   "comment": "21-22 Rückführung / feedback"
+  },
+  {
+   "id": "k10",
+   "type": "box",
+   "x": 620,
+   "y": 160,
+   "w": 260,
+   "h": 420,
+   "label": "-K10",
+   "comment": "E-Stop + Tür, manueller Reset",
+   "text": "Sicherheitsrelais\nsafety relay 2-kanalig\nz.B. Eaton ESR5 /\nOmron G9SE / Pilz PNOZ",
+   "dashed": false,
+   "pins": [
+    {
+     "name": "A1",
+     "side": "n",
+     "x": 660,
+     "y": 160
+    },
+    {
+     "name": "S11",
+     "side": "n",
+     "x": 720,
+     "y": 160
+    },
+    {
+     "name": "S33",
+     "side": "n",
+     "x": 780,
+     "y": 160
+    },
+    {
+     "name": "13",
+     "side": "n",
+     "x": 840,
+     "y": 160
+    },
+    {
+     "name": "S12",
+     "side": "w",
+     "x": 620,
+     "y": 230
+    },
+    {
+     "name": "S21",
+     "side": "w",
+     "x": 620,
+     "y": 290
+    },
+    {
+     "name": "S22",
+     "side": "w",
+     "x": 620,
+     "y": 360
+    },
+    {
+     "name": "S34",
+     "side": "w",
+     "x": 620,
+     "y": 450
+    },
+    {
+     "name": "A2",
+     "side": "s",
+     "x": 660,
+     "y": 580
+    },
+    {
+     "name": "14",
+     "side": "s",
+     "x": 720,
+     "y": 580
+    },
+    {
+     "name": "23",
+     "side": "e",
+     "x": 880,
+     "y": 260
+    },
+    {
+     "name": "24",
+     "side": "e",
+     "x": 880,
+     "y": 320
+    },
+    {
+     "name": "33",
+     "side": "e",
+     "x": 880,
+     "y": 420
+    },
+    {
+     "name": "34",
+     "side": "e",
+     "x": 880,
+     "y": 480
+    }
+   ]
+  },
+  {
+   "id": "en",
+   "type": "no",
+   "x": 720,
+   "y": 680,
+   "label": "-K11",
+   "comment": "LinuxCNC Freigabe (7i84 OUT0)"
+  },
+  {
+   "id": "km",
+   "type": "coil",
+   "x": 720,
+   "y": 800,
+   "label": "=1FA1.C1-K1",
+   "comment": "Antriebsschütz / drive contactor"
+  },
+  {
+   "id": "rfg",
+   "type": "ref",
+   "x": 1000,
+   "y": 260,
+   "label": "+24V RFG/=1FA0.F2/1.3",
+   "comment": ""
+  },
+  {
+   "id": "rfg2",
+   "type": "ref",
+   "x": 1000,
+   "y": 320,
+   "label": "RFG-Freigabe",
+   "comment": ""
+  },
+  {
+   "id": "fb",
+   "type": "ref",
+   "x": 1000,
+   "y": 480,
+   "label": "safety-ok -> 7i77 IN0/=1FA0.F3/1.1",
+   "comment": ""
+  },
+  {
+   "id": "c11",
+   "type": "coil",
+   "x": 1180,
+   "y": 680,
+   "label": "-K11",
+   "comment": "24V DC"
+  },
+  {
+   "id": "o84",
+   "type": "ref",
+   "x": 1180,
+   "y": 600,
+   "label": "7i84 OUT0 machine-on/=1FA0.F4/1.1",
+   "comment": "",
+   "rot": 90
+  }
+ ],
+ "outlines": [],
+ "nets": [
+  {
+   "nodes": [
+    "p24:1",
+    "s1a:1"
+   ],
+   "name": "+24V"
+  },
+  {
+   "nodes": [
+    "s1a:2",
+    "d1:1"
+   ]
+  },
+  {
+   "nodes": [
+    "d1:2",
+    "k10:S12"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:S11",
+    "s1b:1"
+   ]
+  },
+  {
+   "nodes": [
+    "s1b:2",
+    "d2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "d2:2",
+    "k10:S22"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:S21",
+    "p0:1"
+   ],
+   "name": "0V"
+  },
+  {
+   "nodes": [
+    "k10:S33",
+    "rst:1"
+   ]
+  },
+  {
+   "nodes": [
+    "rst:2",
+    "k1fb:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k1fb:2",
+    "k10:S34"
+   ]
+  },
+  {
+   "nodes": [
+    "p24:1",
+    "k10:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:A2",
+    "p0:1"
+   ]
+  },
+  {
+   "nodes": [
+    "p24:1",
+    "k10:13"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:14",
+    "en:1"
+   ]
+  },
+  {
+   "nodes": [
+    "en:2",
+    "km:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "km:A2",
+    "p0:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:23",
+    "rfg:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:24",
+    "rfg2:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:33",
+    "p24:1"
+   ]
+  },
+  {
+   "nodes": [
+    "k10:34",
+    "fb:1"
+   ]
+  },
+  {
+   "nodes": [
+    "o84:1",
+    "c11:A1"
+   ]
+  },
+  {
+   "nodes": [
+    "c11:A2",
+    "p0:1"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "x": 1345,
+   "y": 40,
+   "text": "1 Not-Aus 2-kanalig / e-stop 2 channels"
+  },
+  {
+   "x": 1345,
+   "y": 100,
+   "text": "2 Türüberwachung / door monitoring"
+  },
+  {
+   "x": 1345,
+   "y": 160,
+   "text": "3 Quittierung + Rückführkreis / reset + feedback loop"
+  },
+  {
+   "x": 1345,
+   "y": 220,
+   "text": "4 Sicherheitsrelais / safety relay"
+  },
+  {
+   "x": 1345,
+   "y": 280,
+   "text": "5 Antriebsschütz nur mit LinuxCNC-Freigabe / drive contactor needs LinuxCNC enable"
+  },
+  {
+   "x": 1345,
+   "y": 340,
+   "text": "6 RFG-Spannung der Antriebe / drive enable supply"
+  },
+  {
+   "x": 1345,
+   "y": 400,
+   "text": "7 Rückmeldung an LinuxCNC / feedback to LinuxCNC"
+  },
+  {
+   "x": 40,
+   "y": 940,
+   "text": "ENTWURF – vor Inbetriebnahme prüfen. Ersetzt das NC-EIN-Relais der 810M (=1FA0.M1 Bl. 5). Draft – replaces the 810M NC-ON relay; verify before use."
+  }
+ ],
+ "uncertain": [
+  "new design: K10 terminal names follow the common S11/S12/S21/S22/S33/S34 scheme – check the chosen module",
+  "two of the three E-stop poles used; third pole spare",
+  "door switch contact type (NC) to verify"
+ ]
+}

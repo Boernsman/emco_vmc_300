@@ -6,7 +6,7 @@ drives. This repository holds a redrawn electrical documentation and a retrofit 
 
 | Path | Content |
 |---|---|
-| `qet/VMC300.qet`, `qet/VMC300.pdf` | [QElectroTech](https://qelectrotech.org) project: 46 circuit diagrams, 39 terminal plans with native terminal strips, components list (215 entries), coil↔contact cross-references |
+| `qet/VMC300.qet`, `qet/VMC300.pdf` | [QElectroTech](https://qelectrotech.org) project: 46 redrawn circuit diagrams, **8 retrofit draft sheets** (safety circuit, power/Mesa, setpoints, encoders, I/O), 39 terminal plans with native terminal strips, components list (215 entries), coil↔contact cross-references |
 | `qet/pages`, `qet/klemm`, `qet/parts` | transcriptions (JSON) the project is generated from; `qet/tools/build.py` rebuilds it |
 | `qet/REVIEW.md` | readings that were uncertain in the scans – check against the paper originals |
 | `qet/*.csv` | BOM, terminal plan, components list |
@@ -26,5 +26,9 @@ Rebuild the QElectroTech project (macOS/Linux, QElectroTech ≥ 0.200 with its b
 ```
 python3 qet/tools/build.py --no-scans
 ```
+
+The last step (`qet/tools/textlayout.py`, needs `pdftotext` from poppler) moves labels, comments and notes
+so that no text overlaps another text, a wire, a symbol or the title block. It can also be run on its own on a
+finished project; `--refresh-boxes` swaps changed device-box symbols in without a rebuild.
 
 Related: [EMCO PC Turn 50 retrofit](https://github.com/Boernsman/emco_pc_turn_50). See [NOTICE.md](NOTICE.md).

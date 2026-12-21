@@ -362,6 +362,39 @@ Items the transcription flagged as uncertain, per folio. Check them against the 
 - sheet date 06.04.90 confirmed; revision 4 Mittlg.-Nr. 014232 vs 014252 (p69/p70) not resolvable
 - verified against scan 000672
 
+## Folio 48 – =1FA0.F1 +1FL1 Bl. 1 – SICHERHEITSKREIS NOT-AUS / TÜR (NEU) (scan p.101)
+- new design: K10 terminal names follow the common S11/S12/S21/S22/S33/S34 scheme – check the chosen module
+- two of the three E-stop poles used; third pole spare
+- door switch contact type (NC) to verify
+
+## Folio 49 – =1FA0.G1 +1FL1 Bl. 1 – STROMVERSORGUNG 24V / 5V, MESA-ÜBERSICHT (NEU) (scan p.102)
+- new design; Mesa connector/TB numbers per Mesa manuals
+- 0V bonding between 5V and 24V per Mesa recommendation
+
+## Folio 50 – =1FA0.F2 +1FL1 Bl. 1 – SOLLWERTE / REGLERFREIGABE 7i77 (NEU) (scan p.103)
+- generated from docs/io-map.csv
+- whether 7i77 ENA may switch RFG directly [TBD-M]; else interposing relays
+
+## Folio 51 – =1FA0.F2 +1FL1 Bl. 2 – GEBER 7i77 (NEU) (scan p.104)
+- generated from docs/io-map.csv (duplicate +5V/0V pins collapsed)
+- handwheel signal level [TBD-M]
+
+## Folio 52 – =1FA0.F3 +1FL1 Bl. 1 – EINGÄNGE 7i77 E0.0–E1.7 (NEU) (scan p.105)
+- generated from docs/io-map.csv – change the map, not this sheet
+- input polarity [POL] per hal/hw/mesa.hal still to verify
+
+## Folio 53 – =1FA0.F3 +1FL1 Bl. 2 – EINGÄNGE 7i77 E2.0–E3.7 (NEU) (scan p.106)
+- generated from docs/io-map.csv – change the map, not this sheet
+- input polarity [POL] per hal/hw/mesa.hal still to verify
+
+## Folio 54 – =1FA0.F3 +1FL1 Bl. 3 – AUSGÄNGE 7i77 A2.x / A0.x (NEU) (scan p.107)
+- generated from docs/io-map.csv – change the map, not this sheet
+- input polarity [POL] per hal/hw/mesa.hal still to verify
+
+## Folio 55 – =1FA0.F4 +1FL1 Bl. 1 – BEDIENFELD 7i84 E4.0–E5.7 (NEU) (scan p.108)
+- generated from docs/io-map.csv – change the map, not this sheet
+- input polarity [POL] per hal/hw/mesa.hal still to verify
+
 # Gerätestückliste: Einträge ohne Symbol in den Stromlaufplänen
 
 Tags from the components list that no redrawn symbol carries (often devices drawn only as text,
@@ -388,8 +421,6 @@ or a misread tag on one side):
 - =1FD1.M1-S1
 - =1FD1.M1-Y1
 - =1FH1.M1-B1
-- =1FP1.M1-S1
-- =1FP1.M1-S2
 - =1FR1.M1-B1
 - =1FR1.M1-B2
 - =1FR1.M1-S1
